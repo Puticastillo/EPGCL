@@ -575690,8 +575690,6 @@ Diarios de un nómada es adrenalina, paisajes y experiencias, pero también Hist
     <title>Desaparecidos</title>
     <desc>El ex detective de policía Dave Paulides investiga casos extraordinarios de personas desaparecidas en parques nacionales y sus alrededores, casos que desafían cualquier explicación convencional y cuyas víctimas no solo están desaparecidas: se han esfumado.</desc>
     <credits>
-      <director>Chris Gidez</director>
-      <director>David Mettler</director>
       <actor>Robert Clotworthy</actor>
       <actor>Harvey Pratt</actor>
       <actor>David Paulides</actor>
@@ -575699,7 +575697,6 @@ Diarios de un nómada es adrenalina, paisajes y experiencias, pero también Hist
     <date>2019</date>
     <category>Crimen</category>
     <country>EE. UU</country>
-    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desaparecidos.jpg" />
   </programme>
   <programme start="20261205040000 -0300" stop="20261205044500 -0300" channel="0706">
@@ -641877,10 +641874,23 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
   </programme>
   <programme start="20261205163200 -0300" stop="20261205175500 -0300" channel="0807">
     <title>Village of the Damned</title>
-    <desc>Unos niños diabólicos utilizan sus poderes sobrenaturales para aterrorizar a los adultos de un pueblo.</desc>
+    <desc>Durante unas horas todos los habitantes de Midwich, un tranquilo pueblo costero, pierden el conocimiento. Poco tiempo después, se produce otro inquietante y extraño fenómeno que parece estar relacionado con aquel desmayo: la mayor parte de las mujeres de Midwich se han quedado embarazadas. El médico de la localidad, cuya mujer también está encinta, y una cientifica, enviada por el gobierno, deciden estudiar el caso a partir del momento en que los niños empiezan a mostrar una conducta tan sobrenatural como inhumana.</desc>
+    <credits>
+      <director>John Carpenter</director>
+      <actor>Christopher Reeve</actor>
+      <actor>Kirstie Alley</actor>
+      <actor>Linda Kozlowski</actor>
+      <actor>Michael Paré</actor>
+      <actor>Meredith Salenger</actor>
+      <actor>Mark Hamill</actor>
+      <actor>Pippa Pearthree</actor>
+      <actor>Peter Jason</actor>
+    </credits>
+    <date>1995</date>
     <category>Science fiction</category>
+    <country>Estados Unidos</country>
     <rating><value>12</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0807_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/villageofthedamned.jpg" />
   </programme>
   <programme start="20261205175500 -0300" stop="20261205200200 -0300" channel="0807">
     <title>The Searchers</title>
@@ -713889,7 +713899,7 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
   </programme>
   <programme start="20261207231900 -0300" stop="20261208011300 -0300" channel="1824">
     <title>El último camino</title>
-    <desc>El planeta ha sido arrasado por un misterioso cataclismo y, en medio de la desolación, un padre y su hijo se dirigen hacia la costa en busca de un lugar seguro donde asentarse. Durante el viaje se cruzarán con otros supervivientes.</desc>
+    <desc>En un peligroso mundo postapocalíptico, un padre enfermo defiende a su hijo mientras viajan lentamente hacia el mar.</desc>
     <credits>
       <director>John Hillcoat</director>
       <actor>Viggo Mortensen</actor>
@@ -713916,8 +713926,9 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
     <category>Drama</category>
     <category>Thriller</category>
     <category>Science fiction</category>
+    <country>Estados Unidos</country>
     <rating><value>B15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0824_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elultimocamino.jpg" />
   </programme>
   <programme start="20261208011300 -0300" stop="20261208030000 -0300" channel="1824">
     <title>Sin límites</title>
@@ -729167,7 +729178,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
   </programme>
   <programme start="20261208204100 -0300" stop="20261208222200 -0300" channel="1830">
     <title>Chiquita, Pero Picosa</title>
-    <desc>Una huérfana tiene varias aventuras cuando visita a su madrina, y tiene la oportunidad de conocer a una actriz famosa.</desc>
+    <desc>Al quedarse sola, Coqueluche deja su pueblo y viaja a la ciudad de México con la intención de hospedarse con su tía, pero ésta como es la encargada de una casa non Sacta, la interna en un convento, del cual Coqueluche tiene que salir debido a al brote de una epidemia de tosferina. Así, la tía no tiene más remedio que recibir a Coqueluche quien debido a su ingenuidad nunca entiende las situaciones que se vive en aquella casa sucitándose así una serie de enredos chuscos y simpáticos.</desc>
     <credits>
       <director>Julián Pastor</director>
       <actor>Verónica Castro</actor>
@@ -729183,6 +729194,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <date>1986</date>
     <category>Movie</category>
     <category>Comedy</category>
+    <country>México</country>
     <rating><value>A</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chiquitaperopicosa.jpg" />
   </programme>
@@ -860206,7 +860218,7 @@ Soledade guarda un secreto que solo Jesus conoce: André es su hijo ilegítimo, 
   </programme>
   <programme start="20261203004000 -0300" stop="20261203021500 -0300" channel="0870">
     <title>Un buen novio</title>
-    <desc>Un inspector investiga el atraco a un banco, mientras su novia le es infiel con un antiguo amigo al que cree millonario.</desc>
+    <desc>Comido por los celos, un joven policía decide deshacerse del amante de su novia convirtiéndolo en el principal sospechoso del asesinato que investiga. Pero lo que el policía no sabe es que su contrincante amoroso le abrirá el camino hasta el verdadero asesino.</desc>
     <credits>
       <director>Chuy Delgado</director>
       <actor>Fernando Guillén Cuervo</actor>
@@ -860217,6 +860229,7 @@ Soledade guarda un secreto que solo Jesus conoce: André es su hijo ilegítimo, 
     <date>1998</date>
     <category>Movie</category>
     <category>Comedy</category>
+    <country>España</country>
     <rating><value>B</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0870_fallback.jpg" />
   </programme>
@@ -860399,7 +860412,7 @@ Más allá del jardín (título original en inglés: Over the Garden Wall) es un
   </programme>
   <programme start="20261203134500 -0300" stop="20261203152000 -0300" channel="0870">
     <title>Manolo, la nuit</title>
-    <desc>Mientras Manolo, empleado de una agencia de turismo en la Costa del Sol, disfruta de las mujeres extranjeras, su mujer sufre en la casa de la ciudad. Aconsejada por su hermana, planea una venganza simulando que está embarazada.</desc>
+    <desc>Manolo trabaja en la Costa del Sol, divirtiéndose y ligando con las extranjeras que veranean allí. Mientras tanto, su mujer se encuentra en Madrid presa del aburrimiento y los celos. Influenciada por su despiadada hermana, simulará un embarazo con otro hombre para darle una lección.</desc>
     <credits>
       <director>Mariano Ozores</director>
       <actor>Alfredo Landa</actor>
@@ -860413,7 +860426,8 @@ Más allá del jardín (título original en inglés: Over the Garden Wall) es un
     <date>1973</date>
     <category>Movie</category>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0870_fallback.jpg" />
+    <country>España</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/manololanuit.jpg" />
   </programme>
   <programme start="20261203152000 -0300" stop="20261203170500 -0300" channel="0870">
     <title>Los hombres siempre mienten</title>
@@ -1073442,9 +1073456,10 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <category>Drama</category>
     <category>Religious</category>
     <category>Miniseries</category>
+    <country>México</country>
     <episode-num system="onscreen">T1 E1</episode-num>
     <rating><value>TV14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mx0007_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/juanaines.jpg" />
   </programme>
   <programme start="20261201123000 -0300" stop="20261201133000 -0300" channel="mx0008">
     <title>Masiosare</title>
