@@ -690054,6 +690054,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <category>Movie</category>
     <category>Comedy</category>
     <category>Thriller</category>
+    <country>México</country>
     <rating><value>B</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/asesinoenserio.jpg" />
   </programme>
@@ -736278,7 +736279,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <date>2020</date>
     <category>Drama</category>
     <country>Canadá</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0834_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/navidadenevergreensuenanlascampanas.jpg" />
   </programme>
   <programme start="20261204165500 -0300" stop="20261204184000 -0300" channel="0834">
     <title>Navidad en el Grand Ole Opry</title>
@@ -738098,7 +738099,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <category>Navidad</category>
     <country>Canadá</country>
     <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0834_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/navidadenevergreensuenanlascampanas.jpg" />
   </programme>
   <programme start="20261204171500 -0300" stop="20261204185500 -0300" channel="1834">
     <title>A Grand Ole Opry Christmas</title>
@@ -828627,8 +828628,24 @@ de Billy y Mandy</title>
   </programme>
   <programme start="20261202141700 -0300" stop="20261202155500 -0300" channel="0852">
     <title>Una Pareja Explosiva</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0852_fallback.jpg" />
+    <desc>Dos detectives diferentes son asignados en un mismo caso. Ambos tendrán que adaptarse a las costumbres del otro para poder concluir su trabajo con éxito, pero no va a ser una tarea fácil. El detective inspector Lee es el rey de las artes marciales y pertenece a la Royal Hong Kong Police. Su pupila preferida es la hija de once años del Cónsul chino, de la cual el inspector Lee es su guardaespaldas y su mejor amigo. Esta muchacha es capturada en los Estados Unidos por un peligroso grupo criminal.</desc>
+    <credits>
+      <director>Brett Ratner</director>
+      <actor>Jackie Chan</actor>
+      <actor>Chris Tucker</actor>
+      <actor>Tom Wilkinson</actor>
+      <actor>Philip Baker Hall</actor>
+      <actor>Elizabeth Peña</actor>
+      <actor>Chris Penn</actor>
+      <actor>Mark Rolston</actor>
+      <actor>馬泰</actor>
+    </credits>
+    <date>1998</date>
+    <category>Acción</category>
+    <category>Comedia</category>
+    <category>Crimen</category>
+    <country>Estados Unidos</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unaparejaexplosiva.jpg" />
   </programme>
   <programme start="20261202155500 -0300" stop="20261202172000 -0300" channel="0852">
     <title>Vacancy</title>
@@ -924968,9 +924985,22 @@ Profesor Jorquel Es el responsable del perfeccionamiento cibernético de Galáct
   </programme>
   <programme start="20261207081500 -0300" stop="20261207102600 -0300" channel="0985">
     <title>Creed 2: Defendiendo el Legado</title>
-    <desc>Adonis Creed se debate entre las obligaciones personales y el entrenamiento para su próxima gran pelea, con el desafío de su vida por delante. Enfrentarse a un oponente que tiene vínculos con el pasado de su familia solo intensifica su inminente batalla en el ring. Afortunadam...</desc>
+    <desc>Adonis Creed se debate entre las obligaciones personales y el entrenamiento para su próxima gran pelea, con el desafío de su vida por delante. Enfrentarse a un oponente que tiene vínculos con el pasado de su familia solo intensifica su inminente batalla en el ring. Afortunadamente Rocky Balboa está a su lado a lo largo de todo el camino, y juntos se cuestionarán por lo que vale la pena luchar y descubrirán que nada es más importante que la familia…</desc>
+    <credits>
+      <director>Steven Caple Jr.</director>
+      <actor>Michael B. Jordan</actor>
+      <actor>Sylvester Stallone</actor>
+      <actor>Tessa Thompson</actor>
+      <actor>Wood Harris</actor>
+      <actor>Russell Hornsby</actor>
+      <actor>Phylicia Rashād</actor>
+      <actor>Dolph Lundgren</actor>
+      <actor>Florian Munteanu</actor>
+    </credits>
+    <date>2018</date>
     <category>Drama</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0985_fallback.jpg" />
+    <country>Estados Unidos</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creed2defendiendoellegado.jpg" />
   </programme>
   <programme start="20261207102600 -0300" stop="20261207123400 -0300" channel="0985">
     <title>Tiburón</title>
