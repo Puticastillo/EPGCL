@@ -79123,7 +79123,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanoche.jpg" />
   </programme>
-  <programme start="20261208210000 -0300" stop="20261208220000 -0300" channel="0212">
+  <programme start="20261208210000 -0300" stop="20261208230000 -0300" channel="0212">
     <title>El informativo</title>
     <desc>Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.
 
@@ -79141,6 +79141,22 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <category>Reportaje</category>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg" />
+  </programme>
+  <programme start="20261208230000 -0300" stop="20261208233000 -0300" channel="0212">
+    <title>El punto clave de la noticia</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Reportaje</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpuntoclavedelanoticia.jpg" />
+  </programme>
+  <programme start="20261208233000 -0300" stop="20261209003000 -0300" channel="0212">
+    <title>Exclusivas NTN24</title>
+    <desc>Un espacio informativo que reúne las noticias más relevantes, abordadas en las diferentes emisiones semanales.</desc>
+    <date>2021</date>
+    <category>Reportaje</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0212_fallback.jpg" />
   </programme>
   <programme start="20261201120000 -0300" stop="20261201121000 -0300" channel="0213">
     <title>Euronews hoy</title>
@@ -358254,7 +358270,7 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Proyecto social, deportivo, artístico, documental e integral de la Fundación Arte para el Cambio que evidencia cómo el fútbol se convierte en un eje de transformación social en cada rincón de Colombia.</desc>
     <date>2021</date>
     <category>Noticias</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unacanchallamadacolombia.jpg" />
   </programme>
   <programme start="20261202060000 -0300" stop="20261202080000 -0300" channel="0429">
@@ -358342,7 +358358,7 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Al término de la fecha llega el resumen más detallado de los partidos de la Liga. Análisis, relato, reacciones y estadísticas con estilo dinámico y diferente.</desc>
     <date>2016</date>
     <category>Fútbol</category>
-    <rating><value>+15</value></rating>
+    <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lafecha.jpg" />
   </programme>
   <programme start="20261203020000 -0300" stop="20261203040000 -0300" channel="0429">
@@ -358874,7 +358890,7 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Al término de la fecha llega el resumen más detallado de los partidos de la Liga. Análisis, relato, reacciones y estadísticas con estilo dinámico y diferente.</desc>
     <date>2016</date>
     <category>Fútbol</category>
-    <rating><value>+15</value></rating>
+    <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lafecha.jpg" />
   </programme>
   <programme start="20261207013000 -0300" stop="20261207033000 -0300" channel="0429">
@@ -358902,7 +358918,7 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Al término de la fecha llega el resumen más detallado de los partidos de la Liga. Análisis, relato, reacciones y estadísticas con estilo dinámico y diferente.</desc>
     <date>2016</date>
     <category>Fútbol</category>
-    <rating><value>+15</value></rating>
+    <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lafecha.jpg" />
   </programme>
   <programme start="20261207070000 -0300" stop="20261207090000 -0300" channel="0429">
@@ -359094,13 +359110,21 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conexiondeportes.jpg" />
   </programme>
-  <programme start="20261208213000 -0300" stop="20261208223000 -0300" channel="0429">
+  <programme start="20261208213000 -0300" stop="20261208220000 -0300" channel="0429">
     <title>Fútbol: Previa</title>
     <desc>Reportajes, análisis y comentarios previo al gran evento deportivo.</desc>
     <date>2003</date>
     <category>Fútbol</category>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolprevia.jpg" />
+  </programme>
+  <programme start="20261208220000 -0300" stop="20261208230000 -0300" channel="0429">
+    <title>Fútbol Colombiano Primera División</title>
+    <desc>La mejor cobertura de los encuentros correspondientes a la Liga Colombiana de fútbol.</desc>
+    <date>2010</date>
+    <category>Fútbol</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianoprimeradivision.jpg" />
   </programme>
   <programme start="20261201120000 -0300" stop="20261201130000 -0300" channel="0430">
     <title>Fútbol Playa CONMEBOL Libertadores • Utrahuilca vs Club Atlético Argentino</title>
@@ -359358,7 +359382,7 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Los momentos más sobresalientes de fútbol colombiano recopilados en diferentes instantes que pasaron a la historia.</desc>
     <date>2023</date>
     <category>Fútbol</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/decoleccion.jpg" />
   </programme>
   <programme start="20261203050000 -0300" stop="20261203070000 -0300" channel="0430">
@@ -359417,7 +359441,7 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Proyecto social, deportivo, artístico, documental e integral de la Fundación Arte para el Cambio que evidencia cómo el fútbol se convierte en un eje de transformación social en cada rincón de Colombia.</desc>
     <date>2021</date>
     <category>Noticias</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unacanchallamadacolombia.jpg" />
   </programme>
   <programme start="20261203153000 -0300" stop="20261203173000 -0300" channel="0430">
@@ -359579,7 +359603,7 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Proyecto social, deportivo, artístico, documental e integral de la Fundación Arte para el Cambio que evidencia cómo el fútbol se convierte en un eje de transformación social en cada rincón de Colombia.</desc>
     <date>2021</date>
     <category>Noticias</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unacanchallamadacolombia.jpg" />
   </programme>
   <programme start="20261204203000 -0300" stop="20261204213000 -0300" channel="0430">
@@ -359667,7 +359691,7 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Los momentos más sobresalientes de fútbol colombiano recopilados en diferentes instantes que pasaron a la historia.</desc>
     <date>2023</date>
     <category>Fútbol</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/decoleccion.jpg" />
   </programme>
   <programme start="20261205130000 -0300" stop="20261205150000 -0300" channel="0430">
@@ -360019,7 +360043,7 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Los momentos más sobresalientes de fútbol colombiano recopilados en diferentes instantes que pasaron a la historia.</desc>
     <date>2023</date>
     <category>Fútbol</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/decoleccion.jpg" />
   </programme>
   <programme start="20261208133000 -0300" stop="20261208153000 -0300" channel="0430">
@@ -360070,13 +360094,21 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolprevia.jpg" />
   </programme>
-  <programme start="20261208213000 -0300" stop="20261208223000 -0300" channel="0430">
+  <programme start="20261208213000 -0300" stop="20261208233000 -0300" channel="0430">
     <title>Fútbol Colombiano Segunda División</title>
     <desc>La mejor cobertura del torneo de Segunda División en Colombia.</desc>
     <date>2013</date>
     <category>Fútbol</category>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianosegundadivision.jpg" />
+  </programme>
+  <programme start="20261208233000 -0300" stop="20261209003000 -0300" channel="0430">
+    <title>WIN Noticias</title>
+    <desc>La más completa información y todas las novedades del mundo deportivo nacional e internacional. Además, se tiene la más amplia cobertura de los deportistas colombianos en todo el mundo.</desc>
+    <date>2014</date>
+    <category>Reportaje</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winnoticias.jpg" />
   </programme>
   <programme start="20261201140000 -0300" stop="20261201150000 -0300" channel="0431">
     <title>🔴 De fútbol se habla así</title>
@@ -537397,7 +537429,7 @@ Diarios de un nómada es adrenalina, paisajes y experiencias, pero también Hist
   </programme>
   <programme start="20261208150000 -0300" stop="20261208165000 -0300" channel="1642">
     <title>The Librarian: Return to King Solomon&#x27;s Mines</title>
-    <desc>Un aventurero y una brillante arqueóloga usan un mapa para buscar las fabulosas minas del Rey Salomón.</desc>
+    <desc>Flynn Carson es en apariencia un sencillo bibliotecario, pero esto tan sólo es una tapadera para su verdadera misión como protector de los grandes secretos de la humanidad, ya que su jefe le da el mapa original de las míticas minas del Rey Salomón. Deberá encontrarlas y destruir un libro que dota de poderes sobrenaturales a quien lo lee, y que puede poner en peligro el futuro de la humanidad...</desc>
     <credits>
       <director>Jonathan Frakes</director>
       <actor>Noah Wyle</actor>
@@ -537425,8 +537457,9 @@ Diarios de un nómada es adrenalina, paisajes y experiencias, pero también Hist
     <date>2006</date>
     <category>Movie</category>
     <category>Adventure</category>
+    <country>Estados Unidos</country>
     <rating><value>TVPG</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0642_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/thelibrarianreturntokingsolomonsmines.jpg" />
   </programme>
   <programme start="20261208165000 -0300" stop="20261208190000 -0300" channel="1642">
     <title>Fútbol UEFA Champions League • Barcelona vs Manchester City</title>
@@ -693563,10 +693596,23 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
   </programme>
   <programme start="20261202164100 -0300" stop="20261202181500 -0300" channel="0819">
     <title>Conociendo a los Black</title>
-    <desc>Un hombre de Chicago muda a su familia a Beverly Hills, California, en el mismo día en el que todos los crímenes se vuelven legales durante un período de 12 horas.</desc>
+    <desc>Esperando tener una vida mejor, Carl Black y su familia se van de Chicago a Beverly Hills. Lo que no saben es que allí hay una tradición anual en la que todo crimen es legal durante doce horas, así que deberán hacer lo que puedan para sobrevivir.</desc>
+    <credits>
+      <director>Deon Taylor</director>
+      <actor>Mike Epps</actor>
+      <actor>Zulay Henao</actor>
+      <actor>George López</actor>
+      <actor>Mike Tyson</actor>
+      <actor>Charlie Murphy</actor>
+      <actor>Andrew Bachelor</actor>
+      <actor>DeRay Davis</actor>
+      <actor>Lavell Crawford</actor>
+    </credits>
+    <date>2016</date>
     <category>Comedy</category>
+    <country>Estados Unidos</country>
     <rating><value>R</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0819_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conociendoalosblack.jpg" />
   </programme>
   <programme start="20261202181500 -0300" stop="20261202195400 -0300" channel="0819">
     <title>Oso intoxicado</title>
@@ -721907,7 +721953,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0829_fallback.jpg" />
   </programme>
-  <programme start="20261202072000 -0300" stop="20261202084300 -0300" channel="1829">
+  <programme start="20261202072000 -0300" stop="20261202080000 -0300" channel="1829">
     <title>Hollywood One on One</title>
     <desc>Las celebridades de Hollywood dan cuenta de su vida personal y profesional, y se sinceran sobre sus próximos proyectos.</desc>
     <date>1993</date>
@@ -721916,7 +721962,25 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hollywoodoneonone.jpg" />
   </programme>
-  <programme start="20261202084300 -0300" stop="20261202104400 -0300" channel="1829">
+  <programme start="20261202080000 -0300" stop="20261202082400 -0300" channel="1829">
+    <title>Tesoros de garaje • Guerra De Dinero</title>
+    <sub-title>Guerra De Dinero</sub-title>
+    <desc>Guerra De Dinero | Brandon y Lori se van a la guerra por la unidad de almacenamiento de un productor de discos y descubrir lo que podría ser una pieza invaluable de la historia del rock and roll.</desc>
+    <credits>
+      <director>Michael McNamara</director>
+      <director>Matthew Hobin</director>
+      <actor>Brandon Bernier</actor>
+      <actor>Lori Bernier</actor>
+    </credits>
+    <date>2011</date>
+    <category>Coleccionables</category>
+    <category>Reality</category>
+    <country>EE. UU</country>
+    <episode-num system="onscreen">T1 E1</episode-num>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0829_fallback.jpg" />
+  </programme>
+  <programme start="20261202082400 -0300" stop="20261202102900 -0300" channel="1829">
     <title>El vengador del futuro</title>
     <desc>Rekall es una empresa que puede convertir los sueños en recuerdos reales, haciendo que la frontera entre realidad y memoria se difumine. Para Douglas Quaid la idea de hacer un viaje mental que le proporcione recuerdos de una vida como superespía puede ser la solución perfecta para contrarrestar su frustrante vida. Lo malo es que el proceso sale mal, y Quaid se convierte en un hombre perseguido por los agentes de un estado totalitario. En su huida se asocia con una luchadora rebelde, con el fin de encontrar al cabecilla de la resistencia clandestina.</desc>
     <credits>
@@ -721942,7 +722006,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elvengadordelfuturo.jpg" />
   </programme>
-  <programme start="20261202104400 -0300" stop="20261202132200 -0300" channel="1829">
+  <programme start="20261202102900 -0300" stop="20261202130700 -0300" channel="1829">
     <title>Minority Report: sentencia previa</title>
     <desc>En Washington, en el año 2054, la tecnología y los poderes psíquicos se han convertido en aliados insustituibles para la justicia, ya que en este tiempo, los criminales son identificados incluso antes de que den el mal paso. Nadie confía más en el sistema que el jefe de la unidad de Pre-crimen, John Anderton, hasta que él mismo es señalado como sospechoso de un futuro asesinato.</desc>
     <credits>
@@ -721970,7 +722034,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minorityreportsentenciaprevia.jpg" />
   </programme>
-  <programme start="20261202132200 -0300" stop="20261202152300 -0300" channel="1829">
+  <programme start="20261202130700 -0300" stop="20261202151100 -0300" channel="1829">
     <title>Rendirse jamás</title>
     <desc>En un intento por encajar en la nueva ciudad, Jack Tyler acepta la invitación de su compañera para acudir a una fiesta, en la que acaba inmerso en una dura pelea. Después de ser vencido y humillado por Ryan McDonald, un compañero le habla de un deporte conocido como Mixed Martial Arts (MMA) y le presenta a su mentor, Jean Roque, que lo acoge bajo su tutela. Con Jean aprenderá a ser disciplinado y paciente, claves que quizá le servirán para llegar a lo más alto y definirse a sí mismo.</desc>
     <credits>
@@ -721993,7 +722057,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rendirsejamas.jpg" />
   </programme>
-  <programme start="20261202152300 -0300" stop="20261202171300 -0300" channel="1829">
+  <programme start="20261202151100 -0300" stop="20261202170500 -0300" channel="1829">
     <title>Rendirse jamás 2: Combate final</title>
     <desc>Un ex boxeador, una estrella del MMA, un empleado de una tienda de discos y un luchador, comparten una cosa en común: la pasión por la ciencia salvaje y la lealtad al poco ortodoxo entrenador Case, un brillante ex campeón de la UFC venido a menos. Enseñándoles mucho más que cómo pelear, Case prepara a estos jóvenes para una competición llamada The Beatdown, organizada por el universitario y empresario local, Max.</desc>
     <credits>
@@ -722014,7 +722078,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rendirsejamas2combatefinal.jpg" />
   </programme>
-  <programme start="20261202171300 -0300" stop="20261202184900 -0300" channel="1829">
+  <programme start="20261202170500 -0300" stop="20261202184300 -0300" channel="1829">
     <title>Rendirse jamás 4: La revuelta</title>
     <desc>Una luchadora aficionada es secuestrada por un sindicato de traficantes especializado en luchas clandestinas de élite, donde su brutal captor la obliga a luchar o a enfrentarse a una muerte segura.</desc>
     <credits>
@@ -722038,7 +722102,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0829_fallback.jpg" />
   </programme>
-  <programme start="20261202184900 -0300" stop="20261202211800 -0300" channel="1829">
+  <programme start="20261202184300 -0300" stop="20261202211400 -0300" channel="1829">
     <title>Spider-Man: Lejos de casa</title>
     <desc>Peter Parker decide unirse a sus mejores amigos Ned, MJ y el resto de la pandilla en unas vacaciones europeas. Sin embargo, el plan de Peter de dejar atrás a los súper heroicos durante unas semanas se descarta rápidamente cuando acepta ayudar a Nick Fury a descubrir el misterio de varios ataques de criaturas elementales. Spider-Man y Mysterio unen fuerzas para luchar contra los estragos desatados en todo el continente, pero no todo es lo que parece.</desc>
     <credits>
@@ -722065,7 +722129,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>7</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/spidermanlejosdecasa.jpg" />
   </programme>
-  <programme start="20261202211800 -0300" stop="20261203000000 -0300" channel="1829">
+  <programme start="20261202211400 -0300" stop="20261203000000 -0300" channel="1829">
     <title>Spider-Man: Sin camino a casa</title>
     <desc>La identidad secreta de Peter Parker se revela al mundo entero. Desesperado por ayuda, Peter recurre al Doctor Strange para hacer que el mundo olvide que él es Spider-Man. Pero el hechizo sale terriblemente mal y destroza el multiverso, haciendo que villanos de mundos paralelos aparezcan para destruir el planeta.</desc>
     <credits>
@@ -722091,7 +722155,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/spidermansincaminoacasa.jpg" />
   </programme>
-  <programme start="20261203000000 -0300" stop="20261203014100 -0300" channel="1829">
+  <programme start="20261203000000 -0300" stop="20261203014700 -0300" channel="1829">
     <title>Venom 2: Carnage liberado</title>
     <desc>Eddie Brock y su simbionte Venom todavía están intentando descubrir cómo vivir juntos cuando un preso que está en el corredor de la muerte se infecta con un simbionte propio.</desc>
     <credits>
@@ -722117,7 +722181,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/venom2carnageliberado.jpg" />
   </programme>
-  <programme start="20261203014100 -0300" stop="20261203031900 -0300" channel="1829">
+  <programme start="20261203014700 -0300" stop="20261203032400 -0300" channel="1829">
     <title>Rendirse jamás 4: La revuelta</title>
     <desc>Una luchadora aficionada es secuestrada por un sindicato de traficantes especializado en luchas clandestinas de élite, donde su brutal captor la obliga a luchar o a enfrentarse a una muerte segura.</desc>
     <credits>
@@ -722141,7 +722205,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0829_fallback.jpg" />
   </programme>
-  <programme start="20261203031900 -0300" stop="20261203054600 -0300" channel="1829">
+  <programme start="20261203032400 -0300" stop="20261203055200 -0300" channel="1829">
     <title>Minority Report: sentencia previa</title>
     <desc>En Washington, en el año 2054, la tecnología y los poderes psíquicos se han convertido en aliados insustituibles para la justicia, ya que en este tiempo, los criminales son identificados incluso antes de que den el mal paso. Nadie confía más en el sistema que el jefe de la unidad de Pre-crimen, John Anderton, hasta que él mismo es señalado como sospechoso de un futuro asesinato.</desc>
     <credits>
@@ -722169,7 +722233,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/minorityreportsentenciaprevia.jpg" />
   </programme>
-  <programme start="20261203054600 -0300" stop="20261203074000 -0300" channel="1829">
+  <programme start="20261203055200 -0300" stop="20261203074700 -0300" channel="1829">
     <title>El protector</title>
     <desc>La brutal campaña de venganza de un hombre adquiere dimensiones nacionales cuando se descubre que es un antiguo agente de una poderosa organización clandestina conocida como &#x27;Los apicultores&#x27;.</desc>
     <credits>
@@ -722193,7 +722257,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elprotector.jpg" />
   </programme>
-  <programme start="20261203074000 -0300" stop="20261203080000 -0300" channel="1829">
+  <programme start="20261203074700 -0300" stop="20261203085400 -0300" channel="1829">
     <title>Hollywood One on One</title>
     <desc>Las celebridades de Hollywood dan cuenta de su vida personal y profesional, y se sinceran sobre sus próximos proyectos.</desc>
     <date>1993</date>
@@ -722202,31 +722266,25 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hollywoodoneonone.jpg" />
   </programme>
-  <programme start="20261203080000 -0300" stop="20261203093100 -0300" channel="1829">
-    <title>Twist</title>
-    <desc>El ladronzuelo favorito de Londres, Oliver Twist, ya es todo un adolescente. Luego de un encuentro cercano con la ley, el joven se fuga a Londres, donde conoce a una pandilla de estafadores que, bajo la tutela de Fagin, usan sus habilidades para llevar a cabo el robo del siglo.</desc>
+  <programme start="20261203085400 -0300" stop="20261203091900 -0300" channel="1829">
+    <title>Tesoros de garaje • Campesinos y riquezas</title>
+    <sub-title>Campesinos y riquezas</sub-title>
+    <desc>Campesinos y riquezas | El exboxeador Brandon Bernier y su esposa Lori intentan ganar los contenidos, a menudo alucinantes, de unidades de almacenamiento abandonadas en una subasta. Muñecas de vudú y taxidermia.</desc>
     <credits>
-      <director>Martin Owen</director>
-      <director>Tim Sykes</director>
-      <actor>Michael Caine</actor>
-      <actor>Rita Ora</actor>
-      <actor>Noel Clarke</actor>
-      <actor>Sophie Simnett</actor>
-      <actor>Jason Maza</actor>
-      <actor>Franz Drameh</actor>
-      <actor>David Walliams</actor>
-      <actor>Lena Headey</actor>
-      <actor>Raff Law</actor>
-      <actor>Alfredo Tavares</actor>
+      <director>Michael McNamara</director>
+      <director>Matthew Hobin</director>
+      <actor>Brandon Bernier</actor>
+      <actor>Lori Bernier</actor>
     </credits>
-    <date>2021</date>
-    <category>Drama</category>
-    <category>Crimen</category>
-    <country>Reino Unido</country>
-    <rating><value>12</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/twist.jpg" />
+    <date>2011</date>
+    <category>Coleccionables</category>
+    <category>Reality</category>
+    <country>EE. UU</country>
+    <episode-num system="onscreen">T1 E4</episode-num>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0829_fallback.jpg" />
   </programme>
-  <programme start="20261203093100 -0300" stop="20261203113400 -0300" channel="1829">
+  <programme start="20261203091900 -0300" stop="20261203112300 -0300" channel="1829">
     <title>Spider-Man: Un nuevo universo</title>
     <desc>El adolescente Miles Morales se convierte en el Hombre Araña de su realidad, cruzándose en su camino con cinco contrapartes de otras dimensiones para detener una amenaza de todas las realidades.</desc>
     <credits>
@@ -722255,7 +722313,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/spidermanunnuevouniverso.jpg" />
   </programme>
-  <programme start="20261203113400 -0300" stop="20261203135900 -0300" channel="1829">
+  <programme start="20261203112300 -0300" stop="20261203135000 -0300" channel="1829">
     <title>Spider-Man: Lejos de casa</title>
     <desc>Peter Parker decide unirse a sus mejores amigos Ned, MJ y el resto de la pandilla en unas vacaciones europeas. Sin embargo, el plan de Peter de dejar atrás a los súper heroicos durante unas semanas se descarta rápidamente cuando acepta ayudar a Nick Fury a descubrir el misterio de varios ataques de criaturas elementales. Spider-Man y Mysterio unen fuerzas para luchar contra los estragos desatados en todo el continente, pero no todo es lo que parece.</desc>
     <credits>
@@ -722282,7 +722340,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>7</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/spidermanlejosdecasa.jpg" />
   </programme>
-  <programme start="20261203135900 -0300" stop="20261203163600 -0300" channel="1829">
+  <programme start="20261203135000 -0300" stop="20261203162900 -0300" channel="1829">
     <title>Spider-Man: Sin camino a casa</title>
     <desc>La identidad secreta de Peter Parker se revela al mundo entero. Desesperado por ayuda, Peter recurre al Doctor Strange para hacer que el mundo olvide que él es Spider-Man. Pero el hechizo sale terriblemente mal y destroza el multiverso, haciendo que villanos de mundos paralelos aparezcan para destruir el planeta.</desc>
     <credits>
@@ -722308,7 +722366,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/spidermansincaminoacasa.jpg" />
   </programme>
-  <programme start="20261203163600 -0300" stop="20261203182200 -0300" channel="1829">
+  <programme start="20261203162900 -0300" stop="20261203181300 -0300" channel="1829">
     <title>Los perdedores</title>
     <desc>Un equipo de fuerzas especiales, tras ser traicionados sus integrantes por sus responsables y condenados a la muerte, se dedicarán a vengarse de la CIA a través de una serie de operaciones encubiertas contra la agencia y sus intereses.</desc>
     <credits>
@@ -722332,7 +722390,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/losperdedores.jpg" />
   </programme>
-  <programme start="20261203182200 -0300" stop="20261203200200 -0300" channel="1829">
+  <programme start="20261203181300 -0300" stop="20261203195700 -0300" channel="1829">
     <title>Un golpe con estilo</title>
     <desc>Willie, Joe y Al son tres amigos jubilados a los que el sistema les ha congelado su plan de pensiones. Desesperados porque no pueden pagar las facturas, están decididos a recuperar su dinero. Los tres ancianos deciden entonces arriesgarlo todo y embarcarse en un temerario plan que consiste en atracar al mismísimo banco que se quedó con su dinero.</desc>
     <credits>
@@ -722355,7 +722413,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ungolpeconestilo.jpg" />
   </programme>
-  <programme start="20261203200200 -0300" stop="20261203215700 -0300" channel="1829">
+  <programme start="20261203195700 -0300" stop="20261203215400 -0300" channel="1829">
     <title>Robo en las alturas</title>
     <desc>Arthur Shaw es un multimillonario inversor de Wall Street que se encuentra bajo arresto domiciliario en un lujoso rascacielos de la ciudad de Nueva York. El magnate ha sido acusado de apropiarse indebidamente del capital de otros inversores y de los fondos de pensiones de gente corriente. Josh Kovacs, gerente del inmueble y uno de los afectados, ha reunido un disparatado grupo de personas también estafadas para robar en el piso del tiburón financiero y así poder vengarse.</desc>
     <credits>
@@ -722379,7 +722437,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>7</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/roboenlasalturas.jpg" />
   </programme>
-  <programme start="20261203215700 -0300" stop="20261204000000 -0300" channel="1829">
+  <programme start="20261203215400 -0300" stop="20261204000000 -0300" channel="1829">
     <title>Megalodón</title>
     <desc>Un submarino de aguas profundas, que forma parte de un programa internacional, es atacado por una enorme criatura y queda averiado en el fondo de la fosa oceánica más profunda del Pacífico, con su tripulación atrapada en el interior. El tiempo se acaba y un oceanógrafo chino, el Dr. Chang, recluta a Jonas Taylor, un especialista en rescate en aguas profundas, en contra de los deseos de su hija Suyin que cree que puede rescatar a la tripulación por sus propios medios. Pero ambos deberán unir sus fuerzas para salvar a la tripulación y también al océano de una amenaza imparable: un tiburón prehistórico de 23 metros conocido con el nombre de Megalodón. Aunque se creía que estaba extinguido, el Meg está vivo y coleando... y está de caza. Cinco años antes, Jonas se había encontrado con esta misma criatura aterradora, pero nadie le creyó en ese momento. Ahora, Jonas debe enfrentarse a sus miedos para volver a las profundidades marinas... donde volverá a verse cara a cara con el depredador más temible de todos los tiempos.</desc>
     <credits>
@@ -722404,7 +722462,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>7</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megalodon.jpg" />
   </programme>
-  <programme start="20261204000000 -0300" stop="20261204020400 -0300" channel="1829">
+  <programme start="20261204000000 -0300" stop="20261204020700 -0300" channel="1829">
     <title>Megalodón 2: El gran abismo</title>
     <desc>Un equipo de investigación inicia una misión que va a explorar las profundidades más abismales del mar. Pero su viaje se convierte en caos cuando un malévolo operativo minero amenaza su misión y los obliga a librar una batalla de alto riesgo por la supervivencia. Enfrentados a colosales Megalodones y a implacables saqueadores medioambientales, el equipo correr más rápido, ser más astuto y nadar a mayor velocidad que sus despiadados depredadores en una trepidante carrera contra el tiempo.</desc>
     <credits>
@@ -722430,7 +722488,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megalodon2elgranabismo.jpg" />
   </programme>
-  <programme start="20261204020400 -0300" stop="20261204034200 -0300" channel="1829">
+  <programme start="20261204020700 -0300" stop="20261204034700 -0300" channel="1829">
     <title>Venom 2: Carnage liberado</title>
     <desc>Eddie Brock y su simbionte Venom todavía están intentando descubrir cómo vivir juntos cuando un preso que está en el corredor de la muerte se infecta con un simbionte propio.</desc>
     <credits>
@@ -722456,7 +722514,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/venom2carnageliberado.jpg" />
   </programme>
-  <programme start="20261204034200 -0300" stop="20261204053200 -0300" channel="1829">
+  <programme start="20261204034700 -0300" stop="20261204053900 -0300" channel="1829">
     <title>La monja 2</title>
     <desc>Cuatro años después de los últimos eventos, durante 1956, la hermana Irene sirve en un convento de Italia. El cardenal la busca para investigar la muerte de un sacerdote y una serie de fallecimientos en toda Europa, en apariencia ligados con un demonio. Paralelamente la joven tiene una visión de Maurice pidiéndole que lo salve. Por todos estos motivos, Irene deberá enfrentarse nuevamente a Valak.</desc>
     <credits>
@@ -722480,7 +722538,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamonja2.jpg" />
   </programme>
-  <programme start="20261204053200 -0300" stop="20261204072700 -0300" channel="1829">
+  <programme start="20261204053900 -0300" stop="20261204073600 -0300" channel="1829">
     <title>Blade II: Cazador de vampiros</title>
     <desc>Blade forma una alianza con un grupo de enemigos empedernidos con el fin de luchar contra los vampiros más poderosos.</desc>
     <credits>
@@ -722506,14 +722564,23 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0829_fallback.jpg" />
   </programme>
-  <programme start="20261204072700 -0300" stop="20261204080000 -0300" channel="1829">
-    <title>Hollywood One on One</title>
-    <desc>Las celebridades de Hollywood dan cuenta de su vida personal y profesional, y se sinceran sobre sus próximos proyectos.</desc>
-    <date>1993</date>
-    <category>Entretenimiento</category>
-    <category>Talk Show</category>
+  <programme start="20261204073600 -0300" stop="20261204080000 -0300" channel="1829">
+    <title>Tesoros de garaje • Guerra De Dinero</title>
+    <sub-title>Guerra De Dinero</sub-title>
+    <desc>Guerra De Dinero | Brandon y Lori se van a la guerra por la unidad de almacenamiento de un productor de discos y descubrir lo que podría ser una pieza invaluable de la historia del rock and roll.</desc>
+    <credits>
+      <director>Michael McNamara</director>
+      <director>Matthew Hobin</director>
+      <actor>Brandon Bernier</actor>
+      <actor>Lori Bernier</actor>
+    </credits>
+    <date>2011</date>
+    <category>Coleccionables</category>
+    <category>Reality</category>
+    <country>EE. UU</country>
+    <episode-num system="onscreen">T1 E1</episode-num>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hollywoodoneonone.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0829_fallback.jpg" />
   </programme>
   <programme start="20261204080000 -0300" stop="20261204090000 -0300" channel="1829">
     <title>Plan de escape: El rescate</title>
@@ -723884,7 +723951,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0829_fallback.jpg" />
   </programme>
-  <programme start="20261208192400 -0300" stop="20261208202400 -0300" channel="1829">
+  <programme start="20261208192400 -0300" stop="20261208213400 -0300" channel="1829">
     <title>Arma mortal 3</title>
     <desc>A Murtaugh sólo le faltan ocho días para retirarse, y Riggs sigue siendo el hombre audaz de siempre, experto combatiente e imán del peligro y las situaciones extremas jamás imaginadas. Esta vez tendrán que enfrentar a un enemigo que sabe cómo piensan y actúan los defensores de la ley: un ex-policía llamado Jack Trevis, quien se ha convertido en un criminal peligroso. Además, hay otro elemento que los pondrá a prueba: Lorna Cole, una sargento de asuntos internos, los investiga por hechos dudosos.</desc>
     <credits>
@@ -723906,6 +723973,28 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <country>Estados Unidos</country>
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/armamortal3.jpg" />
+  </programme>
+  <programme start="20261208213400 -0300" stop="20261208223400 -0300" channel="1829">
+    <title>Arma mortal 4</title>
+    <desc>Cuando un grupo de mercenarios sedientos de sangre comienzan a ir tras sus pasos, el dúo Riggs- Murtaugh deberá unirse a Leo Getz, Lorna Cole y un nuevo detective para ponerles fin a las Tríadas de una vez por todas.</desc>
+    <credits>
+      <director>Richard Donner</director>
+      <actor>Mel Gibson</actor>
+      <actor>Danny Glover</actor>
+      <actor>Joe Pesci</actor>
+      <actor>Rene Russo</actor>
+      <actor>Chris Rock</actor>
+      <actor>Jet Li</actor>
+      <actor>Steve Kahan</actor>
+      <actor>Kim Chan</actor>
+      <actor>Darlene Love</actor>
+      <actor>Traci Wolfe</actor>
+    </credits>
+    <date>1998</date>
+    <category>Acción</category>
+    <country>Estados Unidos</country>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/armamortal4.jpg" />
   </programme>
   <programme start="20261201131400 -0300" stop="20261201151200 -0300" channel="3829">
     <title>El protector</title>
@@ -727961,7 +728050,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
   </programme>
   <programme start="20261203104200 -0300" stop="20261203122500 -0300" channel="0830">
     <title>El Padre Trampitas</title>
-    <desc>Un sacerdote que se hace cargo de un orfanato,  tiene dificultades para mantenerlo con donaciones, y no puede pagar la renta. Entonces, recurre a los juegos de azar y llega a hacerse boxeador</desc>
+    <desc>Un sacerdote que se hace cargo de un orfanato tiene dificultades para mantenerlo con donaciones, y no puede pagar la renta. Entonces, recurre a los juegos de azar y llega a hacerse boxeador.</desc>
     <credits>
       <director>Pedro Galindo III</director>
       <actor>Adalberto Martínez</actor>
@@ -730300,6 +730389,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <date>1980</date>
     <category>Movie</category>
     <category>Drama</category>
+    <country>México</country>
     <rating><value>B</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0830_fallback.jpg" />
   </programme>
@@ -755579,7 +755669,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <date>2022</date>
     <category>Navidad</category>
     <country>Canadá,Estados Unidos</country>
-    <rating><value>+15</value></rating>
+    <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/destinonavidad.jpg" />
   </programme>
   <programme start="20261204141000 -0300" stop="20261204154500 -0300" channel="1834">
@@ -757280,7 +757370,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0834_fallback.jpg" />
   </programme>
-  <programme start="20261208202500 -0300" stop="20261208212500 -0300" channel="1834">
+  <programme start="20261208202500 -0300" stop="20261208220000 -0300" channel="1834">
     <title>Los novios de las Navidades pasadas</title>
     <desc>Es Navidad y Lauren Kim suele pasar las fiestas con su padre divorciado Leo y su madrastra Yung. Quien tiene una invitación permanente para pasar las fiestas con ellos es el mejor amigo de Lauren, Nate Sagar, un trabajador social.</desc>
     <credits>
@@ -757297,6 +757387,55 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
       <actor>Shannon McDonough</actor>
     </credits>
     <date>2021</date>
+    <category>Navidad</category>
+    <country>Canadá,Estados Unidos</country>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0834_fallback.jpg" />
+  </programme>
+  <programme start="20261208220000 -0300" stop="20261208234000 -0300" channel="1834">
+    <title>La Casa Navideña</title>
+    <desc>Un padre y una madre convocan a sus hijos adultos a su casa en Navidad para anunciarles sobre unas decisiones difíciles que deben tomar.</desc>
+    <credits>
+      <director>Michael Grossman</director>
+      <director>Will Gendemann</director>
+      <actor>Robert Buckley</actor>
+      <actor>Ana Ayora</actor>
+      <actor>Treat Williams</actor>
+      <actor>Sharon Lawrence</actor>
+      <actor>Jonathan Bennett</actor>
+      <actor>Brad Harder</actor>
+      <actor>Mattia Castrillo</actor>
+      <actor>Gabriela Zimmerman</actor>
+      <actor>Christopher Gauthier</actor>
+      <actor>Michelle Harrison</actor>
+    </credits>
+    <date>2020</date>
+    <category>Romance</category>
+    <category>Navidad</category>
+    <country>Estados Unidos,Canadá</country>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0834_fallback.jpg" />
+  </programme>
+  <programme start="20261208234000 -0300" stop="20261209004000 -0300" channel="1834">
+    <title>La Casa Navideña 2: La Competición</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <credits>
+      <director>R.C. Newey</director>
+      <director>Will Gendemann</director>
+      <actor>Robert Buckley</actor>
+      <actor>Ana Ayora</actor>
+      <actor>Treat Williams</actor>
+      <actor>Sharon Lawrence</actor>
+      <actor>Jonathan Bennett</actor>
+      <actor>Brad Harder</actor>
+      <actor>Mattia Castrillo</actor>
+      <actor>Michelle Harrison</actor>
+      <actor>Matthew James Dowden</actor>
+      <actor>Teryl Rothery</actor>
+    </credits>
+    <date>2021</date>
+    <category>Drama</category>
+    <category>Romance</category>
     <category>Navidad</category>
     <country>Canadá,Estados Unidos</country>
     <rating><value>TE</value></rating>
@@ -822185,7 +822324,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hawaiifive0.jpg" />
   </programme>
-  <programme start="20261208211000 -0300" stop="20261208221000 -0300" channel="1847">
+  <programme start="20261208211000 -0300" stop="20261208220500 -0300" channel="1847">
     <title>Criminal Minds • Lucky</title>
     <sub-title>Lucky</sub-title>
     <desc>Lucky | La búsqueda de un asesino en serie caníbal obliga a Morgan a cuestionarse sobre la fe; García conoce al hombre de sus sueños, pero su primera cita termina inesperadamente.</desc>
@@ -822206,6 +822345,76 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <episode-num system="onscreen">T3 E8</episode-num>
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/criminalminds.jpg" />
+  </programme>
+  <programme start="20261208220500 -0300" stop="20261208230000 -0300" channel="1847">
+    <title>Criminal Minds • Penelope</title>
+    <sub-title>Penelope</sub-title>
+    <desc>Penelope | El equipo trabaja para determinar si un asesino en serie está amenazando la vida de García.</desc>
+    <credits>
+      <director>Felix Alcala</director>
+      <actor>Joe Mantegna</actor>
+      <actor>Thomas Gibson</actor>
+      <actor>Paget Brewster</actor>
+      <actor>Shemar Moore</actor>
+      <actor>Matthew Gray Gubler</actor>
+      <actor>A.J. Cook</actor>
+      <actor>Kirsten Vangsness</actor>
+      <actor>Lola Glaudini</actor>
+    </credits>
+    <date>2007</date>
+    <category>Drama</category>
+    <category>Crimen</category>
+    <category>Misterio</category>
+    <episode-num system="onscreen">T3 E9</episode-num>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/criminalminds.jpg" />
+  </programme>
+  <programme start="20261208230000 -0300" stop="20261208235000 -0300" channel="1847">
+    <title>S.W.A.T • Twenty Squad</title>
+    <sub-title>Twenty Squad</sub-title>
+    <desc>Twenty Squad | Un grupo violento de extremistas busca vengarse haciendo estallar la mitad de Los Ángeles, con el riesgo de matar a miles de personas. Hondo se pregunta si aún tiene lo necesario para liderar el escuadrón.</desc>
+    <credits>
+      <director>Billy Gierhart</director>
+      <actor>Shemar Moore</actor>
+      <actor>Alex Russell</actor>
+      <actor>Jay Harrington</actor>
+      <actor>David Lim</actor>
+      <actor>Patrick St. Esprit</actor>
+      <actor>Rochelle Aytes</actor>
+      <actor>Anna Enger Ritch</actor>
+    </credits>
+    <date>2024</date>
+    <category>Acción</category>
+    <category>Drama</category>
+    <category>Crimen</category>
+    <country>Estados Unidos</country>
+    <episode-num system="onscreen">T7 E13</episode-num>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/swat.jpg" />
+  </programme>
+  <programme start="20261208235000 -0300" stop="20261209005000 -0300" channel="1847">
+    <title>9-1-1 • Death and Taxes</title>
+    <sub-title>Death and Taxes</sub-title>
+    <desc>Death and Taxes | El equipo acude a apagar el incendio producido en la oficina de un contador. Además, atienden a los heridos cuando un automóvil choca contra una procesión funeraria y, por otra parte, Athena entra en pánico cuando un sospechoso muere en su custodia.</desc>
+    <credits>
+      <actor>Angela Bassett</actor>
+      <actor>Peter Krause</actor>
+      <actor>Oliver Stark</actor>
+      <actor>Aisha Hinds</actor>
+      <actor>Kenneth Choi</actor>
+      <actor>Jennifer Love Hewitt</actor>
+      <actor>Ryan Guzman</actor>
+      <actor>Corinne Massiah</actor>
+      <actor>Elijah M. Cooper</actor>
+      <actor>Gavin McHugh</actor>
+    </credits>
+    <date>2023</date>
+    <category>Acción</category>
+    <category>Drama</category>
+    <country>EE. UU</country>
+    <episode-num system="onscreen">T6 E15</episode-num>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/911.jpg" />
   </programme>
   <programme start="20261201122000 -0300" stop="20261201131000 -0300" channel="2847">
     <title>NCIS: Los Ángeles • Contratado</title>
@@ -1026923,7 +1027132,7 @@ Andrés Gil</desc>
     <desc>Espacio informativo destinado a productores, campesinos y proveedores del campo. Las medidas que toma el gobierno nacional, boletines de precios y abastecimiento de alimentos, y toda la información pertinente al mundo rural.</desc>
     <date>2020</date>
     <category>Reportaje</category>
-    <rating><value>+15</value></rating>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261205143000 -0300" stop="20261205153000 -0300" channel="co0003">
@@ -1027209,7 +1027418,7 @@ Andrés Gil</desc>
     <desc>Espacio informativo destinado a productores, campesinos y proveedores del campo. Las medidas que toma el gobierno nacional, boletines de precios y abastecimiento de alimentos, y toda la información pertinente al mundo rural.</desc>
     <date>2020</date>
     <category>Reportaje</category>
-    <rating><value>+15</value></rating>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261206143000 -0300" stop="20261206153000 -0300" channel="co0003">
@@ -1027906,6 +1028115,26 @@ Escápate los lleva por rutas desconocidas y les muestra la otra cara de los lug
       <actor>Juan Diego Alvira</actor>
     </credits>
     <date>2023</date>
+    <category>Reportaje</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261208220000 -0300" stop="20261208230000 -0300" channel="co0003">
+    <title>Noticentro 1ra Emisión</title>
+    <desc>Las noticias más importantes de la actualidad.</desc>
+    <date>2015</date>
+    <category>Reportaje</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261208230000 -0300" stop="20261209000000 -0300" channel="co0003">
+    <title>Noticentro 1: emisión central</title>
+    <desc>Las mejores noticias del acontecer nacional e internacional, con información clara y objetiva.</desc>
+    <credits>
+      <actor>Claudia Palacios</actor>
+      <actor>Margarita Ortega</actor>
+    </credits>
+    <date>2020</date>
     <category>Reportaje</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
@@ -1030570,7 +1030799,7 @@ El lenguaje visual de ¿Cómo te afecta? es fresco, dinámico, basado en el esti
 Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de  jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo.</desc>
     <date>2026</date>
     <category>Especial</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comoteafecta.jpg" />
   </programme>
   <programme start="20261204183000 -0300" stop="20261204190000 -0300" channel="co0006">
@@ -1030588,7 +1030817,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <date>2022</date>
     <category>Reality</category>
     <category>Viajes</category>
-    <rating><value>+15</value></rating>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261204200000 -0300" stop="20261204205500 -0300" channel="co0006">
@@ -1030680,7 +1030909,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261205040000 -0300" stop="20261205043000 -0300" channel="co0006">
+  <programme start="20261205040000 -0300" stop="20261205050000 -0300" channel="co0006">
     <title>Teleantioquia Noticias</title>
     <desc>En su nueva etapa, Teleantioquia Noticias presenta información de una manera más profunda, más análisis, más contexto e investigación, y mayor participación noticiosa desde las regiones.</desc>
     <credits>
@@ -1030688,15 +1030917,6 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     </credits>
     <date>2002</date>
     <category>Reportaje</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261205043000 -0300" stop="20261205050000 -0300" channel="co0006">
-    <title>No es cuento</title>
-    <desc>Espacio de entrevistas para conocer las historias y testimonios de distintas figuras.</desc>
-    <date>2024</date>
-    <category>Entrevista</category>
-    <category>Talk Show</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
@@ -1030890,7 +1031110,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <date>2022</date>
     <category>Reality</category>
     <category>Viajes</category>
-    <rating><value>+15</value></rating>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261205170000 -0300" stop="20261205173000 -0300" channel="co0006">
@@ -1031247,7 +1031467,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <title>Conectando territorios</title>
     <desc>Se muestra cómo la conectividad, la formación digital y la innovación mejoran vidas en diferentes partes de Colombia.</desc>
     <category>Noticias</category>
-    <rating><value>+15</value></rating>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261206203000 -0300" stop="20261206210000 -0300" channel="co0006">
@@ -1031735,7 +1031955,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261208210000 -0300" stop="20261208220000 -0300" channel="co0006">
+  <programme start="20261208210000 -0300" stop="20261208214500 -0300" channel="co0006">
     <title>Teleantioquia Noticias</title>
     <desc>En su nueva etapa, Teleantioquia Noticias presenta información de una manera más profunda, más análisis, más contexto e investigación, y mayor participación noticiosa desde las regiones.</desc>
     <credits>
@@ -1031743,6 +1031963,39 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     </credits>
     <date>2002</date>
     <category>Reportaje</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261208214500 -0300" stop="20261208220000 -0300" channel="co0006">
+    <title>Teleantioquia Deportes</title>
+    <desc>La información más completa, eventos y los últimos acontecimientos sobre los deportes nacionales e internacionales son presentados por un equipo periodístico audaz y profesional.</desc>
+    <date>2013</date>
+    <category>Deportes</category>
+    <category>Acción</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261208220000 -0300" stop="20261208223000 -0300" channel="co0006">
+    <title>La Dra. Lau Vet, dejando huella</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Mascotas</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261208223000 -0300" stop="20261208233000 -0300" channel="co0006">
+    <title>La doctora Sara</title>
+    <desc>Se visitan granjas y otros fascinantes lugares para aprender acerca del cuidado de los animales y seguir promoviendo su bienestar.</desc>
+    <date>2024</date>
+    <category>Mascotas</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261208233000 -0300" stop="20261209003000 -0300" channel="co0006">
+    <title>La Dra. Lau Vet, dejando huella</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Mascotas</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
@@ -1036641,7 +1036894,7 @@ Escápate los lleva por rutas desconocidas y les muestra la otra cara de los lug
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261202023000 -0300" stop="20261202030000 -0300" channel="co0011">
@@ -1036692,7 +1036945,7 @@ Escápate los lleva por rutas desconocidas y les muestra la otra cara de los lug
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261202063000 -0300" stop="20261202073000 -0300" channel="co0011">
@@ -1036856,7 +1037109,7 @@ Escápate los lleva por rutas desconocidas y les muestra la otra cara de los lug
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261202163000 -0300" stop="20261202170000 -0300" channel="co0011">
@@ -1037194,7 +1037447,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261203163000 -0300" stop="20261203170000 -0300" channel="co0011">
@@ -1037319,7 +1037572,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261204023000 -0300" stop="20261204030000 -0300" channel="co0011">
@@ -1037529,7 +1037782,7 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261204163000 -0300" stop="20261204170000 -0300" channel="co0011">
@@ -1037654,7 +1037907,7 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261205023000 -0300" stop="20261205030000 -0300" channel="co0011">
@@ -1037711,7 +1037964,7 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261205070000 -0300" stop="20261205073000 -0300" channel="co0011">
@@ -1037840,7 +1038093,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <desc>Difusión de temas del sector agropecuario dentro de un contexto didáctico e informativo.</desc>
     <date>2011</date>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261205150000 -0300" stop="20261205153000 -0300" channel="co0011">
@@ -1037906,7 +1038159,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261205183000 -0300" stop="20261205190000 -0300" channel="co0011">
@@ -1037969,7 +1038222,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261205220000 -0300" stop="20261205230000 -0300" channel="co0011">
@@ -1037988,7 +1038241,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <desc>Se presentan consejos sobre temas legislativos, económicos y financieros.</desc>
     <date>2019</date>
     <category>Noticias</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261205233000 -0300" stop="20261206000000 -0300" channel="co0011">
@@ -1038062,7 +1038315,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261206033000 -0300" stop="20261206040000 -0300" channel="co0011">
@@ -1038126,7 +1038379,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261206070000 -0300" stop="20261206073000 -0300" channel="co0011">
@@ -1038220,7 +1038473,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261206130000 -0300" stop="20261206133000 -0300" channel="co0011">
@@ -1038311,7 +1038564,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261206183000 -0300" stop="20261206190000 -0300" channel="co0011">
@@ -1038374,7 +1038627,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261206220000 -0300" stop="20261206230000 -0300" channel="co0011">
@@ -1038467,7 +1038720,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261207033000 -0300" stop="20261207040000 -0300" channel="co0011">
@@ -1038531,7 +1038784,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261207070000 -0300" stop="20261207080000 -0300" channel="co0011">
@@ -1038690,7 +1038943,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261207163000 -0300" stop="20261207170000 -0300" channel="co0011">
@@ -1038815,7 +1039068,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261208023000 -0300" stop="20261208030000 -0300" channel="co0011">
@@ -1039027,7 +1039280,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2012</date>
     <category>Actualidad</category>
     <category>Reportaje</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
   </programme>
   <programme start="20261208163000 -0300" stop="20261208170000 -0300" channel="co0011">
@@ -1039098,6 +1039351,28 @@ Primer plano: interesante, impactante, informativo.</desc>
     <category>Reportaje</category>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hoyenelmundo.jpg" />
+  </programme>
+  <programme start="20261208220000 -0300" stop="20261208230000 -0300" channel="co0011">
+    <title>La otra cara de la moneda</title>
+    <desc>Espacio de opinión, debate y entrevistas, donde se abordan temas de interés y actualidad.</desc>
+    <date>2006</date>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0011_fallback.jpg" />
+  </programme>
+  <programme start="20261208230000 -0300" stop="20261209000000 -0300" channel="co0011">
+    <title>Cablenoticias edición central</title>
+    <desc>Noticiero central con lo último de la información sobre sociedad, política, economía y espectáculo.</desc>
+    <credits>
+      <actor>Ana María Serrano</actor>
+      <actor>Ana María Vélez</actor>
+      <actor>Paula Andrea Valencia</actor>
+    </credits>
+    <date>2013</date>
+    <category>Reportaje</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cablenoticiasedicioncentral.jpg" />
   </programme>
   <programme start="20261201120000 -0300" stop="20261201123000 -0300" channel="co0012">
     <title>Mucho animal</title>
@@ -1040502,7 +1040777,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261208213000 -0300" stop="20261208223000 -0300" channel="co0012">
+  <programme start="20261208213000 -0300" stop="20261208220000 -0300" channel="co0012">
     <title>El rollo de Fili</title>
     <desc>Un fascinante recorrido por los caminos y los lugares más bellos de Colombia.</desc>
     <date>2015</date>
@@ -1040510,6 +1040785,31 @@ Primer plano: interesante, impactante, informativo.</desc>
     <category>Viajes</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261208220000 -0300" stop="20261208233000 -0300" channel="co0012">
+    <title>Citynoticias de las 8</title>
+    <desc>Las últimas noticias del país y del mundo.</desc>
+    <credits>
+      <actor>Johnatan Nieto Blanco</actor>
+    </credits>
+    <date>2015</date>
+    <category>Reportaje</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261208233000 -0300" stop="20261209003000 -0300" channel="co0012">
+    <title>Los del barrio</title>
+    <desc>Marco y Adrián son dos buenos amigos del barrio que comparten muchas aventuras y un talento en la música que nunca han podido demostrar, hasta que una gran oportunidad toca su puerta y deberán enfrentarse entre ellos en un conocido reality musical.</desc>
+    <credits>
+      <actor>Tula Rodríguez</actor>
+      <actor>Christian Domínguez</actor>
+      <actor>Erick Elera</actor>
+      <actor>Orlando Fundichely</actor>
+    </credits>
+    <date>2008</date>
+    <category>Drama</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/losdelbarrio.jpg" />
   </programme>
   <programme start="20261201130000 -0300" stop="20261201133000 -0300" channel="co0014">
     <title>Jóvenes que transforman</title>
@@ -1079603,6 +1079903,45 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2022</date>
     <category>Reportaje</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261208220000 -0300" stop="20261208224500 -0300" channel="mx0012">
+    <title>Milenio noticias con Alma Paola Wong</title>
+    <desc>Lo más relevante de la noticia nacional e internacional.</desc>
+    <date>2019</date>
+    <category>Reportaje</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261208224500 -0300" stop="20261208230000 -0300" channel="mx0012">
+    <title>Multiverso</title>
+    <desc>El parque Bicentenario se viste de gala para recibir la segunda edición del festival Multiverso. Artistas como Jorge Medina, Banda Cuisillos, El Fantasma, Sonido Pirata, Toy Selecta son parte del elenco que deleitará al público asistente.</desc>
+    <date>2023</date>
+    <category>Musica</category>
+    <category>Entretenimiento</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261208230000 -0300" stop="20261208234500 -0300" channel="mx0012">
+    <title>Milenio Noticias con Pedro Gamboa</title>
+    <desc>Las últimas noticias nacionales e internacionales junto a un anfitrión que informa objetiva y acertadamente.</desc>
+    <credits>
+      <actor>Pedro Gamboa</actor>
+    </credits>
+    <date>2022</date>
+    <category>Reportaje</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261208234500 -0300" stop="20261209004500 -0300" channel="mx0012">
+    <title>Milenio Negocios</title>
+    <desc>Un espacio en el que se brinda información sobre el mundo de los negocios de la mano de expertos.</desc>
+    <date>2016</date>
+    <category>Entrevista</category>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <category>Empresarial</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
