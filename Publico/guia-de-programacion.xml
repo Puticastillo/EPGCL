@@ -535714,6 +535714,7 @@ Diarios de un nómada es adrenalina, paisajes y experiencias, pero también Hist
     <date>2018</date>
     <category>Movie</category>
     <category>Thriller</category>
+    <country>Reino Unido</country>
     <rating><value>B15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/10x10.jpg" />
   </programme>
@@ -659706,7 +659707,7 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
   </programme>
   <programme start="20261208202500 -0300" stop="20261208220000 -0300" channel="1810">
     <title>12 días de Nochebuena</title>
-    <desc>Santa le da a un exitoso hombre de negocios doce oportunidades de revivir el mismo día para que pueda reparar sus relaciones dañadas con sus seres queridos.</desc>
+    <desc>Un exitoso empresario recibe un regalo de Santa Claus tras sufrir un accidente de auto justo en Nochebuena: 12 oportunidades para revivir el mismo día y reparar las dañadas relaciones con sus seres queridos.</desc>
     <credits>
       <director>Dustin Rikert</director>
       <actor>Kelsey Grammer</actor>
@@ -659734,8 +659735,9 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
     <category>Movie</category>
     <category>Holiday</category>
     <category>Fantasy</category>
+    <country>Canadá</country>
     <rating><value>A</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0810_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/12diasdenochebuena.jpg" />
   </programme>
   <programme start="20261208220000 -0300" stop="20261209002400 -0300" channel="1810">
     <title>Creed: Corazón de campeón</title>
@@ -693070,10 +693072,23 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
   </programme>
   <programme start="20261205060000 -0300" stop="20261205075000 -0300" channel="0819">
     <title>Mi vida a los diecisiete</title>
-    <desc>Nadine y Krista asisten a la misma escuela secundaria y son amigas íntimas. Sin embargo, su relación peligra cuando Nadine descubre que Krista ha empezado a salir con su hermano mayor.</desc>
+    <desc>Todo el mundo sabe que crecer es difícil, y la vida no es más fácil para la estudiante de secundaria Nadine, quien ya se encuentra en una situación incómoda cuando su hermano Darian comienza a salir con su mejor amiga Krista. De repente, Nadine se siente más sola que nunca, hasta que la amistad inesperada de un chico reflexivo le da un atisbo de esperanza de que las cosas podrían no ser tan terribles después de todo.</desc>
+    <credits>
+      <director>Kelly Fremon Craig</director>
+      <actor>Hailee Steinfeld</actor>
+      <actor>Woody Harrelson</actor>
+      <actor>Haley Lu Richardson</actor>
+      <actor>Blake Jenner</actor>
+      <actor>Kyra Sedgwick</actor>
+      <actor>Hayden Szeto</actor>
+      <actor>Alexander Calvert</actor>
+      <actor>Eric Keenleyside</actor>
+    </credits>
+    <date>2016</date>
     <category>Comedy drama</category>
+    <country>Estados Unidos</country>
     <rating><value>14A</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0819_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mividaalosdiecisiete.jpg" />
   </programme>
   <programme start="20261205075000 -0300" stop="20261205094000 -0300" channel="0819">
     <title>La casa con un reloj en sus paredes</title>
@@ -726815,9 +726830,21 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
   </programme>
   <programme start="20261203141300 -0300" stop="20261203160900 -0300" channel="0830">
     <title>El cara parchada</title>
-    <desc>Un joven deberá luchar contra su amargura, al mismo tiempo que busca a su padre, un hombre desquiciado que no ha aceptado la paternidad del muchacho, a quien ha marcado en la frente con un hierro caliente al rojo vivo.</desc>
+    <desc>José Mercado, alias Joe, quien se desempeña como capataz de una hacienda, se venga del dueño de ésta, don Cruz, ya que éste se quedó con la propiedad de su padre. Joe se enamora de María con quien procrea un hijo y el cual crece al lado de su madre. Pero éste es marcado por su propio padre con un fierro caliente en pleno rostro. Joe llega a convertirse en un hombre rico y muere arrepentido de todo lo que hizo. Mientras madre e hijo se reencuentran para siempre.</desc>
+    <credits>
+      <director>Alberto Mariscal</director>
+      <actor>Julio Alemán</actor>
+      <actor>Federico Villa</actor>
+      <actor>Norma Herrera</actor>
+      <actor>Lorenzo de Monteclaro</actor>
+      <actor>Lilia Prado</actor>
+      <actor>Narciso Busquets</actor>
+      <actor>Freddy Fernández &#x27;El Pichi&#x27;</actor>
+      <actor>Gabriel González</actor>
+    </credits>
     <date>1980</date>
     <category>Drama</category>
+    <country>México</country>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0830_fallback.jpg" />
   </programme>
   <programme start="20261203160900 -0300" stop="20261203174600 -0300" channel="0830">
@@ -860252,7 +860279,7 @@ Soledade guarda un secreto que solo Jesus conoce: André es su hijo ilegítimo, 
   </programme>
   <programme start="20261203021500 -0300" stop="20261203035000 -0300" channel="0870">
     <title>Entre rojas</title>
-    <desc>Una joven de buena familia es condenada a pasar diez años en prisión debido a su relación con un militante político.</desc>
+    <desc>Madrid, 1974. Lucía de Quiros, una atractiva joven de familia acomodada, es detenida por la policía por ocultar documentos presuntamente subversivos pertenecientes a su novio, un militante de izquierdas. Pese a que su padre es abogado, no consigue ponerla en libertad, y Lucía es ingresada en una cárcel de mujeres. Allí entablará amistad con un grupo de presas encarceladas por defender sus ideas.</desc>
     <credits>
       <director>Azucena Rodríguez</director>
       <actor>Penélope Cruz</actor>
@@ -860266,8 +860293,9 @@ Soledade guarda un secreto que solo Jesus conoce: André es su hijo ilegítimo, 
     <category>Movie</category>
     <category>Drama</category>
     <category>Historical drama</category>
+    <country>España</country>
     <rating><value>B</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0870_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/entrerojas.jpg" />
   </programme>
   <programme start="20261203035000 -0300" stop="20261203053500 -0300" channel="0870">
     <title>El lápiz del carpintero</title>
@@ -860991,7 +861019,7 @@ Más allá del jardín (título original en inglés: Over the Garden Wall) es un
   </programme>
   <programme start="20261205034000 -0300" stop="20261205051500 -0300" channel="0870">
     <title>Juego de Luna</title>
-    <desc>La hija de un jugador de póquer necesita ganarse la vida, y decide jugar a las cartas contra el asesino de su padre.</desc>
+    <desc>La hija de un jugador de póquer frecuenta los casinos para ganarse la vida del único modo que ha aprendido: jugando.</desc>
     <credits>
       <director>Mónica Laguna</director>
       <actor>Ana Torrent</actor>
@@ -861009,6 +861037,7 @@ Más allá del jardín (título original en inglés: Over the Garden Wall) es un
     <date>2001</date>
     <category>Movie</category>
     <category>Drama</category>
+    <country>España</country>
     <rating><value>B</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0870_fallback.jpg" />
   </programme>
@@ -869808,8 +869837,21 @@ Más allá del jardín (título original en inglés: Over the Garden Wall) es un
   <programme start="20261208054300 -0300" stop="20261208070500 -0300" channel="0973">
     <title>Cardcaptor Sakura: la película</title>
     <desc>Peripecias alrededor del viaje que Sakura obtiene en una tómbola con destino a Hong-Kong, acompañada por Shaoran, Meiling, Tomoyo, Yukito, Touya y Kero. Ahora Sakura debe enfrentarse con una hechicera que estaba buscando a Clow y que se le aparecía en sus sueños.</desc>
+    <credits>
+      <director>浅香守生</director>
+      <actor>丹下桜</actor>
+      <actor>Aya Hisakawa</actor>
+      <actor>岩男潤子</actor>
+      <actor>くまいもとこ</actor>
+      <actor>Tomokazu Seki</actor>
+      <actor>緒方恵美</actor>
+      <actor>ゆかな</actor>
+      <actor>Hideyuki Tanaka</actor>
+    </credits>
+    <date>1999</date>
     <category>MOVIES</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0973_fallback.jpg" />
+    <country>Japón</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cardcaptorsakuralapelicula.jpg" />
   </programme>
   <programme start="20261208070500 -0300" stop="20261208083500 -0300" channel="0973">
     <title>My Next Life as a Villainess: All Routes Lead to Doom! The Movie</title>
@@ -1101256,11 +1101298,23 @@ Serie que busca que los niños en edad preescolar se interesen por llevar una di
   </programme>
   <programme start="20261204000000 -0300" stop="20261204020000 -0300" channel="sv0003">
     <title>12 días de Nochebuena</title>
-    <desc>Santa le da a un exitoso hombre de negocios 12 oportunidades de revivir el mismo día para poder reparar las dañadas relaciones con sus seres queridos.</desc>
+    <desc>Un exitoso empresario recibe un regalo de Santa Claus tras sufrir un accidente de auto justo en Nochebuena: 12 oportunidades para revivir el mismo día y reparar las dañadas relaciones con sus seres queridos.</desc>
+    <credits>
+      <director>Dustin Rikert</director>
+      <actor>Kelsey Grammer</actor>
+      <actor>Spencer Grammer</actor>
+      <actor>Mitch Poulos</actor>
+      <actor>Uschi Umscheid</actor>
+      <actor>Mark Jacobson</actor>
+      <actor>Diana Toshiko</actor>
+      <actor>Stewart Scott</actor>
+      <actor>Daym Drops</actor>
+    </credits>
     <date>2022</date>
     <category>Comedia</category>
+    <country>Canadá</country>
     <rating><value>6.2</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/12diasdenochebuena.jpg" />
   </programme>
   <programme start="20261204020000 -0300" stop="20261204030000 -0300" channel="sv0003">
     <title>El noticiero - Estelar</title>
