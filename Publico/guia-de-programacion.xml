@@ -328834,14 +328834,21 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <episode-num system="onscreen">T33 E1</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261206223000 -0300" stop="20261206233000 -0300" channel="0401">
+  <programme start="20261206223000 -0300" stop="20261206224500 -0300" channel="0401">
     <title>Post Ascenso • San Luis vs Deportes Recoleta - Liguilla de Ascenso Caixun 2026- Semifinal Vuelta</title>
     <sub-title>San Luis vs Deportes Recoleta - Liguilla de Ascenso Caixun 2026- Semifinal Vuelta</sub-title>
     <desc>San Luis vs Deportes Recoleta - Liguilla de Ascenso Caixun 2026- Semifinal Vuelta | La información de este programa no se encuentra disponible.</desc>
     <episode-num system="onscreen">Episodio 415</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/postascenso.jpg" />
   </programme>
-  <programme start="20261206233000 -0300" stop="20261207000000 -0300" channel="0401">
+  <programme start="20261206224500 -0300" stop="20261206234500 -0300" channel="0401">
+    <title>Todos Somos Técnicos • 06-12-2026</title>
+    <sub-title>06-12-2026</sub-title>
+    <desc>Repetición ║ 06-12-2026 | La información de este programa no se encuentra disponible.</desc>
+    <episode-num system="onscreen">Episodio 1956</episode-num>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_todossomostecnicos.jpg" />
+  </programme>
+  <programme start="20261206234500 -0300" stop="20261207000000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
@@ -476624,7 +476631,7 @@ Escápate los lleva por rutas desconocidas y les muestra la otra cara de los lug
   </programme>
   <programme start="20261205210000 -0300" stop="20261205230000 -0300" channel="0616">
     <title>The Tuxedo</title>
-    <desc>Un taxista usa un dispositivo para combatir a un villano que desea envenenar el abastecimiento de agua del mundo.</desc>
+    <desc>Jimmy Tong aprende que solamente existe una regla cuando se trabaja para el playboy millonario Clark Devlin: Nunca tocar SU preciado smoking de Devlin. Pero cuando Devlin es puesto temporalmente fuera de la comisión por un accidente explosivo, Jimmy se viste con el smoking y pronto descubre que este juego extraordinario puede ser mas que una correa negra, un lazo negro. Repentinamente es empujado hacia el peligroso mundo del espionaje, junto con una novata, experimentada incluso menos que él, Jimmy se convierte en un agente secreto impecablemente vestido.</desc>
     <credits>
       <director>Kevin Donovan</director>
       <actor>Jackie Chan</actor>
@@ -476658,8 +476665,9 @@ Escápate los lleva por rutas desconocidas y les muestra la otra cara de los lug
     <category>Adventure</category>
     <category>Martial arts</category>
     <category>Thriller</category>
+    <country>Estados Unidos</country>
     <rating><value>B</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/thetuxedo.jpg" />
   </programme>
   <programme start="20261205230000 -0300" stop="20261205233000 -0300" channel="0616">
     <title>Fútbol central</title>
@@ -480096,9 +480104,22 @@ Escápate los lleva por rutas desconocidas y les muestra la otra cara de los lug
   </programme>
   <programme start="20261205210000 -0300" stop="20261205230000 -0300" channel="1616">
     <title>The Tuxedo</title>
-    <desc>Feature Film • 2002. Un elegante traje da habilidades extraordinarias a un chofer.</desc>
+    <desc>Jimmy Tong aprende que solamente existe una regla cuando se trabaja para el playboy millonario Clark Devlin: Nunca tocar SU preciado smoking de Devlin. Pero cuando Devlin es puesto temporalmente fuera de la comisión por un accidente explosivo, Jimmy se viste con el smoking y pronto descubre que este juego extraordinario puede ser mas que una correa negra, un lazo negro. Repentinamente es empujado hacia el peligroso mundo del espionaje, junto con una novata, experimentada incluso menos que él, Jimmy se convierte en un agente secreto impecablemente vestido.</desc>
+    <credits>
+      <director>Kevin Donovan</director>
+      <actor>Jackie Chan</actor>
+      <actor>Jennifer Love Hewitt</actor>
+      <actor>Jason Isaacs</actor>
+      <actor>Debi Mazar</actor>
+      <actor>Ritchie Coster</actor>
+      <actor>Peter Stormare</actor>
+      <actor>Mia Cottet</actor>
+      <actor>Romany Malco</actor>
+    </credits>
+    <date>2002</date>
     <category>Feature Film • 2002</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0616_fallback.jpg" />
+    <country>Estados Unidos</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/thetuxedo.jpg" />
   </programme>
   <programme start="20261205230000 -0300" stop="20261205233000 -0300" channel="1616">
     <title>Fútbol central • Capítulo 106</title>
@@ -495176,6 +495197,7 @@ Jorge (Raúl Arévalo) se imaginaba a su edad casado por la iglesia, con hijos y
     <title>Infierno en Alabama</title>
     <desc>Una mujer abandona a su esposo e hijos en Alabama para vivir junto a su nuevo amor en Inglaterra. Treinta años después, su última voluntad es ser enterrada en la tierra que abandono. ¿Podrán ambos hombres y familias pasar estos momentos juntos.</desc>
     <credits>
+      <director>Billy Bob Thornton</director>
       <actor>Kevin Bacon</actor>
       <actor>John Hurt</actor>
       <actor>Robert Duvall</actor>
@@ -495195,7 +495217,7 @@ Jorge (Raúl Arévalo) se imaginaba a su edad casado por la iglesia, con hijos y
     <date>2012</date>
     <category>Drama</category>
     <country>EE. UU</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0622_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/infiernoenalabama.jpg" />
   </programme>
   <programme start="20261207002000 -0300" stop="20261207010000 -0300" channel="0622">
     <title>Europa Europa</title>
@@ -693913,6 +693935,7 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
     <sub-title>Caminos cruzados</sub-title>
     <desc>Caminos cruzados | Tras una tragedia familiar, el agente especial Tom Brandis se ve obligado a regresar al trabajo de campo y lidera un nuevo grupo que investiga una serie de robos.</desc>
     <credits>
+      <director>Brad Ingelsby</director>
       <actor>Mark Ruffalo</actor>
       <actor>Tom Pelphrey</actor>
       <actor>Emilia Jones</actor>
@@ -693927,15 +693950,17 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
     <date>2025</date>
     <category>Drama</category>
     <category>Crimen</category>
+    <country>Estados Unidos</country>
     <episode-num system="onscreen">T1 E1</episode-num>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0817_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/taskunidadespecial.jpg" />
   </programme>
   <programme start="20261210172500 -0300" stop="20261210182900 -0300" channel="0817">
     <title>Task: Unidad Especial • Declaraciones familiares</title>
     <sub-title>Declaraciones familiares</sub-title>
     <desc>Declaraciones familiares | La familia de Tom se prepara para el juicio. Robbie se enfrenta a un dilema. Maeve toma una decisión crucial que podría cambiar las cosas.</desc>
     <credits>
+      <director>Brad Ingelsby</director>
       <actor>Mark Ruffalo</actor>
       <actor>Tom Pelphrey</actor>
       <actor>Emilia Jones</actor>
@@ -693950,15 +693975,17 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
     <date>2025</date>
     <category>Drama</category>
     <category>Crimen</category>
+    <country>Estados Unidos</country>
     <episode-num system="onscreen">T1 E2</episode-num>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0817_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/taskunidadespecial.jpg" />
   </programme>
   <programme start="20261210182900 -0300" stop="20261210193300 -0300" channel="0817">
     <title>Task: Unidad Especial • Nadie es más fuerte que el perdón</title>
     <sub-title>Nadie es más fuerte que el perdón</sub-title>
     <desc>Nadie es más fuerte que el perdón | Robbie y Cliff intentan encontrar un posible comprador. Tom y Grasso se sinceran con los Corazones Oscuros. Aleah y Lizzie interrogan a los excompañeros de trabajo de Peaches. Una redada lleva a Tom a una revelación impactante.</desc>
     <credits>
+      <director>Brad Ingelsby</director>
       <actor>Mark Ruffalo</actor>
       <actor>Tom Pelphrey</actor>
       <actor>Emilia Jones</actor>
@@ -693973,15 +694000,17 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
     <date>2025</date>
     <category>Drama</category>
     <category>Crimen</category>
+    <country>Estados Unidos</country>
     <episode-num system="onscreen">T1 E3</episode-num>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0817_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/taskunidadespecial.jpg" />
   </programme>
   <programme start="20261210193300 -0300" stop="20261210204100 -0300" channel="0817">
     <title>Task: Unidad Especial • Todos los caminos</title>
     <sub-title>Todos los caminos</sub-title>
     <desc>Todos los caminos | Tom cuestiona la lealtad de su equipo de fuerza especial. Perry investiga a su propia pandilla en busca de respuestas y descubre una verdad impactante.</desc>
     <credits>
+      <director>Brad Ingelsby</director>
       <actor>Mark Ruffalo</actor>
       <actor>Tom Pelphrey</actor>
       <actor>Emilia Jones</actor>
@@ -693996,15 +694025,17 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
     <date>2025</date>
     <category>Drama</category>
     <category>Crimen</category>
+    <country>Estados Unidos</country>
     <episode-num system="onscreen">T1 E4</episode-num>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0817_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/taskunidadespecial.jpg" />
   </programme>
   <programme start="20261210204100 -0300" stop="20261210215000 -0300" channel="0817">
     <title>Task: Unidad Especial • Errantes</title>
     <sub-title>Errantes</sub-title>
     <desc>Errantes | Con la ayuda de un testigo ocular, Tom y su equipo se acercan cada vez más a resolver el caso. Perry visita a Maeve, mientras Robbie pone en marcha su plan. Más tarde, Tom sigue una pista que lo lleva por un camino peligroso.</desc>
     <credits>
+      <director>Brad Ingelsby</director>
       <actor>Mark Ruffalo</actor>
       <actor>Tom Pelphrey</actor>
       <actor>Emilia Jones</actor>
@@ -694019,15 +694050,17 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
     <date>2025</date>
     <category>Drama</category>
     <category>Crimen</category>
+    <country>Estados Unidos</country>
     <episode-num system="onscreen">T1 E5</episode-num>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0817_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/taskunidadespecial.jpg" />
   </programme>
   <programme start="20261210215000 -0300" stop="20261210225500 -0300" channel="0817">
     <title>Task: Unidad Especial • Más allá de las ideas del bien y el mal, existe un río</title>
     <sub-title>Más allá de las ideas del bien y el mal, existe un río</sub-title>
     <desc>Más allá de las ideas del bien y el mal, existe un río | La Unidad Especial, los Dark Hearts y Robbie convergen en el bosque, lo que da lugar a un dramático enfrentamiento con consecuencias de gran alcance.</desc>
     <credits>
+      <director>Brad Ingelsby</director>
       <actor>Mark Ruffalo</actor>
       <actor>Tom Pelphrey</actor>
       <actor>Emilia Jones</actor>
@@ -694042,15 +694075,17 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
     <date>2025</date>
     <category>Drama</category>
     <category>Crimen</category>
+    <country>Estados Unidos</country>
     <episode-num system="onscreen">T1 E6</episode-num>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0817_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/taskunidadespecial.jpg" />
   </programme>
   <programme start="20261210225500 -0300" stop="20261210235500 -0300" channel="0817">
     <title>Task: Unidad Especial • Una voz apacible y delicada</title>
     <sub-title>Una voz apacible y delicada</sub-title>
     <desc>Una voz apacible y delicada | Brad Ingelsby presenta esta serie original de HBO protagonizada por Mark Ruffalo como Tom Brandis, un agente del FBI radicado en los suburbios de Filadelfia cuya vida ha sido recientemente trastocada por una tragedia.</desc>
     <credits>
+      <director>Brad Ingelsby</director>
       <actor>Mark Ruffalo</actor>
       <actor>Tom Pelphrey</actor>
       <actor>Emilia Jones</actor>
@@ -694065,9 +694100,10 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
     <date>2025</date>
     <category>Drama</category>
     <category>Crimen</category>
+    <country>Estados Unidos</country>
     <episode-num system="onscreen">T1 E7</episode-num>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0817_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/taskunidadespecial.jpg" />
   </programme>
   <programme start="20261203130500 -0300" stop="20261203145000 -0300" channel="0818">
     <title>EPiC: Elvis Presley in Concert</title>
@@ -738175,7 +738211,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
   </programme>
   <programme start="20261204171400 -0300" stop="20261204184700 -0300" channel="1832">
     <title>Madagascar: Escape 2 Africa</title>
-    <desc>Alex, Marty y el resto de animales del zoológico de Nueva York conocen a otras de sus especies por primera vez después de estrellarse en el continente africano.</desc>
+    <desc>El león Alex, la cebra Marty, la jirafa Melman y la hipopótamo Gloria permanecen en Madagascar a la espera de regresar a su zoológico. En su empeño por volver a casa, arreglan un viejo aeroplano, que les hará llegar hasta las inmensas llanuras africanas.</desc>
     <credits>
       <director>Eric Darnell</director>
       <director>Tom McGrath</director>
@@ -738209,8 +738245,9 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <category>Children</category>
     <category>Comedy</category>
     <category>Adventure</category>
+    <country>Estados Unidos</country>
     <rating><value>AA</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0832_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/madagascarescape2africa.jpg" />
   </programme>
   <programme start="20261204184700 -0300" stop="20261204203000 -0300" channel="1832">
     <title>Madagascar 3: Los fugitivos</title>
@@ -841914,8 +841951,23 @@ Columbus,  un estudiante universitario poco social, se dirige hacia casa de sus 
   </programme>
   <programme start="20261204234500 -0300" stop="20261205011100 -0300" channel="0852">
     <title>Actividad Paranormal</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0852_fallback.jpg" />
+    <desc>Una pareja feliz, joven y de clase media ve su vida atormentada por un espíritu demoníaco. Ella es una estudiante que está punto de graduarse como profesora, y él, un corredor de bolsa que trabaja desde su casa. Viven desde hace tres años en una casa que hasta el momento les parecía completamente normal; pero, inesperadamente, extraños fenómenos paranormales empiezan a perturbar su vida.</desc>
+    <credits>
+      <director>Oren Peli</director>
+      <actor>Katie Featherston</actor>
+      <actor>Micah Sloat</actor>
+      <actor>Mark Fredrichs</actor>
+      <actor>Amber Armstrong</actor>
+      <actor>Ashley Palmer</actor>
+      <actor>Crystal Cartwright</actor>
+      <actor>Spencer Marks</actor>
+      <actor>Randy McDowell</actor>
+    </credits>
+    <date>2009</date>
+    <category>Terror</category>
+    <category>Misterio</category>
+    <country>Estados Unidos</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/actividadparanormal.jpg" />
   </programme>
   <programme start="20261205011100 -0300" stop="20261205031200 -0300" channel="0852">
     <title>Agente Bajo Fuego</title>
@@ -857874,7 +857926,7 @@ Soledade guarda un secreto que solo Jesus conoce: André es su hijo ilegítimo, 
   </programme>
   <programme start="20261210153400 -0300" stop="20261210171300 -0300" channel="0868">
     <title>Cuando los hijos se van</title>
-    <desc>Un hogar es sacudido por la conflictiva emigración de los hijos a la capital para buscar mejores vidas.</desc>
+    <desc>Un rígido juez se molesta con sus hijos, con Federico porque prefiere cantar que estudiar, con sus hijas Claudia y Patricia porque se llevan mejor con su madre, y con Amalia porque se enamora de un ingeniero. El juez, después de varios acontecimientos, reconoce sus errores y la familia se reúne en navidad incluso Amalia ya casada y Federico con su novia.</desc>
     <credits>
       <director>Julián Soler</director>
       <actor>Alberto Vázquez</actor>
@@ -857894,7 +857946,7 @@ Soledade guarda un secreto que solo Jesus conoce: André es su hijo ilegítimo, 
     <category>Drama</category>
     <country>México</country>
     <rating><value>A</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0868_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuandoloshijossevan.jpg" />
   </programme>
   <programme start="20261210171300 -0300" stop="20261210183600 -0300" channel="0868">
     <title>La ilusión viaja en tranvía</title>
