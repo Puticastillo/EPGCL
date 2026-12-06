@@ -21353,7 +21353,15 @@ La serie refleja también la compleja situación de la ciudad de Miami, combinan
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0119_fallback.jpg" />
   </programme>
-  <programme start="20261212180000 -0300" stop="20261212190000 -0300" channel="0119">
+  <programme start="20261212180000 -0300" stop="20261212220000 -0300" channel="0119">
+    <title>Docu</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Especial</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0119_fallback.jpg" />
+  </programme>
+  <programme start="20261212220000 -0300" stop="20261212230000 -0300" channel="0119">
     <title>Docu</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <date>2026</date>
@@ -22224,7 +22232,7 @@ La serie refleja también la compleja situación de la ciudad de Miami, combinan
     <date>2024</date>
     <category>Novela</category>
     <episode-num system="onscreen">T1 E85</episode-num>
-    <rating><value>14</value></rating>
+    <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alsurdelcorazon.jpg" />
   </programme>
   <programme start="20261207050000 -0300" stop="20261207060000 -0300" channel="0121">
@@ -22333,7 +22341,7 @@ La serie refleja también la compleja situación de la ciudad de Miami, combinan
     <date>2024</date>
     <category>Novela</category>
     <episode-num system="onscreen">T1 E85</episode-num>
-    <rating><value>14</value></rating>
+    <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alsurdelcorazon.jpg" />
   </programme>
   <programme start="20261207100000 -0300" stop="20261207110000 -0300" channel="0121">
@@ -22436,7 +22444,7 @@ La serie refleja también la compleja situación de la ciudad de Miami, combinan
     <date>2024</date>
     <category>Novela</category>
     <episode-num system="onscreen">T1 E85</episode-num>
-    <rating><value>14</value></rating>
+    <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alsurdelcorazon.jpg" />
   </programme>
   <programme start="20261207150000 -0300" stop="20261207160000 -0300" channel="0121">
@@ -24600,7 +24608,7 @@ La serie refleja también la compleja situación de la ciudad de Miami, combinan
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nuevoamoresdemercado.jpg" />
   </programme>
-  <programme start="20261212160000 -0300" stop="20261212190000 -0300" channel="0121">
+  <programme start="20261212160000 -0300" stop="20261212210000 -0300" channel="0121">
     <title>Como la vida misma</title>
     <desc>T1 E167 | Alonso y Soledad inician una vida juntos, luego de haberse conocido por la aplicación de citas Tinder. Tendrán que convivir con sus respectivos hijos y adaptarse a los cambios.</desc>
     <credits>
@@ -24617,6 +24625,19 @@ La serie refleja también la compleja situación de la ciudad de Miami, combinan
     <episode-num system="onscreen">T1 E167</episode-num>
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comolavidamisma.jpg" />
+  </programme>
+  <programme start="20261212210000 -0300" stop="20261213000000 -0300" channel="0121">
+    <title>Eres mi tesoro</title>
+    <desc>T1 E45 | Julieta es una joven esforzada y alegre que día a día conduce su taxi por las calles de Santiago para llevar el pan a su casa, sin imaginar que en el momento menos esperado un pasajero cambiará su vida... Para siempre.</desc>
+    <credits>
+      <actor>Quena Rencoret</actor>
+      <actor>Nicolás Alemparte</actor>
+      <actor>Daniela Demicheli</actor>
+    </credits>
+    <category>Drama</category>
+    <episode-num system="onscreen">T1 E45</episode-num>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eresmitesoro.jpg" />
   </programme>
   <programme start="20261205120000 -0300" stop="20261205130000 -0300" channel="0122">
     <title>Súbete... Aprenderemos</title>
@@ -75276,7 +75297,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261206050000 -0300" stop="20261206051500 -0300" channel="0208">
@@ -75304,7 +75325,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261206083000 -0300" stop="20261206130000 -0300" channel="0208">
@@ -75680,7 +75701,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261207210000 -0300" stop="20261207212000 -0300" channel="0208">
@@ -75742,7 +75763,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261208010000 -0300" stop="20261208011500 -0300" channel="0208">
@@ -75810,7 +75831,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261208050000 -0300" stop="20261208051500 -0300" channel="0208">
@@ -75892,7 +75913,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261208153000 -0300" stop="20261208170000 -0300" channel="0208">
@@ -76008,7 +76029,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261209010000 -0300" stop="20261209011500 -0300" channel="0208">
@@ -76076,7 +76097,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261209050000 -0300" stop="20261209051500 -0300" channel="0208">
@@ -76223,7 +76244,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261209210000 -0300" stop="20261209212000 -0300" channel="0208">
@@ -76285,7 +76306,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261210010000 -0300" stop="20261210011500 -0300" channel="0208">
@@ -76353,7 +76374,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261210050000 -0300" stop="20261210051500 -0300" channel="0208">
@@ -76435,7 +76456,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261210153000 -0300" stop="20261210170000 -0300" channel="0208">
@@ -76551,7 +76572,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261211010000 -0300" stop="20261211011500 -0300" channel="0208">
@@ -76619,7 +76640,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261211050000 -0300" stop="20261211051500 -0300" channel="0208">
@@ -76755,7 +76776,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261211204500 -0300" stop="20261211212000 -0300" channel="0208">
@@ -76815,7 +76836,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261212010000 -0300" stop="20261212011500 -0300" channel="0208">
@@ -76894,7 +76915,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261212050000 -0300" stop="20261212051500 -0300" channel="0208">
@@ -76931,7 +76952,7 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <date>2024</date>
     <category>Clima</category>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
   </programme>
   <programme start="20261212090000 -0300" stop="20261212130000 -0300" channel="0208">
@@ -76988,7 +77009,65 @@ Todo un abanico de contenidos de Alemania y del mundo, que no dejan impasible.</
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/luzcamaraahora.jpg" />
   </programme>
-  <programme start="20261212180000 -0300" stop="20261212190000 -0300" channel="0208">
+  <programme start="20261212180000 -0300" stop="20261212183500 -0300" channel="0208">
+    <title>Megainvestiga</title>
+    <desc>Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.</desc>
+    <credits>
+      <actor>Juan Manuel Astorga</actor>
+    </credits>
+    <date>2024</date>
+    <category>Reportaje</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg" />
+  </programme>
+  <programme start="20261212183500 -0300" stop="20261212184500 -0300" channel="0208">
+    <title>Meganoticias ahora</title>
+    <desc>Cobertura 24/7 con las principales noticias de Chile.</desc>
+    <credits>
+      <actor>Lucas Quinn</actor>
+    </credits>
+    <date>2024</date>
+    <category>Relaciones Públicas</category>
+    <category>Reportaje</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahora.jpg" />
+  </programme>
+  <programme start="20261212184500 -0300" stop="20261212193000 -0300" channel="0208">
+    <title>Con peras y manzanas</title>
+    <desc>De manera accesible, se presentan, analizan y explican los sucesos más relevantes en Chile y en el mundo.</desc>
+    <credits>
+      <actor>Roberto Saa</actor>
+    </credits>
+    <date>2024</date>
+    <category>Reportaje</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conperasymanzanas.jpg" />
+  </programme>
+  <programme start="20261212193000 -0300" stop="20261212203000 -0300" channel="0208">
+    <title>Megainvestiga</title>
+    <desc>Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.</desc>
+    <credits>
+      <actor>Juan Manuel Astorga</actor>
+    </credits>
+    <date>2024</date>
+    <category>Reportaje</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg" />
+  </programme>
+  <programme start="20261212203000 -0300" stop="20261212223000 -0300" channel="0208">
+    <title>Meganoticias prime</title>
+    <desc>Un noticiero que brinda las últimas noticias sobre Chile y el mundo.</desc>
+    <credits>
+      <actor>Juan Manuel Astorga</actor>
+      <actor>Andrea Aristegui</actor>
+    </credits>
+    <date>2019</date>
+    <category>Reportaje</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasprime.jpg" />
+  </programme>
+  <programme start="20261212223000 -0300" stop="20261212233000 -0300" channel="0208">
     <title>Megainvestiga</title>
     <desc>Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.</desc>
     <credits>
@@ -120209,7 +120288,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg" />
   </programme>
-  <programme start="20261212181000 -0300" stop="20261212191000 -0300" channel="0226">
+  <programme start="20261212181000 -0300" stop="20261212184000 -0300" channel="0226">
     <title>Planeta futuro</title>
     <desc>Las últimas novedades sobre ciencia y tecnología en Chile y alrededor del mundo.</desc>
     <date>2024</date>
@@ -120217,6 +120296,128 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <category>Reportaje</category>
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/planetafuturo.jpg" />
+  </programme>
+  <programme start="20261212184000 -0300" stop="20261212190000 -0300" channel="0226">
+    <title>Megaimpacto</title>
+    <desc>Espacio de noticias.</desc>
+    <date>2024</date>
+    <category>Reportaje</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megaimpacto.jpg" />
+  </programme>
+  <programme start="20261212190000 -0300" stop="20261212191000 -0300" channel="0226">
+    <title>Megatiempo a la hora</title>
+    <desc>Cápsulas con noticias.</desc>
+    <date>2024</date>
+    <category>Reportaje</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg" />
+  </programme>
+  <programme start="20261212191000 -0300" stop="20261212194000 -0300" channel="0226">
+    <title>Megatiempo PM</title>
+    <desc>Espacio de noticias.</desc>
+    <date>2024</date>
+    <category>Reportaje</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
+  </programme>
+  <programme start="20261212194000 -0300" stop="20261212200000 -0300" channel="0226">
+    <title>Ciencia hecha en Chile</title>
+    <desc>Espacio dedicado a la investigación científica de Chile.</desc>
+    <date>2024</date>
+    <category>Ciencia</category>
+    <category>Educativo</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cienciahechaenchile.jpg" />
+  </programme>
+  <programme start="20261212200000 -0300" stop="20261212201000 -0300" channel="0226">
+    <title>Megatiempo a la hora</title>
+    <desc>Cápsulas con noticias.</desc>
+    <date>2024</date>
+    <category>Reportaje</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg" />
+  </programme>
+  <programme start="20261212201000 -0300" stop="20261212203000 -0300" channel="0226">
+    <title>Megatiempo en terreno</title>
+    <desc>Se reporta desde el centro de la noticia.</desc>
+    <date>2024</date>
+    <category>Reportaje</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoenterreno.jpg" />
+  </programme>
+  <programme start="20261212203000 -0300" stop="20261212210300 -0300" channel="0226">
+    <title>Megatiempo al día PM</title>
+    <desc>La edición vespertina del pronóstico del clima para los próximos días en Chile.</desc>
+    <credits>
+      <director>Juan Pastén Orellana</director>
+    </credits>
+    <date>2024</date>
+    <category>Relaciones Públicas</category>
+    <category>Clima</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiapm.jpg" />
+  </programme>
+  <programme start="20261212210300 -0300" stop="20261212211000 -0300" channel="0226">
+    <title>Megatiempo a la hora</title>
+    <desc>Cápsulas con noticias.</desc>
+    <date>2024</date>
+    <category>Reportaje</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg" />
+  </programme>
+  <programme start="20261212211000 -0300" stop="20261212220000 -0300" channel="0226">
+    <title>La ruta verde</title>
+    <desc>Un espacio que retrata a profundidad las iniciativas en materia de sostenibilidad, ciencia y educación ambiental.</desc>
+    <date>2012</date>
+    <category>Ciencia</category>
+    <category>Ecología</category>
+    <category>Educativo</category>
+    <category>Viajes</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larutaverde.jpg" />
+  </programme>
+  <programme start="20261212220000 -0300" stop="20261212221000 -0300" channel="0226">
+    <title>Megatiempo a la hora</title>
+    <desc>Cápsulas con noticias.</desc>
+    <date>2024</date>
+    <category>Reportaje</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg" />
+  </programme>
+  <programme start="20261212221000 -0300" stop="20261212230000 -0300" channel="0226">
+    <title>La ruta del agua</title>
+    <desc>Programa que te lleva a recorrer todos los rincones desde donde nace, fluye y vive el agua, junto a Tita Ureta.</desc>
+    <date>2021</date>
+    <category>Otros</category>
+    <category>Viajes</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larutadelagua.jpg" />
+  </programme>
+  <programme start="20261212230000 -0300" stop="20261212231000 -0300" channel="0226">
+    <title>Megatiempo a la hora</title>
+    <desc>Cápsulas con noticias.</desc>
+    <date>2024</date>
+    <category>Reportaje</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoalahora.jpg" />
+  </programme>
+  <programme start="20261212231000 -0300" stop="20261212234000 -0300" channel="0226">
+    <title>Megatiempo PM</title>
+    <desc>Espacio de noticias.</desc>
+    <date>2024</date>
+    <category>Reportaje</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
+  </programme>
+  <programme start="20261212234000 -0300" stop="20261213004000 -0300" channel="0226">
+    <title>Megaimpacto</title>
+    <desc>Espacio de noticias.</desc>
+    <date>2024</date>
+    <category>Reportaje</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megaimpacto.jpg" />
   </programme>
   <programme start="20261205120000 -0300" stop="20261205123000 -0300" channel="0301">
     <title>Caleuchistico</title>
@@ -344113,109 +344314,111 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <episode-num system="onscreen">Episodio 426</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntdatasports.jpg" />
   </programme>
-  <programme start="20261208213000 -0300" stop="20261208223000 -0300" channel="0401">
+  <programme start="20261208213000 -0300" stop="20261208233000 -0300" channel="0401">
     <title>Todos Somos Técnicos • 08-12-2026</title>
     <sub-title>08-12-2026</sub-title>
     <desc>Repetición ║ 08-12-2026 | La información de este programa no se encuentra disponible.</desc>
     <episode-num system="onscreen">Episodio 1957</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_todossomostecnicos.jpg" />
   </programme>
-  <programme start="20261208223000 -0300" stop="20261208230000 -0300" channel="0401">
+  <programme start="20261208233000 -0300" stop="20261209003000 -0300" channel="0401">
+    <title>Gala Crack 2025 • Gala Crack 2026 07-12-2026</title>
+    <sub-title>Gala Crack 2026 07-12-2026</sub-title>
+    <desc>Repetición ║ Gala Crack 2026 07-12-2026 | La información de este programa no se encuentra disponible.</desc>
+    <episode-num system="onscreen">Episodio 1</episode-num>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
+  </programme>
+  <programme start="20261209003000 -0300" stop="20261209010000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261208230000 -0300" stop="20261209030000 -0300" channel="0401">
+  <programme start="20261209010000 -0300" stop="20261209050000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261209030000 -0300" stop="20261209070000 -0300" channel="0401">
+  <programme start="20261209050000 -0300" stop="20261209090000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261209070000 -0300" stop="20261209110000 -0300" channel="0401">
+  <programme start="20261209090000 -0300" stop="20261209130000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261209110000 -0300" stop="20261209150000 -0300" channel="0401">
+  <programme start="20261209130000 -0300" stop="20261209170000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261209150000 -0300" stop="20261209190000 -0300" channel="0401">
+  <programme start="20261209170000 -0300" stop="20261209210000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261209190000 -0300" stop="20261209230000 -0300" channel="0401">
+  <programme start="20261209210000 -0300" stop="20261210010000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261209230000 -0300" stop="20261210030000 -0300" channel="0401">
+  <programme start="20261210010000 -0300" stop="20261210050000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261210030000 -0300" stop="20261210070000 -0300" channel="0401">
+  <programme start="20261210050000 -0300" stop="20261210090000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261210070000 -0300" stop="20261210110000 -0300" channel="0401">
+  <programme start="20261210090000 -0300" stop="20261210130000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261210110000 -0300" stop="20261210150000 -0300" channel="0401">
+  <programme start="20261210130000 -0300" stop="20261210170000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261210150000 -0300" stop="20261210190000 -0300" channel="0401">
+  <programme start="20261210170000 -0300" stop="20261210210000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261210190000 -0300" stop="20261210230000 -0300" channel="0401">
+  <programme start="20261210210000 -0300" stop="20261211010000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261210230000 -0300" stop="20261211030000 -0300" channel="0401">
+  <programme start="20261211010000 -0300" stop="20261211050000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261211030000 -0300" stop="20261211070000 -0300" channel="0401">
+  <programme start="20261211050000 -0300" stop="20261211090000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261211070000 -0300" stop="20261211110000 -0300" channel="0401">
+  <programme start="20261211090000 -0300" stop="20261211130000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261211110000 -0300" stop="20261211150000 -0300" channel="0401">
+  <programme start="20261211130000 -0300" stop="20261211170000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261211150000 -0300" stop="20261211190000 -0300" channel="0401">
+  <programme start="20261211170000 -0300" stop="20261211210000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261211190000 -0300" stop="20261211230000 -0300" channel="0401">
-    <title>TNT Sports Premium Chile</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
-  </programme>
-  <programme start="20261211230000 -0300" stop="20261211235959 -0300" channel="0401">
+  <programme start="20261211210000 -0300" stop="20261211235959 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
@@ -345220,109 +345423,111 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <episode-num system="onscreen">T2 E1</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/todossomostecnicos.jpg" />
   </programme>
-  <programme start="20261208213000 -0300" stop="20261208223000 -0300" channel="0403">
+  <programme start="20261208213000 -0300" stop="20261208233000 -0300" channel="0403">
     <title>Gala Crack 2025 • Gala Crack 2026 07-12-2026</title>
     <sub-title>Gala Crack 2026 07-12-2026</sub-title>
     <desc>Repetición ║ Gala Crack 2026 07-12-2026 | La información de este programa no se encuentra disponible.</desc>
     <episode-num system="onscreen">Episodio 1</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0403_fallback.jpg" />
   </programme>
-  <programme start="20261208223000 -0300" stop="20261208230000 -0300" channel="0403">
+  <programme start="20261208233000 -0300" stop="20261209003000 -0300" channel="0403">
+    <title>Todos Somos Técnicos • 08-12-2026</title>
+    <sub-title>08-12-2026</sub-title>
+    <desc>Repetición ║ 08-12-2026 | La información de este programa no se encuentra disponible.</desc>
+    <episode-num system="onscreen">Episodio 1957</episode-num>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/todossomostecnicos.jpg" />
+  </programme>
+  <programme start="20261209003000 -0300" stop="20261209010000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261208230000 -0300" stop="20261209030000 -0300" channel="0403">
+  <programme start="20261209010000 -0300" stop="20261209050000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261209030000 -0300" stop="20261209070000 -0300" channel="0403">
+  <programme start="20261209050000 -0300" stop="20261209090000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261209070000 -0300" stop="20261209110000 -0300" channel="0403">
+  <programme start="20261209090000 -0300" stop="20261209130000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261209110000 -0300" stop="20261209150000 -0300" channel="0403">
+  <programme start="20261209130000 -0300" stop="20261209170000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261209150000 -0300" stop="20261209190000 -0300" channel="0403">
+  <programme start="20261209170000 -0300" stop="20261209210000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261209190000 -0300" stop="20261209230000 -0300" channel="0403">
+  <programme start="20261209210000 -0300" stop="20261210010000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261209230000 -0300" stop="20261210030000 -0300" channel="0403">
+  <programme start="20261210010000 -0300" stop="20261210050000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261210030000 -0300" stop="20261210070000 -0300" channel="0403">
+  <programme start="20261210050000 -0300" stop="20261210090000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261210070000 -0300" stop="20261210110000 -0300" channel="0403">
+  <programme start="20261210090000 -0300" stop="20261210130000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261210110000 -0300" stop="20261210150000 -0300" channel="0403">
+  <programme start="20261210130000 -0300" stop="20261210170000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261210150000 -0300" stop="20261210190000 -0300" channel="0403">
+  <programme start="20261210170000 -0300" stop="20261210210000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261210190000 -0300" stop="20261210230000 -0300" channel="0403">
+  <programme start="20261210210000 -0300" stop="20261211010000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261210230000 -0300" stop="20261211030000 -0300" channel="0403">
+  <programme start="20261211010000 -0300" stop="20261211050000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261211030000 -0300" stop="20261211070000 -0300" channel="0403">
+  <programme start="20261211050000 -0300" stop="20261211090000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261211070000 -0300" stop="20261211110000 -0300" channel="0403">
+  <programme start="20261211090000 -0300" stop="20261211130000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261211110000 -0300" stop="20261211150000 -0300" channel="0403">
+  <programme start="20261211130000 -0300" stop="20261211170000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261211150000 -0300" stop="20261211190000 -0300" channel="0403">
+  <programme start="20261211170000 -0300" stop="20261211210000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261211190000 -0300" stop="20261211230000 -0300" channel="0403">
-    <title>TNT Sports</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
-  </programme>
-  <programme start="20261211230000 -0300" stop="20261211235959 -0300" channel="0403">
+  <programme start="20261211210000 -0300" stop="20261211235959 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
@@ -529357,13 +529562,18 @@ Cada semana un entrevistado distinto se mete en un jardín junto a Mercedes Mil�
   </programme>
   <programme start="20261212002000 -0300" stop="20261212012000 -0300" channel="0637">
     <title>Órbita Laika</title>
-    <desc>T2 E1 | Ángel Martín se reencuentra con Patricia Conde, quien habla de sus proyectos y de su último libro, &#x27;A mamá no le vengas con bananas verdes&#x27;.</desc>
+    <desc>T2 E1 | Órbita Laika es un show de divulgación científica mezclada con humor y que se emite en La 2 de TVE. El espacio fue galardonado en los Premios Zapping como el Mejor Programa Cultural, Divulgativo y Documental.</desc>
     <credits>
+      <actor>Ricardo Moure</actor>
+      <actor>Candela Antón</actor>
+      <actor>José Luis Crespo</actor>
+      <actor>Eduardo Sáenz de Cabezón</actor>
       <presenter>Ángel Martín</presenter>
     </credits>
     <date>2015</date>
     <category>Science</category>
     <category>Entertainment</category>
+    <country>España</country>
     <episode-num system="onscreen">T2 E1</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/orbitalaika.jpg" />
   </programme>
@@ -529567,13 +529777,18 @@ Cada semana un entrevistado distinto se mete en un jardín junto a Mercedes Mil�
   </programme>
   <programme start="20261212100500 -0300" stop="20261212110500 -0300" channel="0637">
     <title>Órbita Laika</title>
-    <desc>T2 E1 | Ángel Martín se reencuentra con Patricia Conde, quien habla de sus proyectos y de su último libro, &#x27;A mamá no le vengas con bananas verdes&#x27;.</desc>
+    <desc>T2 E1 | Órbita Laika es un show de divulgación científica mezclada con humor y que se emite en La 2 de TVE. El espacio fue galardonado en los Premios Zapping como el Mejor Programa Cultural, Divulgativo y Documental.</desc>
     <credits>
+      <actor>Ricardo Moure</actor>
+      <actor>Candela Antón</actor>
+      <actor>José Luis Crespo</actor>
+      <actor>Eduardo Sáenz de Cabezón</actor>
       <presenter>Ángel Martín</presenter>
     </credits>
     <date>2015</date>
     <category>Science</category>
     <category>Entertainment</category>
+    <country>España</country>
     <episode-num system="onscreen">T2 E1</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/orbitalaika.jpg" />
   </programme>
@@ -693615,7 +693830,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <desc>John Form encuentra el regalo perfecto para su mujer embarazada, Mia: una preciosa e inusual muñeca vintage que lleva un vestido de novia blanco inmaculado. Sin embargo, la alegría de Mia al recibir a Annabelle no dura mucho. Durante una espantosa noche la pareja ve como miembros de una secta satánica invaden su hogar y los atacan brutalmente. No sólo dejan sangre derramada y terror tras su visita…los miembros de la secta conjuran a un ente de tal maldad que nada de lo que han hecho se compara al siniestro camino a la maldición que ahora es… Annabelle.</desc>
     <credits>
       <director>John Leonetti</director>
-      <director>Doug Cummings</director>
+      <director>Douglas Cumming</director>
       <actor>Annabelle Wallis</actor>
       <actor>Ward Horton</actor>
       <actor>Tony Amendola</actor>
@@ -693660,7 +693875,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/superman.jpg" />
   </programme>
-  <programme start="20261212175000 -0300" stop="20261212185000 -0300" channel="0815">
+  <programme start="20261212175000 -0300" stop="20261212201500 -0300" channel="0815">
     <title>Sinners</title>
     <desc>Con el objetivo de dejar atrás sus turbulentas vidas, dos hermanos gemelos regresan a su ciudad natal para comenzar de nuevo. Una vez allí, descubrirán que un mal espera al acecho para recibirlos.</desc>
     <credits>
@@ -693683,6 +693898,79 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <country>Estados Unidos,Australia,Canadá</country>
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sinners.jpg" />
+  </programme>
+  <programme start="20261212201500 -0300" stop="20261212220000 -0300" channel="0815">
+    <title>In the Lost Lands</title>
+    <desc>Una hechicera viaja a las Tierras Perdidas en busca de un poder mágico que permite a una persona transformarse en hombre lobo.</desc>
+    <credits>
+      <director>Paul W.S. Anderson</director>
+      <director>Michael Derrah</director>
+      <actor>Dave Bautista</actor>
+      <actor>Milla Jovovich</actor>
+      <actor>Arly Jover</actor>
+      <actor>Amara Okereke</actor>
+      <actor>Fraser James</actor>
+      <actor>Simon Lööf</actor>
+      <actor>Deirdre Mullins</actor>
+      <actor>Sebastian Stankiewicz</actor>
+      <actor>Glen MacPherson</actor>
+      <actor>Niven Howie</actor>
+    </credits>
+    <date>2025</date>
+    <category>Acción</category>
+    <category>Fantasía</category>
+    <category>Aventura</category>
+    <country>Alemania,Canadá,Estados Unidos,Suiza,Polonia</country>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/inthelostlands.jpg" />
+  </programme>
+  <programme start="20261212220000 -0300" stop="20261212235500 -0300" channel="0815">
+    <title>Annabelle 2: La creación</title>
+    <desc>Varios años después del trágico fallecimiento de su hija, un juguetero que crea muñecas y su mujer acogen en su casa a una monja enfermera y a un grupo de niñas, tratando de convertir su casa en un acogedor orfanato. Sin embargo, las nuevas inquilinas se convertirán en el objetivo de Annabelle, una muñeca poseída por un ser demoníaco.</desc>
+    <credits>
+      <director>David F. Sandberg</director>
+      <director>Jason Garner</director>
+      <actor>Talitha Bateman</actor>
+      <actor>Lulu Wilson</actor>
+      <actor>Philippa Coulthard</actor>
+      <actor>Grace Caroline Currey</actor>
+      <actor>Samara Lee</actor>
+      <actor>Tayler Buck</actor>
+      <actor>Anthony LaPaglia</actor>
+      <actor>Miranda Otto</actor>
+      <actor>Lou Lou Safran</actor>
+      <actor>Alicia Vela-bailey</actor>
+    </credits>
+    <date>2017</date>
+    <category>Terror</category>
+    <category>Suspenso</category>
+    <country>Estados Unidos</country>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/annabelle2lacreacion.jpg" />
+  </programme>
+  <programme start="20261212235500 -0300" stop="20261213005500 -0300" channel="0815">
+    <title>Annabelle</title>
+    <desc>John Form encuentra el regalo perfecto para su mujer embarazada, Mia: una preciosa e inusual muñeca vintage que lleva un vestido de novia blanco inmaculado. Sin embargo, la alegría de Mia al recibir a Annabelle no dura mucho. Durante una espantosa noche la pareja ve como miembros de una secta satánica invaden su hogar y los atacan brutalmente. No sólo dejan sangre derramada y terror tras su visita…los miembros de la secta conjuran a un ente de tal maldad que nada de lo que han hecho se compara al siniestro camino a la maldición que ahora es… Annabelle.</desc>
+    <credits>
+      <director>John Leonetti</director>
+      <director>Douglas Cumming</director>
+      <actor>Annabelle Wallis</actor>
+      <actor>Ward Horton</actor>
+      <actor>Tony Amendola</actor>
+      <actor>Alfre Woodard</actor>
+      <actor>Kerry O&#x27;Malley</actor>
+      <actor>Brian Howe</actor>
+      <actor>Eric Ladin</actor>
+      <actor>Ivar Brogger</actor>
+      <actor>Geoff Wehner</actor>
+      <actor>Gabriel Bateman</actor>
+    </credits>
+    <date>2014</date>
+    <category>Terror</category>
+    <category>Suspenso</category>
+    <country>Estados Unidos</country>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/annabelle.jpg" />
   </programme>
   <programme start="20261205122900 -0300" stop="20261205135700 -0300" channel="0816">
     <title>El Grinch</title>
@@ -693871,7 +694159,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacabraquecambioeljuegogoat.jpg" />
   </programme>
-  <programme start="20261205234600 -0300" stop="20261206021100 -0300" channel="0816">
+  <programme start="20261205234600 -0300" stop="20261206020900 -0300" channel="0816">
     <title>Aquaman</title>
     <desc>Cuenta la historia del origen de Arthur Curry, mitad humano y mitad atlante, quien emprende la aventura de su vida; una que no solo lo obligará a enfrentarse a quien realmente es, sino que también lo ayudará a descubrir si es merecedero del trono.</desc>
     <credits>
@@ -693897,7 +694185,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aquaman.jpg" />
   </programme>
-  <programme start="20261206021100 -0300" stop="20261206040600 -0300" channel="0816">
+  <programme start="20261206020900 -0300" stop="20261206040600 -0300" channel="0816">
     <title>Barbie</title>
     <desc>Barbie vive en Barbieland donde todo es ideal y lleno de música y color. Un buen día decide conocer el mundo real. Cuando el CEO de Mattel se entere, tratará de evitarlo a toda costa y devolver a Barbie a una caja.</desc>
     <credits>
@@ -693921,8 +694209,8 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/barbie.jpg" />
   </programme>
-  <programme start="20261206040600 -0300" stop="20261206053500 -0300" channel="0816">
-    <title>Una chispa navideña</title>
+  <programme start="20261206040600 -0300" stop="20261206053600 -0300" channel="0816">
+    <title>A Christmas Spark</title>
     <desc>Molly, recientemente viuda, acepta a regañadientes el trabajo de dirigir un espectáculo navideño, lo que no sabía era que se enamoraría de Hank, el protagonista y el soltero más codiciado de la ciudad.</desc>
     <credits>
       <director>Rhonda Baraka</director>
@@ -693941,9 +694229,9 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <category>Navidad</category>
     <country>Estados Unidos</country>
     <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0816_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/achristmasspark.jpg" />
   </programme>
-  <programme start="20261206053500 -0300" stop="20261206073000 -0300" channel="0816">
+  <programme start="20261206053600 -0300" stop="20261206073200 -0300" channel="0816">
     <title>La brújula dorada</title>
     <desc>Un mundo paralelo en el que las almas de las personas se manifiestan como pequeños animales: hay osos parlantes que hacen la guerra y niños que desaparecen misteriosamente. Lyra, una niña de doce años, se pone en camino para encontrar y rescatar a Roger, su mejor amigo, y acaba envuelta en una búsqueda extraordinaria para salvar su mundo y el nuestro.</desc>
     <credits>
@@ -693967,23 +694255,18 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/labrujuladorada.jpg" />
   </programme>
-  <programme start="20261206073000 -0300" stop="20261206090000 -0300" channel="0816">
+  <programme start="20261206073200 -0300" stop="20261206090000 -0300" channel="0816">
     <title>El Grinch</title>
-    <desc>Cuando todos deciden hacer que la Navidad sea más grande, más ruidosa y más brillante, el descontento Grinch trama un plan para hacerse pasar por Santa Claus, robar la Navidad y silenciar la alegría festiva de una vez por todas.</desc>
+    <desc>Cuando todos deciden hacer que la fiesta sea más grande, más ruidosa y más brillante, el descontento Grinch trama un plan para hacerse pasar por Santa Claus, robar la Navidad y silenciar la alegría festiva de una vez por todas.</desc>
     <credits>
-      <director>Scott Mosier</director>
       <director>Yarrow Cheney</director>
-      <director>Colin Stimpson</director>
-      <actor>Benedict Cumberbatch</actor>
-      <actor>Cameron Seely</actor>
-      <actor>Rashida Jones</actor>
-      <actor>Pharrell Williams</actor>
-      <actor>Tristan O&#x27;Hare</actor>
-      <actor>Kenan Thompson</actor>
-      <actor>Sam Lavagnino</actor>
-      <actor>Ramone Hamilton</actor>
-      <actor>Angela Lansbury</actor>
-      <actor>Scarlett Estevez</actor>
+      <director>Scott Mosier</director>
+      <actor>Eugenio Derbez</actor>
+      <actor>Estefanía Piedra</actor>
+      <actor>Fanny Lu</actor>
+      <actor>Enrique Cervantes</actor>
+      <actor>Magda Giner</actor>
+      <actor>André Real</actor>
       <presenter>Anthony Hopkins</presenter>
     </credits>
     <date>2018</date>
@@ -694422,7 +694705,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
       <actor>Violet McGraw</actor>
       <actor>Eddie Cibrian</actor>
       <actor>Beau Bridges</actor>
-      <actor>Oscar Nunez</actor>
+      <actor>Oscar Nuñez</actor>
       <actor>Christoph Sanders</actor>
       <actor>Drew Powell</actor>
       <actor>Lauren Lindsey Donzis</actor>
@@ -695156,7 +695439,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <category>Romance</category>
     <category>Navidad</category>
     <country>Estados Unidos</country>
-    <rating><value>14</value></rating>
+    <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/unanavidadunica.jpg" />
   </programme>
   <programme start="20261209134600 -0300" stop="20261209152700 -0300" channel="0816">
@@ -696264,7 +696547,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elhermanodesanta.jpg" />
   </programme>
-  <programme start="20261212171100 -0300" stop="20261212181100 -0300" channel="0816">
+  <programme start="20261212171100 -0300" stop="20261212184800 -0300" channel="0816">
     <title>Mi villano favorito</title>
     <desc>En una alegre urbanización con cuidados jardines rodeados por verjas de madera pintadas de blanco y llenos de rosales, sobresale una casa negra con el césped amarillento. Los vecinos ignoran que debajo de la vivienda hay un enorme escondite secreto. Allí está Gru, rodeado por un pequeño ejército de lacayos, planeando el mayor robo de toda la historia. ¡Va a robarse con la luna!</desc>
     <credits>
@@ -696289,6 +696572,110 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <country>Estados Unidos,Francia</country>
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mivillanofavorito.jpg" />
+  </programme>
+  <programme start="20261212184800 -0300" stop="20261212202800 -0300" channel="0816">
+    <title>Mi villano favorito 2</title>
+    <desc>Ahora que el incansable y emprendedor Gru ha dejado atrás una vida dedicada a las fechorías para criar a Margo, Edith y Agnes, dispone de mucho tiempo libre para disfrutarlo con ellas, el Dr. Nefario y los minions. Pero, justo cuando empieza a adaptarse a su papel de padre de familia, una organización mundial ultrasecreta dedicada a la lucha contra el mal llama a su puerta.</desc>
+    <credits>
+      <director>Chris Renaud</director>
+      <director>Pierre Coffin</director>
+      <actor>Steve Carell</actor>
+      <actor>Kristen Wiig</actor>
+      <actor>Benjamin Bratt</actor>
+      <actor>Miranda Cosgrove</actor>
+      <actor>Russell Brand</actor>
+      <actor>Steve Coogan</actor>
+      <actor>Ken Jeong</actor>
+      <actor>Elsie Fisher</actor>
+      <actor>Dana Gaier</actor>
+      <actor>Moises Arias</actor>
+    </credits>
+    <date>2013</date>
+    <category>Niños</category>
+    <category>Comedia</category>
+    <category>Aventura</category>
+    <category>Dibujo Animado</category>
+    <country>Estados Unidos</country>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mivillanofavorito2.jpg" />
+  </programme>
+  <programme start="20261212202800 -0300" stop="20261212220000 -0300" channel="0816">
+    <title>Mi villano favorito 3</title>
+    <desc>Gru conoce a su hermano gemelo Dru, un multimillonario igualito que él, pero con una personalidad excéntrica y extrovertida. En esta situación, Gru, quien sigue siendo un cascarrabias, deberá decidir si está listo para unirse a su hermano y continuar con la tradición criminal de su familia, para llevar a cabo un último golpe.</desc>
+    <credits>
+      <director>Pierre Coffin</director>
+      <director>Kyle Balda</director>
+      <director>ERIC GUILLON</director>
+      <actor>Steve Carell</actor>
+      <actor>Kristen Wiig</actor>
+      <actor>Trey Parker</actor>
+      <actor>Miranda Cosgrove</actor>
+      <actor>Dana Gaier</actor>
+      <actor>Nev Scharrel</actor>
+      <actor>Pierre Coffin</actor>
+      <actor>Steve Coogan</actor>
+      <actor>Julie Andrews</actor>
+      <actor>Jenny Slate</actor>
+    </credits>
+    <date>2017</date>
+    <category>Niños</category>
+    <category>Comedia</category>
+    <category>Aventura</category>
+    <category>Dibujo Animado</category>
+    <country>Estados Unidos</country>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mivillanofavorito3.jpg" />
+  </programme>
+  <programme start="20261212220000 -0300" stop="20261212232800 -0300" channel="0816">
+    <title>¡Súper agente Hitpig!</title>
+    <desc>Un cazarrecompensas porcino se encuentra recorriendo el mundo con un elefante libre de espíritu que inicialmente pretendía capturar.</desc>
+    <credits>
+      <director>David Feiss</director>
+      <director>Cinzia Angelini</director>
+      <actor>Jason Sudeikis</actor>
+      <actor>Lilly Singh</actor>
+      <actor>Rainn Wilson</actor>
+      <actor>Anitta</actor>
+      <actor>RuPaul</actor>
+      <actor>Hannah Gadsby</actor>
+      <actor>Flavor Flav</actor>
+      <actor>Andy Serkis</actor>
+      <actor>Lorraine Ashbourne</actor>
+      <actor>Shelby Young</actor>
+    </credits>
+    <date>2024</date>
+    <category>Niños</category>
+    <category>Comedia</category>
+    <category>Aventura</category>
+    <category>Dibujo Animado</category>
+    <country>Reino Unido,Canadá,Estados Unidos,Ucrania,Japón</country>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/superagentehitpig.jpg" />
+  </programme>
+  <programme start="20261212232800 -0300" stop="20261213002800 -0300" channel="0816">
+    <title>Wonka</title>
+    <desc>Armado únicamente con muchos sueños y ganas de aventura, el joven chocolatero Willy Wonka conoce a los Oompa Loompas y se dispone a cambiar el mundo.</desc>
+    <credits>
+      <director>Paul King</director>
+      <director>Roxana Alexandru</director>
+      <director>Andrea Borland</director>
+      <actor>Timothée Chalamet</actor>
+      <actor>Calah Lane</actor>
+      <actor>Hugh Grant</actor>
+      <actor>Olivia Colman</actor>
+      <actor>Keegan-michael Key</actor>
+      <actor>Sally Hawkins</actor>
+      <actor>Rowan Atkinson</actor>
+      <actor>Jim Carter</actor>
+      <actor>Paterson Joseph</actor>
+      <actor>Matt Lucas</actor>
+    </credits>
+    <date>2023</date>
+    <category>Fantasía</category>
+    <category>Musical</category>
+    <country>Estados Unidos,Reino Unido,Canadá</country>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/wonka.jpg" />
   </programme>
   <programme start="20261205124200 -0300" stop="20261205140800 -0300" channel="0817">
     <title>The Last of Us • When You&#x27;re Lost in the Darkness</title>
@@ -698009,7 +698396,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
       <actor>Thuso Mbedu</actor>
       <actor>Fabien Frankel</actor>
       <actor>Alison Oliver</actor>
-      <actor>Raúl Castillo</actor>
+      <actor>Raul Castillo</actor>
       <actor>Silvia Dionicio</actor>
     </credits>
     <date>2025</date>
@@ -698034,7 +698421,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
       <actor>Thuso Mbedu</actor>
       <actor>Fabien Frankel</actor>
       <actor>Alison Oliver</actor>
-      <actor>Raúl Castillo</actor>
+      <actor>Raul Castillo</actor>
       <actor>Silvia Dionicio</actor>
     </credits>
     <date>2025</date>
@@ -698059,7 +698446,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
       <actor>Thuso Mbedu</actor>
       <actor>Fabien Frankel</actor>
       <actor>Alison Oliver</actor>
-      <actor>Raúl Castillo</actor>
+      <actor>Raul Castillo</actor>
       <actor>Silvia Dionicio</actor>
     </credits>
     <date>2025</date>
@@ -698084,7 +698471,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
       <actor>Thuso Mbedu</actor>
       <actor>Fabien Frankel</actor>
       <actor>Alison Oliver</actor>
-      <actor>Raúl Castillo</actor>
+      <actor>Raul Castillo</actor>
       <actor>Silvia Dionicio</actor>
     </credits>
     <date>2025</date>
@@ -698109,7 +698496,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
       <actor>Thuso Mbedu</actor>
       <actor>Fabien Frankel</actor>
       <actor>Alison Oliver</actor>
-      <actor>Raúl Castillo</actor>
+      <actor>Raul Castillo</actor>
       <actor>Silvia Dionicio</actor>
     </credits>
     <date>2025</date>
@@ -698134,7 +698521,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
       <actor>Thuso Mbedu</actor>
       <actor>Fabien Frankel</actor>
       <actor>Alison Oliver</actor>
-      <actor>Raúl Castillo</actor>
+      <actor>Raul Castillo</actor>
       <actor>Silvia Dionicio</actor>
     </credits>
     <date>2025</date>
@@ -698159,7 +698546,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
       <actor>Thuso Mbedu</actor>
       <actor>Fabien Frankel</actor>
       <actor>Alison Oliver</actor>
-      <actor>Raúl Castillo</actor>
+      <actor>Raul Castillo</actor>
       <actor>Silvia Dionicio</actor>
     </credits>
     <date>2025</date>
@@ -698844,7 +699231,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/twistedmetal.jpg" />
   </programme>
-  <programme start="20261212183200 -0300" stop="20261212193200 -0300" channel="0817">
+  <programme start="20261212183200 -0300" stop="20261212190400 -0300" channel="0817">
     <title>Twisted Metal • H1TNRVN</title>
     <sub-title>H1TNRVN</sub-title>
     <desc>H1TNRVN | John y Quiet enfrentan una serie de contratiempos en el peor día posible. Cuando piensan que las cosas no pueden empeorar, otro obstáculo pone a prueba su paciencia y los lleva al límite.</desc>
@@ -698863,6 +699250,161 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <episode-num system="onscreen">T2 E7</episode-num>
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/twistedmetal.jpg" />
+  </programme>
+  <programme start="20261212190400 -0300" stop="20261212194000 -0300" channel="0817">
+    <title>Twisted Metal • SDDNDTH</title>
+    <sub-title>SDDNDTH</sub-title>
+    <desc>SDDNDTH | John y Quiet forjan una alianza incómoda con sus compañeros mientras enfrentan su desafío más peligroso hasta el momento. Con el tiempo agotándose, deben dejar de lado sus diferencias.</desc>
+    <credits>
+      <director>Kitao Sakurai</director>
+      <actor>Anthony Mackie</actor>
+      <actor>Stephanie Beatriz</actor>
+      <actor>Thomas Haden Church</actor>
+      <actor>Will Arnett</actor>
+      <actor>Joe Seanoa</actor>
+    </credits>
+    <date>2025</date>
+    <category>Acción</category>
+    <category>Comedia</category>
+    <country>Estados Unidos</country>
+    <episode-num system="onscreen">T2 E8</episode-num>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/twistedmetal.jpg" />
+  </programme>
+  <programme start="20261212194000 -0300" stop="20261212201500 -0300" channel="0817">
+    <title>Twisted Metal • VAVAVUM</title>
+    <sub-title>VAVAVUM</sub-title>
+    <desc>VAVAVUM | Calypso sorprende a los concursantes con un giro que cambia el juego. Sweet Tooth se libera. John y Quiet enfrentan sus sentimientos.</desc>
+    <credits>
+      <director>Kitao Sakurai</director>
+      <actor>Anthony Mackie</actor>
+      <actor>Stephanie Beatriz</actor>
+      <actor>Thomas Haden Church</actor>
+      <actor>Will Arnett</actor>
+      <actor>Joe Seanoa</actor>
+    </credits>
+    <date>2025</date>
+    <category>Acción</category>
+    <category>Comedia</category>
+    <country>Estados Unidos</country>
+    <episode-num system="onscreen">T2 E9</episode-num>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/twistedmetal.jpg" />
+  </programme>
+  <programme start="20261212201500 -0300" stop="20261212205000 -0300" channel="0817">
+    <title>Twisted Metal • M4YH3M</title>
+    <sub-title>M4YH3M</sub-title>
+    <desc>M4YH3M | John y Quiet se encuentran ante un desafío inesperado que pone a prueba su resiliencia. Calypso descubre secretos que podrían cambiar el juego para todos los involucrados.</desc>
+    <credits>
+      <director>Bertie Ellwood</director>
+      <director>Philip Sgriccia</director>
+      <actor>Anthony Mackie</actor>
+      <actor>Stephanie Beatriz</actor>
+      <actor>Thomas Haden Church</actor>
+      <actor>Will Arnett</actor>
+      <actor>Joe Seanoa</actor>
+      <actor>Anthony Carrigan</actor>
+      <actor>Mike Mitchell</actor>
+      <actor>Patty Guggenheim</actor>
+    </credits>
+    <date>2025</date>
+    <category>Acción</category>
+    <category>Comedia</category>
+    <country>Estados Unidos</country>
+    <episode-num system="onscreen">T2 E10</episode-num>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/twistedmetal.jpg" />
+  </programme>
+  <programme start="20261212205000 -0300" stop="20261212212500 -0300" channel="0817">
+    <title>Twisted Metal • OHLYNTE</title>
+    <sub-title>OHLYNTE</sub-title>
+    <desc>OHLYNTE | John y Quiet se preparan, sabiendo que cada decisión podría significar la diferencia entre la victoria y la derrota. Pero con Calipso, no todo es lo que parece.</desc>
+    <credits>
+      <director>Bill Benz</director>
+      <director>Philip Sgriccia</director>
+      <actor>Anthony Mackie</actor>
+      <actor>Stephanie Beatriz</actor>
+      <actor>Thomas Haden Church</actor>
+      <actor>Will Arnett</actor>
+      <actor>Joe Seanoa</actor>
+      <actor>Anthony Carrigan</actor>
+      <actor>Mike Mitchell</actor>
+      <actor>Patty Guggenheim</actor>
+    </credits>
+    <date>2025</date>
+    <category>Acción</category>
+    <category>Comedia</category>
+    <country>Estados Unidos</country>
+    <episode-num system="onscreen">T2 E11</episode-num>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/twistedmetal.jpg" />
+  </programme>
+  <programme start="20261212212500 -0300" stop="20261212220000 -0300" channel="0817">
+    <title>Twisted Metal • NUY3ARZ</title>
+    <sub-title>NUY3ARZ</sub-title>
+    <desc>NUY3ARZ | Todos los caminos, con sus giros inesperados, conducen a este punto, mientras John y Quiet se enfrentan a decisiones difíciles que podrían significar vida o muerte. Calipso concede un deseo.</desc>
+    <credits>
+      <director>Kitao Sakurai</director>
+      <actor>Anthony Mackie</actor>
+      <actor>Stephanie Beatriz</actor>
+      <actor>Thomas Haden Church</actor>
+      <actor>Will Arnett</actor>
+      <actor>Joe Seanoa</actor>
+    </credits>
+    <date>2025</date>
+    <category>Acción</category>
+    <category>Comedia</category>
+    <country>Estados Unidos</country>
+    <episode-num system="onscreen">T2 E12</episode-num>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/twistedmetal.jpg" />
+  </programme>
+  <programme start="20261212220000 -0300" stop="20261212230000 -0300" channel="0817">
+    <title>Music Box • Woodstock 99: Peace, Love, and Rage</title>
+    <sub-title>Woodstock 99: Peace, Love, and Rage</sub-title>
+    <desc>Woodstock 99: Peace, Love, and Rage | Un festival de música de tres días que busca promover la unidad termina en disturbios, saqueos y agresiones sexuales.</desc>
+    <credits>
+      <director>Garret Price</director>
+      <actor>Maureen Callahan</actor>
+      <actor>Carson Daly</actor>
+      <actor>Jonathan Davis</actor>
+      <actor>Mike Elling</actor>
+      <actor>Joseph Griffo</actor>
+      <actor>Dexter Holland</actor>
+      <actor>Dave Holmes</actor>
+    </credits>
+    <date>2021</date>
+    <category>Musica</category>
+    <episode-num system="onscreen">T1 E1</episode-num>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/musicbox.jpg" />
+  </programme>
+  <programme start="20261212230000 -0300" stop="20261213000000 -0300" channel="0817">
+    <title>The Gilded Age • The Talk of the Town</title>
+    <sub-title>The Talk of the Town</sub-title>
+    <desc>The Talk of the Town | Bertha y Larry ayudan a George durante una crisis, Marian se enfrenta a una elección y Peggy conoce a los amigos de William.</desc>
+    <credits>
+      <director>Gareth Neame</director>
+      <director>Salli Richardson-whitfield</director>
+      <director>John Cameron</director>
+      <actor>Christine Baranski</actor>
+      <actor>Cynthia Nixon</actor>
+      <actor>Carrie Coon</actor>
+      <actor>Morgan Spector</actor>
+      <actor>Denée Benton</actor>
+      <actor>Louisa Jacobson</actor>
+      <actor>Taissa Farmiga</actor>
+      <actor>Blake Ritson</actor>
+      <actor>Simon Jones</actor>
+      <actor>Harry Richardson</actor>
+    </credits>
+    <date>2026</date>
+    <category>Drama</category>
+    <category>Histórico</category>
+    <country>EE. UU</country>
+    <episode-num system="onscreen">T4 E6</episode-num>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/thegildedage.jpg" />
   </programme>
   <programme start="20261205120900 -0300" stop="20261205140500 -0300" channel="0818">
     <title>El llanto</title>
@@ -699746,7 +700288,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <date>2022</date>
     <category>Terror</category>
     <country>México</country>
-    <rating><value>14</value></rating>
+    <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/maldeojo.jpg" />
   </programme>
   <programme start="20261208163000 -0300" stop="20261208181600 -0300" channel="0818">
@@ -700849,7 +701391,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hollywoodoneonone.jpg" />
   </programme>
-  <programme start="20261212182000 -0300" stop="20261212192000 -0300" channel="0818">
+  <programme start="20261212182000 -0300" stop="20261212201500 -0300" channel="0818">
     <title>La muerte de un unicornio</title>
     <desc>Padre e hija, Ridley y Elliot, atropellan a un unicornio con su coche y lo llevan al refugio, en medio de la naturaleza, de un multimillonario director de una farmacéutica.</desc>
     <credits>
@@ -700872,6 +701414,56 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <country>Estados Unidos,Hungría</country>
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamuertedeununicornio.jpg" />
+  </programme>
+  <programme start="20261212201500 -0300" stop="20261212230000 -0300" channel="0818">
+    <title>La chica del dragón tatuado</title>
+    <desc>Adaptación en inglés de la novela sueca de Stieg Larsson.  Esperando poder distanciarse de la acusación de difamación que pesa sobre él, el periodista Mikael Blomkvist se traslada a una isla remota en el norte de Suecia donde la muerte aún no resuelta de una joven atormenta a su tío cuarenta años después. Alojado en una cabaña de la isla donde el asesino puede estar aún  rondando, la investigación de Blomkvist le lleva a dibujar los secretos y mentiras de esta poderosa y rica familia junto a una muy peculiar aliada, Lisbeth Salander..</desc>
+    <credits>
+      <director>David Fincher</director>
+      <actor>Daniel Craig</actor>
+      <actor>Rooney Mara</actor>
+      <actor>Christopher Plummer</actor>
+      <actor>Stellan Skarsgard</actor>
+      <actor>Steven Berkoff</actor>
+      <actor>Robin Wright</actor>
+      <actor>Yorick van Wageningen</actor>
+      <actor>Joely Richardson</actor>
+      <actor>Geraldine James</actor>
+      <actor>Goran Visnjic</actor>
+    </credits>
+    <date>2011</date>
+    <category>Drama</category>
+    <category>Misterio</category>
+    <category>Crimen</category>
+    <category>Suspenso</category>
+    <country>Suecia,Estados Unidos</country>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lachicadeldragontatuado.jpg" />
+  </programme>
+  <programme start="20261212230000 -0300" stop="20261213000000 -0300" channel="0818">
+    <title>Mother Mary</title>
+    <desc>Las heridas enterradas hace mucho tiempo salen a la superficie cuando la icónica estrella del pop Madre María se reúne con su distanciada mejor amiga y ex diseñador de vestuario, Sam Anselm, en vísperas de su actuación de regreso.</desc>
+    <credits>
+      <director>David Lowery</director>
+      <director>Marc Bitz</director>
+      <director>Stefan Tribe</director>
+      <actor>Anne Hathaway</actor>
+      <actor>Michaela Coel</actor>
+      <actor>Hunter Schafer</actor>
+      <actor>Sian Clifford</actor>
+      <actor>Atheena Frizzell</actor>
+      <actor>Fka Twigs</actor>
+      <actor>Jessica Brown Findlay</actor>
+      <actor>Kaia Gerber</actor>
+      <actor>Alba Baptista</actor>
+      <actor>Isaura Barbé-Brown</actor>
+    </credits>
+    <date>2026</date>
+    <category>Drama</category>
+    <category>Suspenso</category>
+    <country>Reino Unido,Finlandia,Alemania,Estados Unidos</country>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mothermary.jpg" />
   </programme>
   <programme start="20261205201500 -0300" stop="20261205221900 -0300" channel="0819">
     <title>Una esposa de mentira</title>
@@ -701541,10 +702133,23 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
   </programme>
   <programme start="20261208081500 -0300" stop="20261208100900 -0300" channel="0819">
     <title>Definitivamente, tal vez</title>
-    <desc>A petición de su joven hija, un hombre a punto de divorciarse recuerda sus romances del pasado y le cuenta acerca de la mujer que se convirtió en su madre.</desc>
+    <desc>Will es un padre de treinta y tantos años, residente en Manhattan, a punto de divorciarse. Maya, su hija de diez años, empieza a preguntarle sobre su vida antes de casarse. Maya quiere saberlo todo, cómo se conocieron sus padres y cómo se enamoraron. La historia de Will empieza en 1992, cuando todavía era un joven e ingenuo aspirante a político que se mudó de Wisconsin a Nueva York para trabajar en la campaña presidencial. Para satisfacer la curiosidad de Maya, Will rememora el pasado de un joven idealista que aprende los tejemanejes de la política en una gran urbe, y le cuenta que conoció a tres mujeres muy diferentes.</desc>
+    <credits>
+      <director>Adam Brooks</director>
+      <actor>Ryan Reynolds</actor>
+      <actor>Abigail Breslin</actor>
+      <actor>Elizabeth Banks</actor>
+      <actor>Isla Fisher</actor>
+      <actor>Rachel Weisz</actor>
+      <actor>Kevin Kline</actor>
+      <actor>Derek Luke</actor>
+      <actor>Liane Balaban</actor>
+    </credits>
+    <date>2008</date>
     <category>Romantic comedy</category>
+    <country>Francia</country>
     <rating><value>PG-13</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0819_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/definitivamentetalvez.jpg" />
   </programme>
   <programme start="20261208100900 -0300" stop="20261208114600 -0300" channel="0819">
     <title>Mi novia Polly</title>
@@ -703268,7 +703873,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <category>Terror</category>
     <category>Suspenso</category>
     <country>Estados Unidos</country>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0820_fallback.jpg" />
   </programme>
   <programme start="20261209112100 -0300" stop="20261209132000 -0300" channel="0820">
@@ -704333,7 +704938,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/theywillkillyou.jpg" />
   </programme>
-  <programme start="20261212163700 -0300" stop="20261212173700 -0300" channel="0820">
+  <programme start="20261212163700 -0300" stop="20261212183900 -0300" channel="0820">
     <title>Split</title>
     <desc>Kevin, un hombre psicótico con 23 personalidades, secuestra a 3 chicas jóvenes y las mantiene retenidas en un sótano. A medida que una de sus personalidades va imponiéndose al resto, la vida de las chicas, y la del propio Kevin, peligra cada vez más.</desc>
     <credits>
@@ -704357,6 +704962,79 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <country>Estados Unidos</country>
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0820_fallback.jpg" />
+  </programme>
+  <programme start="20261212183900 -0300" stop="20261212201200 -0300" channel="0820">
+    <title>Lucy</title>
+    <desc>Thriller de acción que sigue los pasos de una mujer envuelta involuntariamente en un asunto muy oscuro del que sabrá salir utilizando a sus captores, y que acabará transformándose en una guerrera despiadada cuya evolución supera la lógica humana.</desc>
+    <credits>
+      <director>Luc Besson</director>
+      <director>Gilles Boillot</director>
+      <director>Stéphane Robuchon</director>
+      <actor>Scarlett Johansson</actor>
+      <actor>Morgan Freeman</actor>
+      <actor>Choi Min-sik</actor>
+      <actor>Amr Waked</actor>
+      <actor>Julian Rhind-Tutt</actor>
+      <actor>Pilou Asbæk</actor>
+      <actor>Analiegh Tipton</actor>
+      <actor>Nicolas Phongpheth</actor>
+      <actor>Jan Oliver Schroeder</actor>
+      <actor>Luca Angeletti</actor>
+    </credits>
+    <date>2014</date>
+    <category>Acción</category>
+    <category>Suspenso</category>
+    <country>Francia,Alemania,Canadá,Reino Unido,Estados Unidos</country>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lucy.jpg" />
+  </programme>
+  <programme start="20261212201200 -0300" stop="20261212222700 -0300" channel="0820">
+    <title>El justiciero</title>
+    <desc>McCall está convencido de haber dejado atrás su misterioso pasado y ahora se dedica a construir una vida nueva y tranquila. Pero cuando conoce a una joven que está en manos de gánsteres rusos ultra violentos, se sentirá obligado a ayudarla. Él cuenta con habilidades ocultas que le permiten vengarse de cualquiera que se atreva a maltratar a los desamparados. Es así como McCall sale de su retiro autoimpuesto y redescubre su deseo por hacer justicia. Si alguien está en problemas, si hay alguna circunstancia en contra de un inocente, y si no tiene cómo escapar, McCall estará allí para ayudar.</desc>
+    <credits>
+      <director>Antoine Fuqua</director>
+      <director>David Lazan</director>
+      <actor>Denzel Washington</actor>
+      <actor>Marton Csokas</actor>
+      <actor>Chloë Grace Moretz</actor>
+      <actor>David Harbour</actor>
+      <actor>Bill Pullman</actor>
+      <actor>Melissa Leo</actor>
+      <actor>Haley Bennett</actor>
+      <actor>David Meunier</actor>
+      <actor>Johnny Skourtis</actor>
+      <actor>Alex Veadov</actor>
+    </credits>
+    <date>2014</date>
+    <category>Acción</category>
+    <category>Suspenso</category>
+    <country>Estados Unidos</country>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eljusticiero.jpg" />
+  </programme>
+  <programme start="20261212222700 -0300" stop="20261212232700 -0300" channel="0820">
+    <title>Nadie 2</title>
+    <desc>Cuatro años después de enfrentarse involuntariamente a la mafia rusa, Hutch Mansell sigue intentando saldar una deuda de 30 millones de dólares con golpes a criminales internacionales. Agotado y distanciado de su familia, organiza unas vacaciones con su esposa e hijos en Plummerville, el lugar donde solía ir con su hermano de niño. Pero un pequeño altercado los convierte en el objetivo de un peligroso mafioso local y de su corrupto sheriff, poniendo en riesgo toda la familia.</desc>
+    <credits>
+      <director>Timo Tjahjanto</director>
+      <director>Peter Ochotta</director>
+      <actor>Bob Odenkirk</actor>
+      <actor>Connie Nielsen</actor>
+      <actor>John Ortiz</actor>
+      <actor>Rza</actor>
+      <actor>Colin Hanks</actor>
+      <actor>Christopher Lloyd</actor>
+      <actor>Sharon Stone</actor>
+      <actor>Michael Ironside</actor>
+      <actor>Gage Munroe</actor>
+      <actor>Paisley Cadorath</actor>
+    </credits>
+    <date>2025</date>
+    <category>Acción</category>
+    <category>Comedia</category>
+    <country>Estados Unidos,Canadá</country>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nadie2.jpg" />
   </programme>
   <programme start="20261205133000 -0300" stop="20261205151400 -0300" channel="0821">
     <title>Mi segunda vez</title>
@@ -738406,7 +739084,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
   <programme start="20261205220000 -0300" stop="20261205221500 -0300" channel="0831">
     <title>City tour • Argentina: Córdoba La falda, cavernas El Sauce</title>
     <sub-title>Argentina: Córdoba La falda, cavernas El Sauce</sub-title>
-    <desc>Argentina: Córdoba La falda, cavernas El Sauce | Leo Saleh muestra lo mejor del turismo, el arte y la cultura. Durante los episodios se recorren los lugares más asombrosos y se disfruta de la gastronomía y paisajes, además de brindar recomendaciones hoteleras.</desc>
+    <desc>Argentina: Córdoba La falda, cavernas El Sauce | Un recorrido por distintas calles de Chile para enseñar a apreciar la arquitectura patrimonial, el diseño, urbanismo y cultura popular, en forma amena y coloquial.</desc>
     <credits>
       <director>Mailén Aloras</director>
       <actor>Santiago Gutiérrez</actor>
@@ -740459,7 +741137,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/robocop.jpg" />
   </programme>
-  <programme start="20261212172500 -0300" stop="20261212182500 -0300" channel="0831">
+  <programme start="20261212172500 -0300" stop="20261212190500 -0300" channel="0831">
     <title>El Gran Buck Howard</title>
     <desc>Un desertor de una escuela de leyes se convierte en el asistente personal de un importante mentalista que está planeando un gran regreso.</desc>
     <credits>
@@ -740482,6 +741160,73 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <country>Estados Unidos</country>
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgranbuckhoward.jpg" />
+  </programme>
+  <programme start="20261212190500 -0300" stop="20261212210000 -0300" channel="0831">
+    <title>Conquistando a mi suegro</title>
+    <desc>El sarcástico patriarca de una familia negra expresa libremente su opinión del novio blanco de su hija.</desc>
+    <credits>
+      <director>Kevin Rodney Sullivan</director>
+      <actor>Bernie Mac</actor>
+      <actor>Ashton Kutcher</actor>
+      <actor>Zoe Saldana</actor>
+      <actor>Judith Scott</actor>
+      <actor>Hal Williams</actor>
+      <actor>Kellee Stewart</actor>
+      <actor>Robert Curtis-Brown</actor>
+      <actor>RonReaco Lee</actor>
+      <actor>Paula Newsome</actor>
+      <actor>Nicole Sullivan</actor>
+    </credits>
+    <date>2005</date>
+    <category>Comedia</category>
+    <country>Estados Unidos</country>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conquistandoamisuegro.jpg" />
+  </programme>
+  <programme start="20261212210000 -0300" stop="20261212220000 -0300" channel="0831">
+    <title>Vida divina</title>
+    <desc>Espacio de variedades, donde se exploran viajes y degustación de deliciosa comida, así como asistir a eventos en inauguraciones, participar de lanzamientos y mostrar lo último en autos y tecnología. Además, entrevistas a artistas y cantantes.</desc>
+    <date>2013</date>
+    <category>Entretenimiento</category>
+    <category>Actualidad</category>
+    <category>Relaciones Públicas</category>
+    <category>Reportaje</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vidadivina.jpg" />
+  </programme>
+  <programme start="20261212220000 -0300" stop="20261212221500 -0300" channel="0831">
+    <title>City tour • Cafayate Salta Argentina</title>
+    <sub-title>Cafayate Salta Argentina</sub-title>
+    <desc>Cafayate Salta Argentina | Un recorrido por distintas calles de Chile para enseñar a apreciar la arquitectura patrimonial, el diseño, urbanismo y cultura popular, en forma amena y coloquial.</desc>
+    <date>2022</date>
+    <category>Viajes</category>
+    <episode-num system="onscreen">Temporada 2</episode-num>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/citytour.jpg" />
+  </programme>
+  <programme start="20261212221500 -0300" stop="20261212231500 -0300" channel="0831">
+    <title>Amigos con ventaja</title>
+    <desc>Un hombre perdidamente enamorado entra en una relación platónica con una mujer que ya está comprometida con alguien más.</desc>
+    <credits>
+      <director>Justin Reardon</director>
+      <actor>Chris Evans</actor>
+      <actor>Michelle Monaghan</actor>
+      <actor>Aubrey Plaza</actor>
+      <actor>Ioan Gruffudd</actor>
+      <actor>Ashley Tisdale</actor>
+      <actor>Martin Starr</actor>
+      <actor>Patrick Warburton</actor>
+      <actor>Topher Grace</actor>
+      <actor>Luke Wilson</actor>
+      <actor>Anthony Mackie</actor>
+    </credits>
+    <date>2014</date>
+    <category>Comedia</category>
+    <category>Drama</category>
+    <country>Estados Unidos</country>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0831_fallback.jpg" />
   </programme>
   <programme start="20261205131100 -0300" stop="20261205151500 -0300" channel="0832">
     <title>Rápido y furioso</title>
@@ -764991,7 +765736,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
   </programme>
   <programme start="20261212132500 -0300" stop="20261212150000 -0300" channel="1836">
     <title>Amenaza roja</title>
-    <desc>Cuando las tropas norcoreanas invaden suelo estadounidense para apoderarse de la ciudad de Spokane, un veterano de la guerra de Irak que acaba de regresar y un grupo de jóvenes huyen al bosque y forman una banda de luchadores por la libertad. Se hacen llamar los Wolverines, e inician unos ataques guerrilleros en contra de los invasores, ¿pero cuánto tiempo podrán mantener la pelea frente a un gran número de enemigos muy bien armados?</desc>
+    <desc>Cuando las tropas norcoreanas invaden suelo estadounidense para apoderarse de la ciudad de Spokane, un veterano de la guerra de Irak que acaba de regresar y un grupo de jóvenes huyen al bosque y forman una banda de luchadores por la libertad. Se hacen llamar los Wolverines, e inician unos ataques guerrilleros en contra de los invasores, ¿pero cuánto tiempo podrán mantener la pelea frente a un gran número de enemigos muy bien armados?. Remake de la película homónima dirigida en 1984 por John Milius, con Patrick Swayze en el papel principal.</desc>
     <credits>
       <director>Dan Bradley</director>
       <actor>Chris Hemsworth</actor>
@@ -765023,9 +765768,9 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <category>Movie</category>
     <category>Action</category>
     <category>Adventure</category>
-    <country>México</country>
+    <country>Estados Unidos</country>
     <rating><value>B</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0836_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/amenazaroja.jpg" />
   </programme>
   <programme start="20261212150000 -0300" stop="20261212172500 -0300" channel="1836">
     <title>El Hobbit: La batalla de los cinco ejércitos</title>
@@ -773974,7 +774719,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261211055400 -0300" stop="20261211073900 -0300" channel="1840">
     <title>Peleador callejero</title>
-    <desc>Shawn MacArthur (Channing Tatum) sobrevive vendiendo artículos falsificados en las calles de Nueva York. Pero él tiene un talento natural para pelear en las calles, mismo que desea usar el estafador Harvey Boarden (Terrence Howard). Formando una complicada alianza con Boarden, Shawn se convierte en un experto en el circuito callejero, superando a boxeadores profesionales, artistas marciales y grandes peleadores. Shawn quiere salirse de ese mundo, pero está por enfrentar la pelea de su vida.</desc>
+    <desc>El chico de un pequeño pueblo, Shawn MacArthur, ha llegado a la ciudad de Nueva York sin nada. Apenas se gana la vida vendiendo productos falsificados en las calles, su suerte cambia cuando el estafador Harvey Boarden ve que tiene un talento natural para las peleas callejeras. Cuando Harvey le ofrece ayuda a Shawn para hacer el dinero real, los dos forman una sociedad incómoda.</desc>
     <credits>
       <director>Dito Montiel</director>
       <actor>Channing Tatum</actor>
@@ -774003,8 +774748,9 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <category>Movie</category>
     <category>Drama</category>
     <category>Action</category>
+    <country>Reino Unido</country>
     <rating><value>B15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0840_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peleadorcallejero.jpg" />
   </programme>
   <programme start="20261211073900 -0300" stop="20261211090000 -0300" channel="1840">
     <title>Completamente Despierto</title>
@@ -776511,7 +777257,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261211055600 -0300" stop="20261211074100 -0300" channel="2840">
     <title>Peleador callejero</title>
-    <desc>Un joven se convierte en un experto en el circuito de peleas callejeras, superando a boxeadores profesionales, artistas marciales y grandes peleadores. Pero cuando quiere salirse de ese mundo se da cuenta de que debe enfrentar la pelea de su vida.</desc>
+    <desc>El chico de un pequeño pueblo, Shawn MacArthur, ha llegado a la ciudad de Nueva York sin nada. Apenas se gana la vida vendiendo productos falsificados en las calles, su suerte cambia cuando el estafador Harvey Boarden ve que tiene un talento natural para las peleas callejeras. Cuando Harvey le ofrece ayuda a Shawn para hacer el dinero real, los dos forman una sociedad incómoda.</desc>
     <credits>
       <director>Dito Montiel</director>
       <director>Randall Richards</director>
@@ -776531,7 +777277,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <category>Drama</category>
     <country>Estados Unidos</country>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0840_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peleadorcallejero.jpg" />
   </programme>
   <programme start="20261211074100 -0300" stop="20261211080000 -0300" channel="2840">
     <title>Hollywood One on One</title>
@@ -778760,7 +779506,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261211040300 -0300" stop="20261211060000 -0300" channel="3840">
     <title>Peleador callejero</title>
-    <desc>Un joven se convierte en un experto en el circuito de peleas callejeras, superando a boxeadores profesionales, artistas marciales y grandes peleadores. Pero cuando quiere salirse de ese mundo se da cuenta de que debe enfrentar la pelea de su vida.</desc>
+    <desc>El chico de un pequeño pueblo, Shawn MacArthur, ha llegado a la ciudad de Nueva York sin nada. Apenas se gana la vida vendiendo productos falsificados en las calles, su suerte cambia cuando el estafador Harvey Boarden ve que tiene un talento natural para las peleas callejeras. Cuando Harvey le ofrece ayuda a Shawn para hacer el dinero real, los dos forman una sociedad incómoda.</desc>
     <credits>
       <director>Dito Montiel</director>
       <director>Randall Richards</director>
@@ -778780,7 +779526,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <category>Drama</category>
     <country>Estados Unidos</country>
     <rating><value>PG-13</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0840_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/peleadorcallejero.jpg" />
   </programme>
   <programme start="20261211060000 -0300" stop="20261211062800 -0300" channel="3840">
     <title>Hollywood One on One</title>
@@ -872361,7 +873107,7 @@ Tras la promoción de cinco profesionales destacadas, Vicente invita a las selec
   </programme>
   <programme start="20261211224000 -0300" stop="20261212001000 -0300" channel="0870">
     <title>🔴 Finisterre, Donde Termina el Mundo</title>
-    <desc>En vivo ║ Recorrido entre Galicia, Madrid y Lisboa a través del reencuentro de dos hermanos con algunas heridas comunes.</desc>
+    <desc>En vivo ║ Berto y Mario son dos hermanos nacidos en la Costa de la Muerte, en Galicia. Sus padres eran unos hippies que se instalaron allí a finales de los años sesenta. El padre los abandona cuando Mario todavía era un niño. Berto, el mayor parece saber saber por qué y a dónde. Fascinados por la figura ausente del padre, los dos hermanos crecen haciendo planes para reunirse con él.</desc>
     <credits>
       <director>Xavier Villaverde</director>
       <actor>Nancho Novo</actor>
@@ -872376,6 +873122,7 @@ Tras la promoción de cinco profesionales destacadas, Vicente invita a las selec
     <date>1998</date>
     <category>Movie</category>
     <category>Drama</category>
+    <country>España</country>
     <rating><value>C</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0870_fallback.jpg" />
   </programme>
