@@ -7295,138 +7295,49 @@
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0103_fallback.jpg" />
   </programme>
-  <programme start="20261204130000 -0300" stop="20261204150000 -0300" channel="0104">
-    <title>24 horas al día</title>
-    <desc>Conoce los detalles más resaltantes sobre los últimos acontecimientos ocurridos en Chile, América Latina y el mundo, en este segmento especial, donde te presentamos un resumen con informaciones referidas a la política, la economía, los deportes, entre otros ámbitos.</desc>
-    <credits>
-      <actor>Andrés Vial</actor>
-      <actor>Valentina Reyes</actor>
-    </credits>
-    <date>2025</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horasaldia.jpg" />
-  </programme>
-  <programme start="20261204150000 -0300" stop="20261204164500 -0300" channel="0104">
-    <title>Sucupira</title>
-    <desc>Telenovela que nos muestra la vida en Sucupira, un pueblo costero cuya economía se sustenta a través de su caleta de pescadores, y que enfrenta una pronta elección para dirigir la alcaldía.</desc>
-    <credits>
-      <director>Vicente Sabatini</director>
-      <actor>Héctor Noguera</actor>
-      <actor>Francisco Reyes</actor>
-      <actor>Ángela Contreras</actor>
-      <actor>Álvaro Rudolphy</actor>
-      <actor>Delfina Guzmán</actor>
-      <actor>José Soza</actor>
-      <actor>Claudia Burr</actor>
-      <actor>Luis Alarcón</actor>
-      <actor>Álvaro Morales</actor>
-      <actor>Marcelo Muñoz</actor>
-      <actor>Mauricio Pesutic</actor>
-    </credits>
-    <date>1996</date>
-    <category>Comedia</category>
-    <country>Chile</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
-  </programme>
-  <programme start="20261204164500 -0300" stop="20261204180000 -0300" channel="0104">
-    <title>La promesa</title>
-    <desc>Una mujer consigue trabajo en el palacio de La Promesa como recompensa por salvar al hijo de los marqueses, pero nadie sabe que tiene sus propios planes: vengar la muerte de su madre y encontrar a su hermano desaparecido.</desc>
-    <credits>
-      <director>Miguel Conde</director>
-      <director>Patricia González</director>
-      <director>David Paricio Burtin</director>
-      <director>Alberto Pernet</director>
-      <director>Eva Bermudez De la Vega</director>
-      <director>Javier Pulido</director>
-      <director>Ruth Caudeli Martí</director>
-      <director>Ángel Jaquem</director>
-      <actor>Manuel Regueiro</actor>
-      <actor>Arturo García-Sancho</actor>
-      <actor>María Castro</actor>
-      <actor>Carmen Flores</actor>
-      <actor>Marga Martínez</actor>
-      <actor>Teresa Quintero</actor>
-      <actor>Sara Molina</actor>
-      <actor>Enrique Fortún</actor>
-      <actor>Xavi Lock</actor>
-      <actor>Andrea del Río</actor>
-    </credits>
-    <date>2023</date>
-    <category>Telenovela</category>
-    <country>España</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapromesa.jpg" />
-  </programme>
-  <programme start="20261204180000 -0300" stop="20261204193000 -0300" channel="0104">
-    <title>Copihue de Oro</title>
-    <desc>Todos los detalles, pronósticos y el ambiente en la antesala de los premios más populares del espectáculo. Este galardón reconoce a las figuras del mundo del espectáculo locales y se otorga por votación popular.</desc>
-    <date>2026</date>
-    <category>Premiación</category>
-    <country>Chile</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
-  </programme>
-  <programme start="20261204193000 -0300" stop="20261204203000 -0300" channel="0104">
-    <title>24 Horas central - Sábado</title>
-    <desc>Marian Basso repasa los hechos más destacados de la agenda de noticias nacional e internacional. A través de diversos reportajes, el público podrá informarse al completo sobre la coyuntura.</desc>
-    <credits>
-      <actor>Marian Basso</actor>
-    </credits>
-    <date>2000</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horascentralsabado.jpg" />
-  </programme>
   <programme start="20261204203000 -0300" stop="20261204223500 -0300" channel="0104">
     <title>Gala - Copihue de Oro</title>
     <desc>Disfruta lo más emocionante de la ceremonia de entrega de los premios Copihue de Oro edición 2026. El certamen se lleva a cabo para reconocer, mediante votación popular, a las figuras y programas más destacados del espectáculo chileno.</desc>
-    <date>2026</date>
     <category>Premiación</category>
-    <country>Chile</country>
+    <rating><value>TVG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
   </programme>
   <programme start="20261204223500 -0300" stop="20261204224000 -0300" channel="0104">
     <title>TV tiempo</title>
     <desc>El informe meteorológico de nuestro país y de Sudamérica, proyecciones y pronósticos avalados por la Dirección Meteorológica de Chile.</desc>
-    <credits>
-      <actor>Iván Torres</actor>
-      <actor>Yael Szewkis</actor>
-      <actor>Génesis Villar</actor>
-      <actor>Ninoska Cisternas</actor>
-    </credits>
-    <date>2017</date>
-    <category>Interés general</category>
-    <country>Chile</country>
+    <category>Interés General</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempo.jpg" />
   </programme>
   <programme start="20261204224000 -0300" stop="20261205013000 -0300" channel="0104">
     <title>Copihue de Oro</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2026</date>
-    <category>Especial</category>
+    <desc>Disfruta lo más destacado de la ceremonia de entrega de los premios Copihue de Oro en su edición 2026. La gala se lleva a cabo par reconocer, mediante votación popular, a las figuras y programas más destacados del espectáculo chileno.</desc>
+    <category>Premiación</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
   </programme>
   <programme start="20261205013000 -0300" stop="20261205035500 -0300" channel="0104">
     <title>El día menos pensado</title>
-    <desc>Repetición ║ Una producción que recrea historias atribuidas a sucesos paranormales, como encuentros con otras dimensiones y la vida después de la muerte.</desc>
+    <desc>Una producción que recrea historias atribuidas a sucesos paranormales, como encuentros con otras dimensiones y la vida después de la muerte.</desc>
     <credits>
       <actor>Carlos Pinto</actor>
     </credits>
     <date>1999</date>
     <category>Terror</category>
     <country>Chile</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eldiamenospensado.jpg" />
   </programme>
   <programme start="20261205035500 -0300" stop="20261205040000 -0300" channel="0104">
     <title>TV tiempo - Informe final</title>
     <desc>Conozca el informe del tiempo.</desc>
-    <date>2000</date>
-    <category>Interés general</category>
-    <country>Chile</country>
+    <category>Interés General</category>
+    <rating><value>TVG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempoinformefinal.jpg" />
   </programme>
   <programme start="20261205040000 -0300" stop="20261205044500 -0300" channel="0104">
     <title>El cuento del tío</title>
-    <desc>Repetición ║ El conductor Carlos Pinto presenta recreaciones de casos de estafas ocurridos en Chile. Así el programa busca conscientizar para que el público no se deje engañar a la vez que se abordan situaciones dramáticas desde el humor.</desc>
+    <desc>El conductor Carlos Pinto presenta recreaciones de casos de estafas ocurridos en Chile. Así el programa busca conscientizar para que el público no se deje engañar a la vez que se abordan situaciones dramáticas desde el humor.</desc>
     <credits>
       <director>Carlos Pinto</director>
       <director>Marcelo Araya</director>
@@ -7444,11 +7355,12 @@
     <date>2004</date>
     <category>Comedia</category>
     <country>Chile</country>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elcuentodeltio.jpg" />
   </programme>
   <programme start="20261205044500 -0300" stop="20261205054500 -0300" channel="0104">
     <title>La vida es una lotería</title>
-    <desc>Repetición ║ Conoce las historias reales de varios ganadores de Kino, Imán y Boleto Lotería y cómo la alegría que estos juegos de azar hacen que sus vidas cambien por completo.</desc>
+    <desc>Conoce las historias reales de varios ganadores de Kino, Imán y Boleto Lotería y cómo la alegría que estos juegos de azar hacen que sus vidas cambien por completo.</desc>
     <credits>
       <director>Marco Enríquez</director>
       <actor>Carlos Pinto</actor>
@@ -7466,143 +7378,143 @@
     <date>2002</date>
     <category>Comedia</category>
     <country>Chile</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lavidaesunaloteria.jpg" />
   </programme>
   <programme start="20261205054500 -0300" stop="20261205061500 -0300" channel="0104">
-    <title>Chile conectado</title>
-    <desc>Espacio en el que te presentamos los mejores reportajes y notas del acontecer local de la gran mayoría de regiones chilenas, narrados por periodistas de cada uno de los territorios.</desc>
-    <credits>
-      <actor>Jorge Hevia</actor>
-      <actor>María Luisa Godoy</actor>
-      <actor>Simón Oliveros</actor>
-    </credits>
-    <date>2008</date>
-    <category>Interés general</category>
-    <country>Chile</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chileconectado.jpg" />
+    <title>Puertas abiertas</title>
+    <desc>Uno de los espacios de orientación cristiana con mayor antigüedad, el cual te lleva un mensaje práctico y relevante acerca de la palabra de Dios.</desc>
+    <category>Religion</category>
+    <rating><value>TVG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/puertasabiertas.jpg" />
   </programme>
-  <programme start="20261205061500 -0300" stop="20261205071500 -0300" channel="0104">
+  <programme start="20261205061500 -0300" stop="20261205074500 -0300" channel="0104">
     <title>Frutos del país</title>
-    <desc>Repetición ║ Espacio sobre la identidad cultural y productiva de las comarcas chilenas rurales.</desc>
-    <credits>
-      <actor>Francisco Gedda</actor>
-      <actor>Beatriz Roselott</actor>
-    </credits>
-    <date>2000</date>
-    <category>Entrevista</category>
-    <country>Chile</country>
+    <desc>Espacio sobre la identidad cultural y productiva de las comarcas chilenas rurales.</desc>
+    <category>Deportivo</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/frutosdelpais.jpg" />
   </programme>
-  <programme start="20261205071500 -0300" stop="20261205083000 -0300" channel="0104">
-    <title>El chapulín colorado</title>
-    <desc>El Chapulín Colorado es una serie de televisión mexicana, parodia de los  programas de superhéroes, creada por Chespirito. Fue transmitida en  México por primera vez en 1970 como un segmento del programa &quot;Los  Supergenios de la mesa cuadrada&quot; donde actuaba Chespirito y tres de los  futuros miembros de la serie. Entre 1972 y 1979 paso a tener su propio  programa, al igual que su producción hermana El Chavo del Ocho y tuvo un  capítulo final donde se agradeció a los espectadores. Pero luego  continuo como un segmento de la serie Chespirito hasta 1993. Su nombre  se refiere a un chapulín (el nombre dado en México a una especie de  saltamontes) de color rojo o colorado.
-No aparece en el programa ningún otro superhéroe de ficción, a excepción  de Super Sam, parodia de Superman y el Tio Sam.</desc>
-    <credits>
-      <director>Roberto Gómez Bolaños</director>
-      <director>Enrique Segoviano</director>
-      <actor>Roberto Gómez Bolaños</actor>
-      <actor>Florinda Meza</actor>
-      <actor>María Antonieta de las Nieves</actor>
-      <actor>Ramón Valdés</actor>
-      <actor>Carlos Villagrán</actor>
-      <actor>Rubén Aguirre</actor>
-      <actor>Edgar Vivar</actor>
-      <actor>Ramiro Orci</actor>
-      <actor>Ricardo De Pascual</actor>
-    </credits>
-    <date>1973</date>
-    <category>Comedia</category>
-    <country>México</country>
-    <rating><value>TVPG</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchapulincolorado.jpg" />
-  </programme>
-  <programme start="20261205083000 -0300" stop="20261205103000 -0300" channel="0104">
+  <programme start="20261205074500 -0300" stop="20261205093000 -0300" channel="0104">
     <title>Chilenos de norte a sur</title>
     <desc>Un espacio con historias que reflejan la riqueza de nuestro país y su gente, dentro y fuera de las fronteras de Chile.</desc>
-    <date>2026</date>
-    <category>Especial</category>
-    <country>Chile</country>
+    <category>Variedades</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chilenosdenorteasur.jpg" />
   </programme>
-  <programme start="20261205103000 -0300" stop="20261205130000 -0300" channel="0104">
-    <title>El Chavo del 8</title>
-    <desc>Las vivencias de un grupo de personas que habitan en una vecindad mexicana, donde el Chavo junto con sus amigos, llevan a cabo travesuras que ocasionan malentendidos y discusiones entre los mismos vecinos.</desc>
-    <credits>
-      <director>Roberto Gómez Bolaños</director>
-      <director>Enrique Segoviano</director>
-      <actor>Roberto Gómez Bolaños</actor>
-      <actor>Ramón Valdez</actor>
-      <actor>Carlos Villagrán</actor>
-      <actor>Florinda Meza</actor>
-      <actor>María Antonieta de las Nieves</actor>
-      <actor>Edgar Vivar</actor>
-      <actor>Rubén Aguirre</actor>
-      <actor>Angelines Fernández</actor>
-    </credits>
-    <date>1973</date>
+  <programme start="20261205093000 -0300" stop="20261205104500 -0300" channel="0104">
+    <title>El Chavo del ocho - Sábado</title>
+    <desc>La historia de un niño que vive en una vecindad. En cada alocado episodio, el Chavo es acompañado por la Chilindrina, Kiko, Don Ramón, la Bruja del 71, Doña Florinda, el profesor Jirafales y Ñoño.</desc>
     <category>Comedia</category>
-    <country>México</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchavodel8.jpg" />
+    <rating><value>TVG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
   </programme>
-  <programme start="20261205130000 -0300" stop="20261205144500 -0300" channel="0104">
+  <programme start="20261205104500 -0300" stop="20261205133000 -0300" channel="0104">
+    <title>La pequeña casa en la pradera</title>
+    <desc>Sigue a los Ingalls, una familia humilde que vive en el pueblo de Walnut Grove, Minnesota, a finales del siglo XIX. Exploran territorios inexplorados, enfrentándose a indígenas, animales salvajes y otros peligros.</desc>
+    <credits>
+      <director>Michael Landon</director>
+      <director>William F Claxton</director>
+      <director>Maury Dexter</director>
+      <actor>Michael Landon</actor>
+      <actor>Melissa Gilbert</actor>
+      <actor>Karen Grassle</actor>
+      <actor>Rachel Lindsay Greenbush</actor>
+      <actor>Sidney Greenbush</actor>
+      <actor>Melissa Sue Anderson</actor>
+      <actor>Matthew Labyorteaux</actor>
+      <actor>Dabbs Greer</actor>
+      <actor>Dean Butler</actor>
+      <actor>Ruth Foster</actor>
+      <actor>Wendi Turnbaugh</actor>
+      <actor>Brenda Turnbaugh</actor>
+      <actor>Merlin Olsen</actor>
+      <actor>Charlotte Stewart</actor>
+      <actor>Karl Swenson</actor>
+      <actor>Ketty Lester</actor>
+      <actor>Linwood Boomer</actor>
+      <actor>Hersha Parady</actor>
+      <actor>Allison Balson</actor>
+      <actor>Scottie Macgregor</actor>
+      <actor>Victor French</actor>
+    </credits>
+    <date>1974</date>
+    <category>Drama</category>
+    <country>EE. UU</country>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapequenacasaenlapradera.jpg" />
+  </programme>
+  <programme start="20261205133000 -0300" stop="20261205150000 -0300" channel="0104">
     <title>24 horas al día</title>
     <desc>Conoce los detalles más resaltantes sobre los últimos acontecimientos ocurridos en Chile, América Latina y el mundo, en este segmento especial, donde te presentamos un resumen con informaciones referidas a la política, la economía, los deportes, entre otros ámbitos.</desc>
-    <credits>
-      <actor>Andrés Vial</actor>
-      <actor>Valentina Reyes</actor>
-    </credits>
-    <date>2025</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horasaldia.jpg" />
   </programme>
-  <programme start="20261205144500 -0300" stop="20261205210000 -0300" channel="0104">
-    <title>Por confirmar</title>
-    <desc>Programación pendiente de confirmación.</desc>
-    <date>2025</date>
-    <category>Variedades</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
+  <programme start="20261205150000 -0300" stop="20261205164500 -0300" channel="0104">
+    <title>Cambio de hábito</title>
+    <desc>Tras presenciar un asesinato, una cantante de Las Vegas es escondida en un convento. Incorporándose al coro, no sólo consigue revitalizarlo, sino que se convierte en una celebridad. El problema es que la mafia descubre su paradero.</desc>
+    <category>Comedia</category>
+    <rating><value>PG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cambiodehabito.jpg" />
   </programme>
-  <programme start="20261205210000 -0300" stop="20261205223500 -0300" channel="0104">
+  <programme start="20261205164500 -0300" stop="20261205184500 -0300" channel="0104">
+    <title>Cambio de hábito 2</title>
+    <desc>Dolores vuelve a colocarse los hábitos de la hermana Mary Clarence debido que sus compañeras monjas necesitan ayuda para evitar el cierre de la escuela parroquial.</desc>
+    <category>Comedia</category>
+    <rating><value>PG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  </programme>
+  <programme start="20261205184500 -0300" stop="20261205210000 -0300" channel="0104">
+    <title>Mujer bonita</title>
+    <desc>Edward es un hombre de negocios que se especializa en comprar compañías para luego venderlas por partes. Sin embargo, en un viaje de trabajo, decide contratar una prostituta para que haga de su acompañante en reuniones sociales.</desc>
+    <category>Comedia</category>
+    <rating><value>R</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mujerbonita.jpg" />
+  </programme>
+  <programme start="20261205210000 -0300" stop="20261205223000 -0300" channel="0104">
     <title>24 Horas central - Sábado</title>
     <desc>Marian Basso repasa los hechos más destacados de la agenda de noticias nacional e internacional. A través de diversos reportajes, el público podrá informarse al completo sobre la coyuntura.</desc>
-    <credits>
-      <actor>Marian Basso</actor>
-    </credits>
-    <date>2000</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horascentralsabado.jpg" />
   </programme>
-  <programme start="20261205223500 -0300" stop="20261206014500 -0300" channel="0104">
-    <title>Por confirmar</title>
-    <desc>Programación pendiente de confirmación.</desc>
-    <date>2025</date>
-    <category>Variedades</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
+  <programme start="20261205223000 -0300" stop="20261205223500 -0300" channel="0104">
+    <title>TV tiempo - Informe final</title>
+    <desc>Conozca el informe del tiempo.</desc>
+    <category>Interés General</category>
+    <rating><value>TVG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempoinformefinal.jpg" />
   </programme>
-  <programme start="20261206014500 -0300" stop="20261206024000 -0300" channel="0104">
+  <programme start="20261205223500 -0300" stop="20261206003000 -0300" channel="0104">
+    <title>Copihue de gala</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Variedades</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  </programme>
+  <programme start="20261206003000 -0300" stop="20261206024000 -0300" channel="0104">
     <title>El día menos pensado</title>
-    <desc>Repetición ║ Una producción que recrea historias atribuidas a sucesos paranormales, como encuentros con otras dimensiones y la vida después de la muerte.</desc>
+    <desc>Una producción que recrea historias atribuidas a sucesos paranormales, como encuentros con otras dimensiones y la vida después de la muerte.</desc>
     <credits>
       <actor>Carlos Pinto</actor>
     </credits>
     <date>1999</date>
     <category>Terror</category>
     <country>Chile</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eldiamenospensado.jpg" />
   </programme>
   <programme start="20261206024000 -0300" stop="20261206024500 -0300" channel="0104">
     <title>TV tiempo - Informe final</title>
     <desc>Conozca el informe del tiempo.</desc>
-    <date>2000</date>
-    <category>Interés general</category>
-    <country>Chile</country>
+    <category>Interés General</category>
+    <rating><value>TVG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempoinformefinal.jpg" />
   </programme>
   <programme start="20261206024500 -0300" stop="20261206041500 -0300" channel="0104">
     <title>El cuento del tío</title>
-    <desc>Repetición ║ El conductor Carlos Pinto presenta recreaciones de casos de estafas ocurridos en Chile. Así el programa busca conscientizar para que el público no se deje engañar a la vez que se abordan situaciones dramáticas desde el humor.</desc>
+    <desc>El conductor Carlos Pinto presenta recreaciones de casos de estafas ocurridos en Chile. Así el programa busca conscientizar para que el público no se deje engañar a la vez que se abordan situaciones dramáticas desde el humor.</desc>
     <credits>
       <director>Carlos Pinto</director>
       <director>Marcelo Araya</director>
@@ -7620,11 +7532,12 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <date>2004</date>
     <category>Comedia</category>
     <country>Chile</country>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elcuentodeltio.jpg" />
   </programme>
   <programme start="20261206041500 -0300" stop="20261206054500 -0300" channel="0104">
     <title>La vida es una lotería</title>
-    <desc>Repetición ║ Conoce las historias reales de varios ganadores de Kino, Imán y Boleto Lotería y cómo la alegría que estos juegos de azar hacen que sus vidas cambien por completo.</desc>
+    <desc>Conoce las historias reales de varios ganadores de Kino, Imán y Boleto Lotería y cómo la alegría que estos juegos de azar hacen que sus vidas cambien por completo.</desc>
     <credits>
       <director>Marco Enríquez</director>
       <actor>Carlos Pinto</actor>
@@ -7642,48 +7555,28 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <date>2002</date>
     <category>Comedia</category>
     <country>Chile</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lavidaesunaloteria.jpg" />
   </programme>
-  <programme start="20261206054500 -0300" stop="20261206060000 -0300" channel="0104">
+  <programme start="20261206054500 -0300" stop="20261206061500 -0300" channel="0104">
     <title>Chile conectado</title>
     <desc>Espacio en el que te presentamos los mejores reportajes y notas del acontecer local de la gran mayoría de regiones chilenas, narrados por periodistas de cada uno de los territorios.</desc>
-    <credits>
-      <actor>Jorge Hevia</actor>
-      <actor>María Luisa Godoy</actor>
-      <actor>Simón Oliveros</actor>
-    </credits>
-    <date>2008</date>
-    <category>Interés general</category>
-    <country>Chile</country>
+    <category>Interés General</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chileconectado.jpg" />
   </programme>
-  <programme start="20261206060000 -0300" stop="20261206063000 -0300" channel="0104">
+  <programme start="20261206061500 -0300" stop="20261206063000 -0300" channel="0104">
     <title>Santa misa</title>
     <desc>La celebración de la santa misa desde la Capilla San Juan Pablo II desde Chatsworth, California. Los días 12 de cada mes es transmitida desde la Basílica de Nuestra Señora de Guadalupe en México.</desc>
-    <date>2022</date>
-    <category>Religioso</category>
+    <category>Religion</category>
+    <rating><value>TVG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santamisa.jpg" />
   </programme>
   <programme start="20261206063000 -0300" stop="20261206071500 -0300" channel="0104">
     <title>Extreme Makeover, Home Edition</title>
     <desc>Un reality que demuestra que con solidaridad y un cuerpo de voluntarios es posible cambiar la vida de mucha gente. En una semana el programa se propone remodelar la casa de una familia necesitada.</desc>
-    <credits>
-      <director>Glenn GT Taylor</director>
-      <director>Patrick Higgins</director>
-      <actor>Paige Hemmis</actor>
-      <actor>Tracy Hutson</actor>
-      <actor>Preston Sharp</actor>
-      <actor>Eduardo Xol</actor>
-      <actor>John A Carr</actor>
-      <actor>Constance Ramos</actor>
-      <actor>John Littlefield</actor>
-      <actor>Ed Sanders</actor>
-      <actor>Paul Dimeo</actor>
-      <actor>Ty Pennington</actor>
-    </credits>
-    <date>2007</date>
-    <category>Reality Show</category>
-    <country>EE. UU</country>
+    <category>Reality</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/extrememakeoverhomeedition.jpg" />
   </programme>
   <programme start="20261206071500 -0300" stop="20261206080000 -0300" channel="0104">
@@ -7706,103 +7599,70 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <date>1973</date>
     <category>Comedia</category>
     <country>México</country>
-    <rating><value>TVPG</value></rating>
+    <rating><value>TVG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchapulincolorado.jpg" />
   </programme>
   <programme start="20261206080000 -0300" stop="20261206090000 -0300" channel="0104">
     <title>El pulso de Chile</title>
     <desc>Un espacio pensado para abrir la conversación, analizar la contingencia y poner sobre la mesa los temas que realmente impactan a las personas en todo el país.</desc>
-    <credits>
-      <actor>Carla Zunino</actor>
-    </credits>
-    <date>2026</date>
-    <category>Político</category>
-    <country>Chile</country>
+    <category>Periodístico</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpulsodechile.jpg" />
   </programme>
   <programme start="20261206090000 -0300" stop="20261206093000 -0300" channel="0104">
     <title>24 horas a la hora</title>
     <desc>Noticiero, con despachos en directo y corresponsalías en todo el mundo.</desc>
-    <date>2019</date>
-    <category>Interés general</category>
-    <country>Chile</country>
+    <category>Interés General</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horasalahora.jpg" />
   </programme>
   <programme start="20261206093000 -0300" stop="20261206111500 -0300" channel="0104">
     <title>Estado nacional</title>
     <desc>Espacio de actualidad y debate político, trasmitido cada domingo. Éste cuenta, cada semana, con uno o dos invitados que nos ayudaran a conocer lo que sucede en nuestro país.</desc>
-    <date>2026</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/estadonacional.jpg" />
   </programme>
   <programme start="20261206111500 -0300" stop="20261206133000 -0300" channel="0104">
     <title>Por confirmar</title>
     <desc>Programación pendiente de confirmación.</desc>
-    <date>2025</date>
     <category>Variedades</category>
+    <rating><value>NR</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
   <programme start="20261206133000 -0300" stop="20261206153000 -0300" channel="0104">
     <title>24 horas al día</title>
     <desc>Conoce los detalles más resaltantes sobre los últimos acontecimientos ocurridos en Chile, América Latina y el mundo, en este segmento especial, donde te presentamos un resumen con informaciones referidas a la política, la economía, los deportes, entre otros ámbitos.</desc>
-    <credits>
-      <actor>Andrés Vial</actor>
-      <actor>Valentina Reyes</actor>
-    </credits>
-    <date>2025</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horasaldia.jpg" />
   </programme>
   <programme start="20261206153000 -0300" stop="20261206200000 -0300" channel="0104">
     <title>Por confirmar</title>
     <desc>Programación pendiente de confirmación.</desc>
-    <date>2025</date>
     <category>Variedades</category>
+    <rating><value>NR</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
   <programme start="20261206200000 -0300" stop="20261206210000 -0300" channel="0104">
     <title>Lo mejor Masterchef Chile</title>
     <desc>Mira las competencias gastronómicas para encontrar al mejor cocinero amateur del país.</desc>
-    <credits>
-      <director>Mirko Morán</director>
-      <actor>Christopher Carpentier</actor>
-      <actor>Diana Bolocco</actor>
-      <actor>Ennio Carota</actor>
-      <actor>Yann Yvin</actor>
-      <actor>Daniel Castro</actor>
-      <actor>Ignacio Riveros</actor>
-      <actor>Fernanda Fuentes</actor>
-      <actor>Jorge Rausch</actor>
-      <actor>Leonora Saavedra</actor>
-      <actor>Alfonso Castro</actor>
-    </credits>
-    <date>2026</date>
-    <category>Entretenimiento</category>
-    <country>Chile</country>
+    <category>Reality</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
   </programme>
   <programme start="20261206210000 -0300" stop="20261206223500 -0300" channel="0104">
     <title>24 Horas central - Domingo</title>
     <desc>El análisis de las noticias más importantes de la jornada.</desc>
-    <date>2000</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horascentraldomingo.jpg" />
   </programme>
   <programme start="20261206223500 -0300" stop="20261206224000 -0300" channel="0104">
     <title>TV tiempo</title>
     <desc>El informe meteorológico de nuestro país y de Sudamérica, proyecciones y pronósticos avalados por la Dirección Meteorológica de Chile.</desc>
-    <credits>
-      <actor>Iván Torres</actor>
-      <actor>Yael Szewkis</actor>
-      <actor>Génesis Villar</actor>
-      <actor>Ninoska Cisternas</actor>
-    </credits>
-    <date>2017</date>
-    <category>Interés general</category>
-    <country>Chile</country>
+    <category>Interés General</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempo.jpg" />
   </programme>
   <programme start="20261206224000 -0300" stop="20261207004500 -0300" channel="0104">
@@ -7822,177 +7682,98 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
       <actor>Alfonso Castro</actor>
     </credits>
     <date>2026</date>
-    <category>Entretenimiento</category>
+    <category>Reality</category>
     <country>Chile</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/masterchefchile.jpg" />
   </programme>
   <programme start="20261207004500 -0300" stop="20261207014500 -0300" channel="0104">
     <title>Avenida Brasil</title>
     <desc>Nina, de seis años, abandonada por su madrastra, Carmina, en un basural después de que estafara y dejara muerto a su padre. Ella promete vengar el nombre de su papá y hacer la vida imposible a la mujer que le quitó todo. En el vertedero, Nina conoce al amor de su vida, del que termina separándose al ser adoptada por una familia argentina que la rebautizaría como Rita. Doce años después, esta se convierte en la cocinera de Carmina, quién no la reconoce, y comienza su plan de justicia que complicará su propia vida, además de intentar reencontrarse con su amor de la infancia.</desc>
-    <credits>
-      <director>Ricardo Waddington</director>
-      <actor>Murilo Benicio</actor>
-      <actor>Adriana Esteves</actor>
-      <actor>Cauã Reymond</actor>
-      <actor>Nathalia Dill</actor>
-      <actor>Eliane Giardini</actor>
-      <actor>Vera Holtz</actor>
-      <actor>Débora Bloch</actor>
-      <actor>Camila Morgado</actor>
-      <actor>Betty Faria</actor>
-      <actor>Tony Ramos</actor>
-      <actor>Pathy Dejesus</actor>
-      <actor>Marcella Valente</actor>
-      <actor>Débora Falabella</actor>
-      <actor>João Fernandes</actor>
-      <actor>Caroline Abras</actor>
-      <actor>André Luiz Miranda</actor>
-      <actor>Jean Pierre Noher</actor>
-    </credits>
-    <date>2012</date>
     <category>Telenovela</category>
-    <country>Brasil</country>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/avenidabrasil.jpg" />
   </programme>
   <programme start="20261207014500 -0300" stop="20261207022500 -0300" channel="0104">
     <title>El día menos pensado</title>
-    <desc>Repetición ║ Una producción que recrea historias atribuidas a sucesos paranormales, como encuentros con otras dimensiones y la vida después de la muerte.</desc>
+    <desc>Una producción que recrea historias atribuidas a sucesos paranormales, como encuentros con otras dimensiones y la vida después de la muerte.</desc>
     <credits>
       <actor>Carlos Pinto</actor>
     </credits>
     <date>1999</date>
     <category>Terror</category>
     <country>Chile</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eldiamenospensado.jpg" />
   </programme>
   <programme start="20261207022500 -0300" stop="20261207023000 -0300" channel="0104">
     <title>TV tiempo - Informe final</title>
     <desc>Conozca el informe del tiempo.</desc>
-    <date>2000</date>
-    <category>Interés general</category>
-    <country>Chile</country>
+    <category>Interés General</category>
+    <rating><value>TVG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempoinformefinal.jpg" />
   </programme>
   <programme start="20261207023000 -0300" stop="20261207031500 -0300" channel="0104">
     <title>Pampa ilusión</title>
-    <desc>Repetición ║ Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
-    <credits>
-      <director>Vicente Sabatini</director>
-      <actor>Héctor Noguera</actor>
-      <actor>Claudia Di Girólamo</actor>
-      <actor>Francisco Melo</actor>
-      <actor>Francisco Reyes</actor>
-      <actor>Delfina Guzmán</actor>
-      <actor>Eduardo Barril</actor>
-      <actor>Marés González</actor>
-      <actor>Tamara Acosta</actor>
-      <actor>Blanca Lewin</actor>
-      <actor>Luis Alarcón</actor>
-      <actor>Patricio López</actor>
-    </credits>
-    <date>2001</date>
+    <desc>Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
     <category>Drama</category>
-    <country>Chile</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pampailusion.jpg" />
   </programme>
   <programme start="20261207031500 -0300" stop="20261207050000 -0300" channel="0104">
     <title>El mediodía</title>
-    <desc>Repetición ║ Una propuesta cargada de entretenimiento, juegos y una conexión directa con la calle. Este programa está conducido por el animador Daniel Fuenzalida en un espacio dinámico y cercano, donde el animador interactuará directamente con el público a través de concursos y actividades que invitarán a la audiencia a sentirse parte del programa.</desc>
-    <credits>
-      <actor>Daniel Fuenzalida</actor>
-      <actor>Cristián Pérez</actor>
-      <actor>Carla Jara</actor>
-    </credits>
-    <date>2025</date>
-    <category>Entretenimiento</category>
-    <country>Chile</country>
+    <desc>Una propuesta cargada de entretenimiento, juegos y una conexión directa con la calle. Este programa está conducido por el animador Daniel Fuenzalida en un espacio dinámico y cercano, donde el animador interactuará directamente con el público a través de concursos y actividades que invitarán a la audiencia a sentirse parte del programa.</desc>
+    <category>Entretenimientos</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmediodia.jpg" />
   </programme>
   <programme start="20261207050000 -0300" stop="20261207053000 -0300" channel="0104">
     <title>Hora 24</title>
     <desc>Actualidad e información.</desc>
-    <date>2012</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hora24.jpg" />
   </programme>
   <programme start="20261207053000 -0300" stop="20261207060000 -0300" channel="0104">
     <title>Previa 24</title>
     <desc>Espacio matutino de noticias, con toda la información de la jornada.</desc>
-    <date>2020</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_previa24.jpg" />
   </programme>
   <programme start="20261207060000 -0300" stop="20261207080000 -0300" channel="0104">
     <title>24 horas: Tu mañana</title>
     <desc>Revisa las principales noticias de la jornada junto a 24 Horas - Tu mañana.</desc>
-    <credits>
-      <actor>Carla Zunino</actor>
-      <actor>Rafael Venegas</actor>
-    </credits>
-    <date>2025</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horastumanana.jpg" />
   </programme>
   <programme start="20261207080000 -0300" stop="20261207110000 -0300" channel="0104">
     <title>Buenos días a todos</title>
     <desc>¡Dilo con todo! Buenos días a todos, el matinal de Chile. Un magazín matutino con temas de actualidad y del espectáculo chileno, concursos y entretenimiento.</desc>
-    <credits>
-      <actor>Eduardo Fuentes</actor>
-      <actor>Monserrat Álvarez</actor>
-    </credits>
-    <date>2025</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buenosdiasatodos.jpg" />
   </programme>
   <programme start="20261207110000 -0300" stop="20261207130000 -0300" channel="0104">
     <title>El mediodía</title>
     <desc>Una propuesta cargada de entretenimiento, juegos y una conexión directa con la calle. Este programa está conducido por el animador Daniel Fuenzalida en un espacio dinámico y cercano, donde el animador interactuará directamente con el público a través de concursos y actividades que invitarán a la audiencia a sentirse parte del programa.</desc>
-    <credits>
-      <actor>Daniel Fuenzalida</actor>
-      <actor>Cristián Pérez</actor>
-      <actor>Carla Jara</actor>
-    </credits>
-    <date>2025</date>
-    <category>Entretenimiento</category>
-    <country>Chile</country>
+    <category>Entretenimientos</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmediodia.jpg" />
   </programme>
   <programme start="20261207130000 -0300" stop="20261207150000 -0300" channel="0104">
     <title>24 horas al día</title>
     <desc>Conoce los detalles más resaltantes sobre los últimos acontecimientos ocurridos en Chile, América Latina y el mundo, en este segmento especial, donde te presentamos un resumen con informaciones referidas a la política, la economía, los deportes, entre otros ámbitos.</desc>
-    <credits>
-      <actor>Andrés Vial</actor>
-      <actor>Valentina Reyes</actor>
-    </credits>
-    <date>2025</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horasaldia.jpg" />
   </programme>
   <programme start="20261207150000 -0300" stop="20261207161500 -0300" channel="0104">
     <title>Pampa ilusión</title>
     <desc>Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
-    <credits>
-      <director>Vicente Sabatini</director>
-      <actor>Héctor Noguera</actor>
-      <actor>Claudia Di Girólamo</actor>
-      <actor>Francisco Melo</actor>
-      <actor>Francisco Reyes</actor>
-      <actor>Delfina Guzmán</actor>
-      <actor>Eduardo Barril</actor>
-      <actor>Marés González</actor>
-      <actor>Tamara Acosta</actor>
-      <actor>Blanca Lewin</actor>
-      <actor>Luis Alarcón</actor>
-      <actor>Patricio López</actor>
-    </credits>
-    <date>2001</date>
     <category>Drama</category>
-    <country>Chile</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pampailusion.jpg" />
   </programme>
   <programme start="20261207161500 -0300" stop="20261207173000 -0300" channel="0104">
@@ -8021,6 +7802,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <date>2023</date>
     <category>Telenovela</category>
     <country>España</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapromesa.jpg" />
   </programme>
   <programme start="20261207173000 -0300" stop="20261207190000 -0300" channel="0104">
@@ -8032,9 +7814,9 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
       <presenter>Ana María Polo</presenter>
     </credits>
     <date>2002</date>
-    <category>Talk Show</category>
+    <category>Entrevista</category>
     <country>EE. UU</country>
-    <rating><value>B15</value></rating>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casocerrado.jpg" />
   </programme>
   <programme start="20261207190000 -0300" stop="20261207210000 -0300" channel="0104">
@@ -8044,35 +7826,23 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
       <actor>Daniel Fuenzalida</actor>
     </credits>
     <date>2025</date>
-    <category>Entretenimiento</category>
+    <category>Entretenimientos</category>
     <country>Chile</country>
-    <rating><value>TP</value></rating>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_ahoracaigo.jpg" />
   </programme>
   <programme start="20261207210000 -0300" stop="20261207223500 -0300" channel="0104">
     <title>24 horas central</title>
     <desc>Revisa las noticias más relevantes de la jornada.</desc>
-    <credits>
-      <actor>Iván Núñez</actor>
-      <actor>Carolina Urrejola</actor>
-    </credits>
-    <date>2005</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horascentral.jpg" />
   </programme>
   <programme start="20261207223500 -0300" stop="20261207224000 -0300" channel="0104">
     <title>TV tiempo</title>
     <desc>El informe meteorológico de nuestro país y de Sudamérica, proyecciones y pronósticos avalados por la Dirección Meteorológica de Chile.</desc>
-    <credits>
-      <actor>Iván Torres</actor>
-      <actor>Yael Szewkis</actor>
-      <actor>Génesis Villar</actor>
-      <actor>Ninoska Cisternas</actor>
-    </credits>
-    <date>2017</date>
-    <category>Interés general</category>
-    <country>Chile</country>
+    <category>Interés General</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempo.jpg" />
   </programme>
   <programme start="20261207224000 -0300" stop="20261208004500 -0300" channel="0104">
@@ -8092,177 +7862,93 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
       <actor>Alfonso Castro</actor>
     </credits>
     <date>2026</date>
-    <category>Entretenimiento</category>
+    <category>Reality</category>
     <country>Chile</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/masterchefchile.jpg" />
   </programme>
   <programme start="20261208004500 -0300" stop="20261208014500 -0300" channel="0104">
     <title>Avenida Brasil</title>
     <desc>Nina, de seis años, abandonada por su madrastra, Carmina, en un basural después de que estafara y dejara muerto a su padre. Ella promete vengar el nombre de su papá y hacer la vida imposible a la mujer que le quitó todo. En el vertedero, Nina conoce al amor de su vida, del que termina separándose al ser adoptada por una familia argentina que la rebautizaría como Rita. Doce años después, esta se convierte en la cocinera de Carmina, quién no la reconoce, y comienza su plan de justicia que complicará su propia vida, además de intentar reencontrarse con su amor de la infancia.</desc>
-    <credits>
-      <director>Ricardo Waddington</director>
-      <actor>Murilo Benicio</actor>
-      <actor>Adriana Esteves</actor>
-      <actor>Cauã Reymond</actor>
-      <actor>Nathalia Dill</actor>
-      <actor>Eliane Giardini</actor>
-      <actor>Vera Holtz</actor>
-      <actor>Débora Bloch</actor>
-      <actor>Camila Morgado</actor>
-      <actor>Betty Faria</actor>
-      <actor>Tony Ramos</actor>
-      <actor>Pathy Dejesus</actor>
-      <actor>Marcella Valente</actor>
-      <actor>Débora Falabella</actor>
-      <actor>João Fernandes</actor>
-      <actor>Caroline Abras</actor>
-      <actor>André Luiz Miranda</actor>
-      <actor>Jean Pierre Noher</actor>
-    </credits>
-    <date>2012</date>
     <category>Telenovela</category>
-    <country>Brasil</country>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/avenidabrasil.jpg" />
   </programme>
   <programme start="20261208014500 -0300" stop="20261208022500 -0300" channel="0104">
     <title>24 Horas - Al cierre</title>
     <desc>Cerramos el día analizando lo de hoy y mirando lo que se viene hacia adelante.</desc>
-    <credits>
-      <actor>Marco Fleming</actor>
-    </credits>
-    <date>2025</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horasalcierre.jpg" />
   </programme>
   <programme start="20261208022500 -0300" stop="20261208023000 -0300" channel="0104">
     <title>TV tiempo - Informe final</title>
     <desc>Conozca el informe del tiempo.</desc>
-    <date>2000</date>
-    <category>Interés general</category>
-    <country>Chile</country>
+    <category>Interés General</category>
+    <rating><value>TVG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempoinformefinal.jpg" />
   </programme>
   <programme start="20261208023000 -0300" stop="20261208031500 -0300" channel="0104">
     <title>Pampa ilusión</title>
-    <desc>Repetición ║ Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
-    <credits>
-      <director>Vicente Sabatini</director>
-      <actor>Héctor Noguera</actor>
-      <actor>Claudia Di Girólamo</actor>
-      <actor>Francisco Melo</actor>
-      <actor>Francisco Reyes</actor>
-      <actor>Delfina Guzmán</actor>
-      <actor>Eduardo Barril</actor>
-      <actor>Marés González</actor>
-      <actor>Tamara Acosta</actor>
-      <actor>Blanca Lewin</actor>
-      <actor>Luis Alarcón</actor>
-      <actor>Patricio López</actor>
-    </credits>
-    <date>2001</date>
+    <desc>Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
     <category>Drama</category>
-    <country>Chile</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pampailusion.jpg" />
   </programme>
   <programme start="20261208031500 -0300" stop="20261208050000 -0300" channel="0104">
     <title>El mediodía</title>
-    <desc>Repetición ║ Una propuesta cargada de entretenimiento, juegos y una conexión directa con la calle. Este programa está conducido por el animador Daniel Fuenzalida en un espacio dinámico y cercano, donde el animador interactuará directamente con el público a través de concursos y actividades que invitarán a la audiencia a sentirse parte del programa.</desc>
-    <credits>
-      <actor>Daniel Fuenzalida</actor>
-      <actor>Cristián Pérez</actor>
-      <actor>Carla Jara</actor>
-    </credits>
-    <date>2025</date>
-    <category>Entretenimiento</category>
-    <country>Chile</country>
+    <desc>Una propuesta cargada de entretenimiento, juegos y una conexión directa con la calle. Este programa está conducido por el animador Daniel Fuenzalida en un espacio dinámico y cercano, donde el animador interactuará directamente con el público a través de concursos y actividades que invitarán a la audiencia a sentirse parte del programa.</desc>
+    <category>Entretenimientos</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmediodia.jpg" />
   </programme>
   <programme start="20261208050000 -0300" stop="20261208053000 -0300" channel="0104">
     <title>Hora 24</title>
     <desc>Actualidad e información.</desc>
-    <date>2012</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hora24.jpg" />
   </programme>
   <programme start="20261208053000 -0300" stop="20261208060000 -0300" channel="0104">
     <title>Previa 24</title>
     <desc>Espacio matutino de noticias, con toda la información de la jornada.</desc>
-    <date>2020</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_previa24.jpg" />
   </programme>
   <programme start="20261208060000 -0300" stop="20261208080000 -0300" channel="0104">
     <title>24 horas: Tu mañana</title>
     <desc>Revisa las principales noticias de la jornada junto a 24 Horas - Tu mañana.</desc>
-    <credits>
-      <actor>Carla Zunino</actor>
-      <actor>Rafael Venegas</actor>
-    </credits>
-    <date>2025</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horastumanana.jpg" />
   </programme>
   <programme start="20261208080000 -0300" stop="20261208110000 -0300" channel="0104">
     <title>Buenos días a todos</title>
     <desc>¡Dilo con todo! Buenos días a todos, el matinal de Chile. Un magazín matutino con temas de actualidad y del espectáculo chileno, concursos y entretenimiento.</desc>
-    <credits>
-      <actor>Eduardo Fuentes</actor>
-      <actor>Monserrat Álvarez</actor>
-    </credits>
-    <date>2025</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buenosdiasatodos.jpg" />
   </programme>
   <programme start="20261208110000 -0300" stop="20261208130000 -0300" channel="0104">
     <title>El mediodía</title>
     <desc>Una propuesta cargada de entretenimiento, juegos y una conexión directa con la calle. Este programa está conducido por el animador Daniel Fuenzalida en un espacio dinámico y cercano, donde el animador interactuará directamente con el público a través de concursos y actividades que invitarán a la audiencia a sentirse parte del programa.</desc>
-    <credits>
-      <actor>Daniel Fuenzalida</actor>
-      <actor>Cristián Pérez</actor>
-      <actor>Carla Jara</actor>
-    </credits>
-    <date>2025</date>
-    <category>Entretenimiento</category>
-    <country>Chile</country>
+    <category>Entretenimientos</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmediodia.jpg" />
   </programme>
   <programme start="20261208130000 -0300" stop="20261208150000 -0300" channel="0104">
     <title>24 horas al día</title>
     <desc>Conoce los detalles más resaltantes sobre los últimos acontecimientos ocurridos en Chile, América Latina y el mundo, en este segmento especial, donde te presentamos un resumen con informaciones referidas a la política, la economía, los deportes, entre otros ámbitos.</desc>
-    <credits>
-      <actor>Andrés Vial</actor>
-      <actor>Valentina Reyes</actor>
-    </credits>
-    <date>2025</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horasaldia.jpg" />
   </programme>
   <programme start="20261208150000 -0300" stop="20261208161500 -0300" channel="0104">
     <title>Pampa ilusión</title>
     <desc>Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
-    <credits>
-      <director>Vicente Sabatini</director>
-      <actor>Héctor Noguera</actor>
-      <actor>Claudia Di Girólamo</actor>
-      <actor>Francisco Melo</actor>
-      <actor>Francisco Reyes</actor>
-      <actor>Delfina Guzmán</actor>
-      <actor>Eduardo Barril</actor>
-      <actor>Marés González</actor>
-      <actor>Tamara Acosta</actor>
-      <actor>Blanca Lewin</actor>
-      <actor>Luis Alarcón</actor>
-      <actor>Patricio López</actor>
-    </credits>
-    <date>2001</date>
     <category>Drama</category>
-    <country>Chile</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pampailusion.jpg" />
   </programme>
   <programme start="20261208161500 -0300" stop="20261208173000 -0300" channel="0104">
@@ -8291,6 +7977,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <date>2023</date>
     <category>Telenovela</category>
     <country>España</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapromesa.jpg" />
   </programme>
   <programme start="20261208173000 -0300" stop="20261208190000 -0300" channel="0104">
@@ -8302,9 +7989,9 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
       <presenter>Ana María Polo</presenter>
     </credits>
     <date>2002</date>
-    <category>Talk Show</category>
+    <category>Entrevista</category>
     <country>EE. UU</country>
-    <rating><value>B15</value></rating>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casocerrado.jpg" />
   </programme>
   <programme start="20261208190000 -0300" stop="20261208210000 -0300" channel="0104">
@@ -8314,35 +8001,23 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
       <actor>Daniel Fuenzalida</actor>
     </credits>
     <date>2025</date>
-    <category>Entretenimiento</category>
+    <category>Entretenimientos</category>
     <country>Chile</country>
-    <rating><value>TP</value></rating>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_ahoracaigo.jpg" />
   </programme>
   <programme start="20261208210000 -0300" stop="20261208223500 -0300" channel="0104">
     <title>24 horas central</title>
     <desc>Revisa las noticias más relevantes de la jornada.</desc>
-    <credits>
-      <actor>Iván Núñez</actor>
-      <actor>Carolina Urrejola</actor>
-    </credits>
-    <date>2005</date>
-    <category>Noticiero</category>
-    <country>Chile</country>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horascentral.jpg" />
   </programme>
   <programme start="20261208223500 -0300" stop="20261208224000 -0300" channel="0104">
     <title>TV tiempo</title>
     <desc>El informe meteorológico de nuestro país y de Sudamérica, proyecciones y pronósticos avalados por la Dirección Meteorológica de Chile.</desc>
-    <credits>
-      <actor>Iván Torres</actor>
-      <actor>Yael Szewkis</actor>
-      <actor>Génesis Villar</actor>
-      <actor>Ninoska Cisternas</actor>
-    </credits>
-    <date>2017</date>
-    <category>Interés general</category>
-    <country>Chile</country>
+    <category>Interés General</category>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempo.jpg" />
   </programme>
   <programme start="20261208224000 -0300" stop="20261209004500 -0300" channel="0104">
@@ -8362,74 +8037,520 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
       <actor>Alfonso Castro</actor>
     </credits>
     <date>2026</date>
-    <category>Entretenimiento</category>
+    <category>Reality</category>
     <country>Chile</country>
+    <rating><value>TVPG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/masterchefchile.jpg" />
   </programme>
-  <programme start="20261209004500 -0300" stop="20261209010000 -0300" channel="0104">
-    <title>TVN</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  <programme start="20261209004500 -0300" stop="20261209014500 -0300" channel="0104">
+    <title>Avenida Brasil</title>
+    <desc>Nina, de seis años, abandonada por su madrastra, Carmina, en un basural después de que estafara y dejara muerto a su padre. Ella promete vengar el nombre de su papá y hacer la vida imposible a la mujer que le quitó todo. En el vertedero, Nina conoce al amor de su vida, del que termina separándose al ser adoptada por una familia argentina que la rebautizaría como Rita. Doce años después, esta se convierte en la cocinera de Carmina, quién no la reconoce, y comienza su plan de justicia que complicará su propia vida, además de intentar reencontrarse con su amor de la infancia.</desc>
+    <category>Telenovela</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/avenidabrasil.jpg" />
   </programme>
-  <programme start="20261209010000 -0300" stop="20261209050000 -0300" channel="0104">
-    <title>TVN</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  <programme start="20261209014500 -0300" stop="20261209022500 -0300" channel="0104">
+    <title>24 Horas - Al cierre</title>
+    <desc>Cerramos el día analizando lo de hoy y mirando lo que se viene hacia adelante.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horasalcierre.jpg" />
   </programme>
-  <programme start="20261209050000 -0300" stop="20261209090000 -0300" channel="0104">
-    <title>TVN</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  <programme start="20261209022500 -0300" stop="20261209023000 -0300" channel="0104">
+    <title>TV tiempo - Informe final</title>
+    <desc>Conozca el informe del tiempo.</desc>
+    <category>Interés General</category>
+    <rating><value>TVG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempoinformefinal.jpg" />
   </programme>
-  <programme start="20261209090000 -0300" stop="20261209130000 -0300" channel="0104">
-    <title>TVN</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  <programme start="20261209023000 -0300" stop="20261209031500 -0300" channel="0104">
+    <title>Pampa ilusión</title>
+    <desc>Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <category>Drama</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pampailusion.jpg" />
   </programme>
-  <programme start="20261209130000 -0300" stop="20261209170000 -0300" channel="0104">
-    <title>TVN</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  <programme start="20261209031500 -0300" stop="20261209050000 -0300" channel="0104">
+    <title>El mediodía</title>
+    <desc>Una propuesta cargada de entretenimiento, juegos y una conexión directa con la calle. Este programa está conducido por el animador Daniel Fuenzalida en un espacio dinámico y cercano, donde el animador interactuará directamente con el público a través de concursos y actividades que invitarán a la audiencia a sentirse parte del programa.</desc>
+    <category>Entretenimientos</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmediodia.jpg" />
   </programme>
-  <programme start="20261209170000 -0300" stop="20261209210000 -0300" channel="0104">
-    <title>TVN</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  <programme start="20261209050000 -0300" stop="20261209053000 -0300" channel="0104">
+    <title>Hora 24</title>
+    <desc>Actualidad e información.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hora24.jpg" />
   </programme>
-  <programme start="20261209210000 -0300" stop="20261210010000 -0300" channel="0104">
-    <title>TVN</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  <programme start="20261209053000 -0300" stop="20261209060000 -0300" channel="0104">
+    <title>Previa 24</title>
+    <desc>Espacio matutino de noticias, con toda la información de la jornada.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_previa24.jpg" />
   </programme>
-  <programme start="20261210010000 -0300" stop="20261210050000 -0300" channel="0104">
-    <title>TVN</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  <programme start="20261209060000 -0300" stop="20261209080000 -0300" channel="0104">
+    <title>24 horas: Tu mañana</title>
+    <desc>Revisa las principales noticias de la jornada junto a 24 Horas - Tu mañana.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horastumanana.jpg" />
   </programme>
-  <programme start="20261210050000 -0300" stop="20261210090000 -0300" channel="0104">
-    <title>TVN</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  <programme start="20261209080000 -0300" stop="20261209110000 -0300" channel="0104">
+    <title>Buenos días a todos</title>
+    <desc>¡Dilo con todo! Buenos días a todos, el matinal de Chile. Un magazín matutino con temas de actualidad y del espectáculo chileno, concursos y entretenimiento.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buenosdiasatodos.jpg" />
   </programme>
-  <programme start="20261210090000 -0300" stop="20261210130000 -0300" channel="0104">
-    <title>TVN</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  <programme start="20261209110000 -0300" stop="20261209130000 -0300" channel="0104">
+    <title>El mediodía</title>
+    <desc>Una propuesta cargada de entretenimiento, juegos y una conexión directa con la calle. Este programa está conducido por el animador Daniel Fuenzalida en un espacio dinámico y cercano, donde el animador interactuará directamente con el público a través de concursos y actividades que invitarán a la audiencia a sentirse parte del programa.</desc>
+    <category>Entretenimientos</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmediodia.jpg" />
   </programme>
-  <programme start="20261210130000 -0300" stop="20261210170000 -0300" channel="0104">
-    <title>TVN</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  <programme start="20261209130000 -0300" stop="20261209150000 -0300" channel="0104">
+    <title>24 horas al día</title>
+    <desc>Conoce los detalles más resaltantes sobre los últimos acontecimientos ocurridos en Chile, América Latina y el mundo, en este segmento especial, donde te presentamos un resumen con informaciones referidas a la política, la economía, los deportes, entre otros ámbitos.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horasaldia.jpg" />
   </programme>
-  <programme start="20261210170000 -0300" stop="20261210210000 -0300" channel="0104">
-    <title>TVN</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  <programme start="20261209150000 -0300" stop="20261209161500 -0300" channel="0104">
+    <title>Pampa ilusión</title>
+    <desc>Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <category>Drama</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pampailusion.jpg" />
   </programme>
-  <programme start="20261210210000 -0300" stop="20261210235959 -0300" channel="0104">
-    <title>TVN</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_fallback.jpg" />
+  <programme start="20261209161500 -0300" stop="20261209173000 -0300" channel="0104">
+    <title>La promesa</title>
+    <desc>Una mujer consigue trabajo en el palacio de La Promesa como recompensa por salvar al hijo de los marqueses, pero nadie sabe que tiene sus propios planes: vengar la muerte de su madre y encontrar a su hermano desaparecido.</desc>
+    <credits>
+      <director>Miguel Conde</director>
+      <director>Patricia González</director>
+      <director>David Paricio Burtin</director>
+      <director>Alberto Pernet</director>
+      <director>Eva Bermudez De la Vega</director>
+      <director>Javier Pulido</director>
+      <director>Ruth Caudeli Martí</director>
+      <director>Ángel Jaquem</director>
+      <actor>Manuel Regueiro</actor>
+      <actor>Arturo García-Sancho</actor>
+      <actor>María Castro</actor>
+      <actor>Carmen Flores</actor>
+      <actor>Marga Martínez</actor>
+      <actor>Teresa Quintero</actor>
+      <actor>Sara Molina</actor>
+      <actor>Enrique Fortún</actor>
+      <actor>Xavi Lock</actor>
+      <actor>Andrea del Río</actor>
+    </credits>
+    <date>2023</date>
+    <category>Telenovela</category>
+    <country>España</country>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapromesa.jpg" />
+  </programme>
+  <programme start="20261209173000 -0300" stop="20261209190000 -0300" channel="0104">
+    <title>Caso cerrado</title>
+    <desc>La abogada Ana María Polo está lista para enfrentarse a cualquier situación y resolver de una vez por todas cualquier polémica. Con mediación sensata busca mantener la armonía y la paz en las relaciones personales. Resuelve en poco más de quince minutos casos que pueden tomar meses en una corte y lo hace de manera bastante equilibrada. Antes de la transmisión del espacio, ambas partes firman un acuerdo legal, jurando que se regirán por las decisiones que ella tome.</desc>
+    <credits>
+      <director>Steven Feldman</director>
+      <actor>Ana María Polo</actor>
+      <presenter>Ana María Polo</presenter>
+    </credits>
+    <date>2002</date>
+    <category>Entrevista</category>
+    <country>EE. UU</country>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casocerrado.jpg" />
+  </programme>
+  <programme start="20261209190000 -0300" stop="20261209210000 -0300" channel="0104">
+    <title>¡Ahora caigo!</title>
+    <desc>Un concurso de agilidad mental, conocimientos de cultura general y rapidez en dónde los concursantes competirán para convertirse en el líder y conseguir el gran premio final.</desc>
+    <credits>
+      <actor>Daniel Fuenzalida</actor>
+    </credits>
+    <date>2025</date>
+    <category>Entretenimientos</category>
+    <country>Chile</country>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_ahoracaigo.jpg" />
+  </programme>
+  <programme start="20261209210000 -0300" stop="20261209223500 -0300" channel="0104">
+    <title>24 horas central</title>
+    <desc>Revisa las noticias más relevantes de la jornada.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horascentral.jpg" />
+  </programme>
+  <programme start="20261209223500 -0300" stop="20261209224000 -0300" channel="0104">
+    <title>TV tiempo</title>
+    <desc>El informe meteorológico de nuestro país y de Sudamérica, proyecciones y pronósticos avalados por la Dirección Meteorológica de Chile.</desc>
+    <category>Interés General</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempo.jpg" />
+  </programme>
+  <programme start="20261209224000 -0300" stop="20261210004500 -0300" channel="0104">
+    <title>Masterchef Chile</title>
+    <desc>La cocina más famosa del mundo abre sus puertas en Chile, donde cocineros aficionados tendrán que atravesar diferentes desafíos y demostrar sus habilidades culinarias para permanecer en el certamen. Juzgados por reconocidos chefs y expertos culinarios, competirán para convertirse en el próximo MasterChef.</desc>
+    <credits>
+      <director>Mirko Morán</director>
+      <actor>Christopher Carpentier</actor>
+      <actor>Diana Bolocco</actor>
+      <actor>Ennio Carota</actor>
+      <actor>Yann Yvin</actor>
+      <actor>Daniel Castro</actor>
+      <actor>Ignacio Riveros</actor>
+      <actor>Fernanda Fuentes</actor>
+      <actor>Jorge Rausch</actor>
+      <actor>Leonora Saavedra</actor>
+      <actor>Alfonso Castro</actor>
+    </credits>
+    <date>2026</date>
+    <category>Reality</category>
+    <country>Chile</country>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/masterchefchile.jpg" />
+  </programme>
+  <programme start="20261210004500 -0300" stop="20261210014500 -0300" channel="0104">
+    <title>Avenida Brasil</title>
+    <desc>Nina, de seis años, abandonada por su madrastra, Carmina, en un basural después de que estafara y dejara muerto a su padre. Ella promete vengar el nombre de su papá y hacer la vida imposible a la mujer que le quitó todo. En el vertedero, Nina conoce al amor de su vida, del que termina separándose al ser adoptada por una familia argentina que la rebautizaría como Rita. Doce años después, esta se convierte en la cocinera de Carmina, quién no la reconoce, y comienza su plan de justicia que complicará su propia vida, además de intentar reencontrarse con su amor de la infancia.</desc>
+    <category>Telenovela</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/avenidabrasil.jpg" />
+  </programme>
+  <programme start="20261210014500 -0300" stop="20261210022500 -0300" channel="0104">
+    <title>24 Horas - Al cierre</title>
+    <desc>Cerramos el día analizando lo de hoy y mirando lo que se viene hacia adelante.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horasalcierre.jpg" />
+  </programme>
+  <programme start="20261210022500 -0300" stop="20261210023000 -0300" channel="0104">
+    <title>TV tiempo - Informe final</title>
+    <desc>Conozca el informe del tiempo.</desc>
+    <category>Interés General</category>
+    <rating><value>TVG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempoinformefinal.jpg" />
+  </programme>
+  <programme start="20261210023000 -0300" stop="20261210031500 -0300" channel="0104">
+    <title>Pampa ilusión</title>
+    <desc>Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <category>Drama</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pampailusion.jpg" />
+  </programme>
+  <programme start="20261210031500 -0300" stop="20261210050000 -0300" channel="0104">
+    <title>El mediodía</title>
+    <desc>Una propuesta cargada de entretenimiento, juegos y una conexión directa con la calle. Este programa está conducido por el animador Daniel Fuenzalida en un espacio dinámico y cercano, donde el animador interactuará directamente con el público a través de concursos y actividades que invitarán a la audiencia a sentirse parte del programa.</desc>
+    <category>Entretenimientos</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmediodia.jpg" />
+  </programme>
+  <programme start="20261210050000 -0300" stop="20261210053000 -0300" channel="0104">
+    <title>Hora 24</title>
+    <desc>Actualidad e información.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hora24.jpg" />
+  </programme>
+  <programme start="20261210053000 -0300" stop="20261210060000 -0300" channel="0104">
+    <title>Previa 24</title>
+    <desc>Espacio matutino de noticias, con toda la información de la jornada.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_previa24.jpg" />
+  </programme>
+  <programme start="20261210060000 -0300" stop="20261210080000 -0300" channel="0104">
+    <title>24 horas: Tu mañana</title>
+    <desc>Revisa las principales noticias de la jornada junto a 24 Horas - Tu mañana.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horastumanana.jpg" />
+  </programme>
+  <programme start="20261210080000 -0300" stop="20261210110000 -0300" channel="0104">
+    <title>Buenos días a todos</title>
+    <desc>¡Dilo con todo! Buenos días a todos, el matinal de Chile. Un magazín matutino con temas de actualidad y del espectáculo chileno, concursos y entretenimiento.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buenosdiasatodos.jpg" />
+  </programme>
+  <programme start="20261210110000 -0300" stop="20261210130000 -0300" channel="0104">
+    <title>El mediodía</title>
+    <desc>Una propuesta cargada de entretenimiento, juegos y una conexión directa con la calle. Este programa está conducido por el animador Daniel Fuenzalida en un espacio dinámico y cercano, donde el animador interactuará directamente con el público a través de concursos y actividades que invitarán a la audiencia a sentirse parte del programa.</desc>
+    <category>Entretenimientos</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmediodia.jpg" />
+  </programme>
+  <programme start="20261210130000 -0300" stop="20261210150000 -0300" channel="0104">
+    <title>24 horas al día</title>
+    <desc>Conoce los detalles más resaltantes sobre los últimos acontecimientos ocurridos en Chile, América Latina y el mundo, en este segmento especial, donde te presentamos un resumen con informaciones referidas a la política, la economía, los deportes, entre otros ámbitos.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horasaldia.jpg" />
+  </programme>
+  <programme start="20261210150000 -0300" stop="20261210161500 -0300" channel="0104">
+    <title>Pampa ilusión</title>
+    <desc>Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <category>Drama</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pampailusion.jpg" />
+  </programme>
+  <programme start="20261210161500 -0300" stop="20261210173000 -0300" channel="0104">
+    <title>La promesa</title>
+    <desc>Una mujer consigue trabajo en el palacio de La Promesa como recompensa por salvar al hijo de los marqueses, pero nadie sabe que tiene sus propios planes: vengar la muerte de su madre y encontrar a su hermano desaparecido.</desc>
+    <credits>
+      <director>Miguel Conde</director>
+      <director>Patricia González</director>
+      <director>David Paricio Burtin</director>
+      <director>Alberto Pernet</director>
+      <director>Eva Bermudez De la Vega</director>
+      <director>Javier Pulido</director>
+      <director>Ruth Caudeli Martí</director>
+      <director>Ángel Jaquem</director>
+      <actor>Manuel Regueiro</actor>
+      <actor>Arturo García-Sancho</actor>
+      <actor>María Castro</actor>
+      <actor>Carmen Flores</actor>
+      <actor>Marga Martínez</actor>
+      <actor>Teresa Quintero</actor>
+      <actor>Sara Molina</actor>
+      <actor>Enrique Fortún</actor>
+      <actor>Xavi Lock</actor>
+      <actor>Andrea del Río</actor>
+    </credits>
+    <date>2023</date>
+    <category>Telenovela</category>
+    <country>España</country>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapromesa.jpg" />
+  </programme>
+  <programme start="20261210173000 -0300" stop="20261210190000 -0300" channel="0104">
+    <title>Caso cerrado</title>
+    <desc>La abogada Ana María Polo está lista para enfrentarse a cualquier situación y resolver de una vez por todas cualquier polémica. Con mediación sensata busca mantener la armonía y la paz en las relaciones personales. Resuelve en poco más de quince minutos casos que pueden tomar meses en una corte y lo hace de manera bastante equilibrada. Antes de la transmisión del espacio, ambas partes firman un acuerdo legal, jurando que se regirán por las decisiones que ella tome.</desc>
+    <credits>
+      <director>Steven Feldman</director>
+      <actor>Ana María Polo</actor>
+      <presenter>Ana María Polo</presenter>
+    </credits>
+    <date>2002</date>
+    <category>Entrevista</category>
+    <country>EE. UU</country>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casocerrado.jpg" />
+  </programme>
+  <programme start="20261210190000 -0300" stop="20261210210000 -0300" channel="0104">
+    <title>¡Ahora caigo!</title>
+    <desc>Un concurso de agilidad mental, conocimientos de cultura general y rapidez en dónde los concursantes competirán para convertirse en el líder y conseguir el gran premio final.</desc>
+    <credits>
+      <actor>Daniel Fuenzalida</actor>
+    </credits>
+    <date>2025</date>
+    <category>Entretenimientos</category>
+    <country>Chile</country>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_ahoracaigo.jpg" />
+  </programme>
+  <programme start="20261210210000 -0300" stop="20261210223500 -0300" channel="0104">
+    <title>24 horas central</title>
+    <desc>Revisa las noticias más relevantes de la jornada.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horascentral.jpg" />
+  </programme>
+  <programme start="20261210223500 -0300" stop="20261210224000 -0300" channel="0104">
+    <title>TV tiempo</title>
+    <desc>El informe meteorológico de nuestro país y de Sudamérica, proyecciones y pronósticos avalados por la Dirección Meteorológica de Chile.</desc>
+    <category>Interés General</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempo.jpg" />
+  </programme>
+  <programme start="20261210224000 -0300" stop="20261211004500 -0300" channel="0104">
+    <title>Masterchef Chile</title>
+    <desc>La cocina más famosa del mundo abre sus puertas en Chile, donde cocineros aficionados tendrán que atravesar diferentes desafíos y demostrar sus habilidades culinarias para permanecer en el certamen. Juzgados por reconocidos chefs y expertos culinarios, competirán para convertirse en el próximo MasterChef.</desc>
+    <credits>
+      <director>Mirko Morán</director>
+      <actor>Christopher Carpentier</actor>
+      <actor>Diana Bolocco</actor>
+      <actor>Ennio Carota</actor>
+      <actor>Yann Yvin</actor>
+      <actor>Daniel Castro</actor>
+      <actor>Ignacio Riveros</actor>
+      <actor>Fernanda Fuentes</actor>
+      <actor>Jorge Rausch</actor>
+      <actor>Leonora Saavedra</actor>
+      <actor>Alfonso Castro</actor>
+    </credits>
+    <date>2026</date>
+    <category>Reality</category>
+    <country>Chile</country>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/masterchefchile.jpg" />
+  </programme>
+  <programme start="20261211004500 -0300" stop="20261211014500 -0300" channel="0104">
+    <title>Avenida Brasil</title>
+    <desc>Nina, de seis años, abandonada por su madrastra, Carmina, en un basural después de que estafara y dejara muerto a su padre. Ella promete vengar el nombre de su papá y hacer la vida imposible a la mujer que le quitó todo. En el vertedero, Nina conoce al amor de su vida, del que termina separándose al ser adoptada por una familia argentina que la rebautizaría como Rita. Doce años después, esta se convierte en la cocinera de Carmina, quién no la reconoce, y comienza su plan de justicia que complicará su propia vida, además de intentar reencontrarse con su amor de la infancia.</desc>
+    <category>Telenovela</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/avenidabrasil.jpg" />
+  </programme>
+  <programme start="20261211014500 -0300" stop="20261211022500 -0300" channel="0104">
+    <title>24 Horas - Al cierre</title>
+    <desc>Cerramos el día analizando lo de hoy y mirando lo que se viene hacia adelante.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horasalcierre.jpg" />
+  </programme>
+  <programme start="20261211022500 -0300" stop="20261211023000 -0300" channel="0104">
+    <title>TV tiempo - Informe final</title>
+    <desc>Conozca el informe del tiempo.</desc>
+    <category>Interés General</category>
+    <rating><value>TVG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempoinformefinal.jpg" />
+  </programme>
+  <programme start="20261211023000 -0300" stop="20261211031500 -0300" channel="0104">
+    <title>Pampa ilusión</title>
+    <desc>Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <category>Drama</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pampailusion.jpg" />
+  </programme>
+  <programme start="20261211031500 -0300" stop="20261211050000 -0300" channel="0104">
+    <title>El mediodía</title>
+    <desc>Una propuesta cargada de entretenimiento, juegos y una conexión directa con la calle. Este programa está conducido por el animador Daniel Fuenzalida en un espacio dinámico y cercano, donde el animador interactuará directamente con el público a través de concursos y actividades que invitarán a la audiencia a sentirse parte del programa.</desc>
+    <category>Entretenimientos</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmediodia.jpg" />
+  </programme>
+  <programme start="20261211050000 -0300" stop="20261211053000 -0300" channel="0104">
+    <title>Hora 24</title>
+    <desc>Actualidad e información.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hora24.jpg" />
+  </programme>
+  <programme start="20261211053000 -0300" stop="20261211060000 -0300" channel="0104">
+    <title>Previa 24</title>
+    <desc>Espacio matutino de noticias, con toda la información de la jornada.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_previa24.jpg" />
+  </programme>
+  <programme start="20261211060000 -0300" stop="20261211080000 -0300" channel="0104">
+    <title>24 horas: Tu mañana</title>
+    <desc>Revisa las principales noticias de la jornada junto a 24 Horas - Tu mañana.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horastumanana.jpg" />
+  </programme>
+  <programme start="20261211080000 -0300" stop="20261211110000 -0300" channel="0104">
+    <title>Buenos días a todos</title>
+    <desc>¡Dilo con todo! Buenos días a todos, el matinal de Chile. Un magazín matutino con temas de actualidad y del espectáculo chileno, concursos y entretenimiento.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/buenosdiasatodos.jpg" />
+  </programme>
+  <programme start="20261211110000 -0300" stop="20261211130000 -0300" channel="0104">
+    <title>El mediodía</title>
+    <desc>Una propuesta cargada de entretenimiento, juegos y una conexión directa con la calle. Este programa está conducido por el animador Daniel Fuenzalida en un espacio dinámico y cercano, donde el animador interactuará directamente con el público a través de concursos y actividades que invitarán a la audiencia a sentirse parte del programa.</desc>
+    <category>Entretenimientos</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmediodia.jpg" />
+  </programme>
+  <programme start="20261211130000 -0300" stop="20261211150000 -0300" channel="0104">
+    <title>24 horas al día</title>
+    <desc>Conoce los detalles más resaltantes sobre los últimos acontecimientos ocurridos en Chile, América Latina y el mundo, en este segmento especial, donde te presentamos un resumen con informaciones referidas a la política, la economía, los deportes, entre otros ámbitos.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horasaldia.jpg" />
+  </programme>
+  <programme start="20261211150000 -0300" stop="20261211161500 -0300" channel="0104">
+    <title>Pampa ilusión</title>
+    <desc>Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <category>Drama</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pampailusion.jpg" />
+  </programme>
+  <programme start="20261211161500 -0300" stop="20261211173000 -0300" channel="0104">
+    <title>La promesa</title>
+    <desc>Una mujer consigue trabajo en el palacio de La Promesa como recompensa por salvar al hijo de los marqueses, pero nadie sabe que tiene sus propios planes: vengar la muerte de su madre y encontrar a su hermano desaparecido.</desc>
+    <credits>
+      <director>Miguel Conde</director>
+      <director>Patricia González</director>
+      <director>David Paricio Burtin</director>
+      <director>Alberto Pernet</director>
+      <director>Eva Bermudez De la Vega</director>
+      <director>Javier Pulido</director>
+      <director>Ruth Caudeli Martí</director>
+      <director>Ángel Jaquem</director>
+      <actor>Manuel Regueiro</actor>
+      <actor>Arturo García-Sancho</actor>
+      <actor>María Castro</actor>
+      <actor>Carmen Flores</actor>
+      <actor>Marga Martínez</actor>
+      <actor>Teresa Quintero</actor>
+      <actor>Sara Molina</actor>
+      <actor>Enrique Fortún</actor>
+      <actor>Xavi Lock</actor>
+      <actor>Andrea del Río</actor>
+    </credits>
+    <date>2023</date>
+    <category>Telenovela</category>
+    <country>España</country>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapromesa.jpg" />
+  </programme>
+  <programme start="20261211173000 -0300" stop="20261211190000 -0300" channel="0104">
+    <title>Caso cerrado</title>
+    <desc>La abogada Ana María Polo está lista para enfrentarse a cualquier situación y resolver de una vez por todas cualquier polémica. Con mediación sensata busca mantener la armonía y la paz en las relaciones personales. Resuelve en poco más de quince minutos casos que pueden tomar meses en una corte y lo hace de manera bastante equilibrada. Antes de la transmisión del espacio, ambas partes firman un acuerdo legal, jurando que se regirán por las decisiones que ella tome.</desc>
+    <credits>
+      <director>Steven Feldman</director>
+      <actor>Ana María Polo</actor>
+      <presenter>Ana María Polo</presenter>
+    </credits>
+    <date>2002</date>
+    <category>Entrevista</category>
+    <country>EE. UU</country>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casocerrado.jpg" />
+  </programme>
+  <programme start="20261211190000 -0300" stop="20261211210000 -0300" channel="0104">
+    <title>¡Ahora caigo!</title>
+    <desc>Un concurso de agilidad mental, conocimientos de cultura general y rapidez en dónde los concursantes competirán para convertirse en el líder y conseguir el gran premio final.</desc>
+    <credits>
+      <actor>Daniel Fuenzalida</actor>
+    </credits>
+    <date>2025</date>
+    <category>Entretenimientos</category>
+    <country>Chile</country>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0104_ahoracaigo.jpg" />
+  </programme>
+  <programme start="20261211210000 -0300" stop="20261211223000 -0300" channel="0104">
+    <title>24 horas central</title>
+    <desc>Revisa las noticias más relevantes de la jornada.</desc>
+    <category>Noticias</category>
+    <rating><value>TV14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/24horascentral.jpg" />
+  </programme>
+  <programme start="20261211223000 -0300" stop="20261211223500 -0300" channel="0104">
+    <title>TV tiempo</title>
+    <desc>El informe meteorológico de nuestro país y de Sudamérica, proyecciones y pronósticos avalados por la Dirección Meteorológica de Chile.</desc>
+    <category>Interés General</category>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tvtiempo.jpg" />
+  </programme>
+  <programme start="20261211223500 -0300" stop="20261212004500 -0300" channel="0104">
+    <title>¡Ahora caigo! - Prime</title>
+    <desc>Diversos famosos compiten en duelos de trivia rápida.</desc>
+    <category>Juegos</category>
+    <rating><value>TVG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ahoracaigoprime.jpg" />
   </programme>
   <programme start="20261204130000 -0300" stop="20261204145500 -0300" channel="0105">
     <title>Meganoticias alerta</title>
@@ -9449,7 +9570,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/programaciontrasnoche.jpg" />
   </programme>
   <programme start="20261205060000 -0300" stop="20261205070000 -0300" channel="0106">
-    <title>Sabingo AM</title>
+    <title>Sabingo</title>
     <desc>Vamos en busca de emprendedores a lo largo de Chile, contamos historias humanas, notas de viajes, disfrutamos de comidas típicas y también de fiestas costumbristas. Descubrimos el país a través del turismo rural, recorriendo distintas localidades y conociendo a los protagonistas de cada historia.</desc>
     <credits>
       <director>Antonio Peredo</director>
@@ -9459,7 +9580,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2024</date>
     <category>Interés general</category>
     <country>Chile</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sabingo.jpg" />
   </programme>
   <programme start="20261205070000 -0300" stop="20261205080000 -0300" channel="0106">
     <title>CHV futuro</title>
@@ -9517,7 +9638,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/chvnoticiastarde.jpg" />
   </programme>
   <programme start="20261205150000 -0300" stop="20261205180000 -0300" channel="0106">
-    <title>Sabingo A</title>
+    <title>Sabingo</title>
     <desc>Vamos en busca de emprendedores a lo largo de Chile, contamos historias humanas, notas de viajes, disfrutamos de comidas típicas y también de fiestas costumbristas. Descubrimos el país a través del turismo rural, recorriendo distintas localidades y conociendo a los protagonistas de cada historia.</desc>
     <credits>
       <director>Antonio Peredo</director>
@@ -9527,10 +9648,10 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2024</date>
     <category>Interés general</category>
     <country>Chile</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sabingo.jpg" />
   </programme>
   <programme start="20261205180000 -0300" stop="20261205203000 -0300" channel="0106">
-    <title>Sabingo B</title>
+    <title>Sabingo</title>
     <desc>Vamos en busca de emprendedores a lo largo de Chile, contamos historias humanas, notas de viajes, disfrutamos de comidas típicas y también de fiestas costumbristas. Descubrimos el país a través del turismo rural, recorriendo distintas localidades y conociendo a los protagonistas de cada historia.</desc>
     <credits>
       <director>Antonio Peredo</director>
@@ -9540,7 +9661,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2024</date>
     <category>Interés general</category>
     <country>Chile</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sabingo.jpg" />
   </programme>
   <programme start="20261205203000 -0300" stop="20261205223500 -0300" channel="0106">
     <title>CHV noticias central</title>
@@ -9587,7 +9708,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/programaciontrasnoche.jpg" />
   </programme>
   <programme start="20261206053000 -0300" stop="20261206070000 -0300" channel="0106">
-    <title>Sabingo AM</title>
+    <title>Sabingo</title>
     <desc>Vamos en busca de emprendedores a lo largo de Chile, contamos historias humanas, notas de viajes, disfrutamos de comidas típicas y también de fiestas costumbristas. Descubrimos el país a través del turismo rural, recorriendo distintas localidades y conociendo a los protagonistas de cada historia.</desc>
     <credits>
       <director>Antonio Peredo</director>
@@ -9597,7 +9718,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2024</date>
     <category>Interés general</category>
     <country>Chile</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sabingo.jpg" />
   </programme>
   <programme start="20261206070000 -0300" stop="20261206080000 -0300" channel="0106">
     <title>Bolsillo</title>
@@ -9662,7 +9783,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg" />
   </programme>
   <programme start="20261206150000 -0300" stop="20261206180000 -0300" channel="0106">
-    <title>Sabingo A</title>
+    <title>Sabingo</title>
     <desc>Vamos en busca de emprendedores a lo largo de Chile, contamos historias humanas, notas de viajes, disfrutamos de comidas típicas y también de fiestas costumbristas. Descubrimos el país a través del turismo rural, recorriendo distintas localidades y conociendo a los protagonistas de cada historia.</desc>
     <credits>
       <director>Antonio Peredo</director>
@@ -9672,10 +9793,10 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2024</date>
     <category>Interés general</category>
     <country>Chile</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sabingo.jpg" />
   </programme>
   <programme start="20261206180000 -0300" stop="20261206190000 -0300" channel="0106">
-    <title>Sabingo B</title>
+    <title>Sabingo</title>
     <desc>Vamos en busca de emprendedores a lo largo de Chile, contamos historias humanas, notas de viajes, disfrutamos de comidas típicas y también de fiestas costumbristas. Descubrimos el país a través del turismo rural, recorriendo distintas localidades y conociendo a los protagonistas de cada historia.</desc>
     <credits>
       <director>Antonio Peredo</director>
@@ -9685,7 +9806,7 @@ Primer plano: interesante, impactante, informativo.</desc>
     <date>2024</date>
     <category>Interés general</category>
     <country>Chile</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0106_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sabingo.jpg" />
   </programme>
   <programme start="20261206190000 -0300" stop="20261206210000 -0300" channel="0106">
     <title>Pasapalabra</title>
@@ -551799,8 +551920,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261207080000 -0300" stop="20261207090000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -551809,7 +551933,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261207090000 -0300" stop="20261207100000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -551891,8 +552016,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261207140000 -0300" stop="20261207150000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -551901,7 +552029,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261207150000 -0300" stop="20261207160000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -551982,8 +552111,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261207200000 -0300" stop="20261207210000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -551992,7 +552124,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261207210000 -0300" stop="20261207220000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -552085,8 +552218,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261208020000 -0300" stop="20261208030000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -552095,7 +552231,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261208030000 -0300" stop="20261208040000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -552188,8 +552325,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261208080000 -0300" stop="20261208090000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -552198,7 +552338,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261208090000 -0300" stop="20261208100000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -552280,8 +552421,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261208140000 -0300" stop="20261208150000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -552290,7 +552434,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261208150000 -0300" stop="20261208160000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -552371,8 +552516,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261208200000 -0300" stop="20261208210000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -552381,7 +552529,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261208210000 -0300" stop="20261208220000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -552474,8 +552623,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261209020000 -0300" stop="20261209030000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -552484,7 +552636,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261209030000 -0300" stop="20261209040000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -552577,8 +552730,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261209080000 -0300" stop="20261209090000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -552587,7 +552743,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261209090000 -0300" stop="20261209100000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -552669,8 +552826,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261209140000 -0300" stop="20261209150000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -552679,7 +552839,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261209150000 -0300" stop="20261209160000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -552760,8 +552921,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261209200000 -0300" stop="20261209210000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -552770,7 +552934,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261209210000 -0300" stop="20261209220000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -552863,8 +553028,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261210020000 -0300" stop="20261210030000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -552873,7 +553041,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261210030000 -0300" stop="20261210040000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -552966,8 +553135,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261210080000 -0300" stop="20261210090000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -552976,7 +553148,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261210090000 -0300" stop="20261210100000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -553058,8 +553231,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261210140000 -0300" stop="20261210150000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -553068,7 +553244,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261210150000 -0300" stop="20261210160000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -553149,8 +553326,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261210200000 -0300" stop="20261210210000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -553159,7 +553339,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261210210000 -0300" stop="20261210220000 -0300" channel="1644">
     <title>Corazón apasionado</title>
@@ -553252,8 +553433,11 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261211020000 -0300" stop="20261211030000 -0300" channel="1644">
     <title>Mi ex me tiene ganas</title>
-    <desc>Tres mujeres que se cruzaron en sus vidas con hombres que las hicieron infelices en el pasado y que ahora se han convertido en una oportunidad de encontrar la felicidad.</desc>
+    <desc>Tres mujeres se reúnen nuevamente con los hombres que las hicieron infelices en el pasado, pero que ahora se aparecen como promesas de felicidad. Esta es la historia de tres amores reincidentes, de tres parejas que decidieron darse una segunda oportunidad para ver si ahora son capaces de superar los inconvenientes, que en el pasado, las llevaron a una ruptura.</desc>
     <credits>
+      <director>Yuri Delgado</director>
+      <director>Lilibeth Morillo</director>
+      <director>Martin Hahn</director>
       <actor>Daniela Alvarado</actor>
       <actor>Guillermo García</actor>
       <actor>Norkys Batista</actor>
@@ -553262,7 +553446,8 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     </credits>
     <date>2012</date>
     <category>Comedy</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0644_fallback.jpg" />
+    <country>Venezuela</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/miexmetieneganas.jpg" />
   </programme>
   <programme start="20261204230000 -0300" stop="20261205110000 -0300" channel="0646">
     <title>Caso cerrado • Capítulo 197</title>
@@ -1015652,7 +1015837,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <date>2012</date>
     <category>Acción</category>
     <country>EE. UU</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ar0006_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elejecutor.jpg" />
   </programme>
   <programme start="20261207003000 -0300" stop="20261207010000 -0300" channel="ar0006">
     <title>Argentinos x Argentina</title>
@@ -1094884,6 +1095069,7 @@ Mercedes, tía de Juliana, siempre la ha querido y apoyado tal como es, y siempr
     <title>Faster</title>
     <desc>Tras abandonar la prisión, un ex convicto planea vengar la muerte de su hermano, la cual tiene como responsable a un poderoso líder de la mafia. Sin embargo, el capo mafioso, alertado de la situación, le pondrá precio a su cabeza.</desc>
     <credits>
+      <director>George Tillman Jr.</director>
       <actor>Dwayne Johnson</actor>
       <actor>Jim Gaines</actor>
       <actor>Tom Berenger</actor>
@@ -1094910,7 +1095096,7 @@ Mercedes, tía de Juliana, siempre la ha querido y apoyado tal como es, y siempr
     <category>Acción</category>
     <country>EE. UU</country>
     <rating><value>R</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/faster.jpg" />
   </programme>
   <programme start="20261206190000 -0300" stop="20261206190000 -0300" channel="ec0001">
     <title>Televistazo</title>
@@ -1095428,6 +1095614,7 @@ Mercedes, tía de Juliana, siempre la ha querido y apoyado tal como es, y siempr
     <title>Faster</title>
     <desc>Tras abandonar la prisión, un ex convicto planea vengar la muerte de su hermano, la cual tiene como responsable a un poderoso líder de la mafia. Sin embargo, el capo mafioso, alertado de la situación, le pondrá precio a su cabeza.</desc>
     <credits>
+      <director>George Tillman Jr.</director>
       <actor>Dwayne Johnson</actor>
       <actor>Jim Gaines</actor>
       <actor>Tom Berenger</actor>
@@ -1095454,7 +1095641,7 @@ Mercedes, tía de Juliana, siempre la ha querido y apoyado tal como es, y siempr
     <category>Acción</category>
     <country>EE. UU</country>
     <rating><value>R</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/faster.jpg" />
   </programme>
   <programme start="20261207190000 -0300" stop="20261207200000 -0300" channel="ec0001">
     <title>Televistazo dominical</title>
