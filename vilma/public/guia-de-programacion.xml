@@ -368045,12 +368045,13 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolprevia.jpg" />
   </programme>
   <programme start="20261208223000 -0300" stop="20261209003000 -0300" channel="0429">
-    <title>Fútbol Colombiano</title>
-    <desc>Cobertura de los partidos de diversas categorías del fútbol colombiano.</desc>
-    <date>2016</date>
+    <title>🔴 Fútbol Colombiano Primera División • América de Cali vs Atlético Bucaramanga</title>
+    <sub-title>América de Cali vs. Atlético Bucaramanga</sub-title>
+    <desc>En vivo ║ América de Cali vs Atlético Bucaramanga | Fecha 6 de los cuadrangulares semifinales del Torneo Finalización 2026 de la Categoría Primera A. Duelo del Grupo B entre América de Cali y Atlético Bucaramanga. Desde el estadio Pascual Guerrero, en Cali, Valle del Cauca, Colombia.</desc>
+    <date>2026</date>
     <category>Fútbol</category>
     <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombiano.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianoprimeradivision.jpg" />
   </programme>
   <programme start="20261209003000 -0300" stop="20261209020000 -0300" channel="0429">
     <title>WIN Noticias</title>
@@ -368152,12 +368153,13 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolprevia.jpg" />
   </programme>
   <programme start="20261209213000 -0300" stop="20261209233000 -0300" channel="0429">
-    <title>Fútbol Colombiano</title>
-    <desc>Cobertura de los partidos de diversas categorías del fútbol colombiano.</desc>
-    <date>2016</date>
+    <title>🔴 Fútbol Colombiano Primera División • Atlético Nacional vs Once Caldas</title>
+    <sub-title>Atlético Nacional vs. Once Caldas</sub-title>
+    <desc>En vivo ║ Atlético Nacional vs Once Caldas | Fecha 6 de los cuadrangulares semifinales del Torneo Finalización 2026 de la Categoría Primera A. Duelo del Grupo A entre Atlético Nacional y Once Caldas. Desde el estadio Atanasio Girardot, en Medellín, Colombia.</desc>
+    <date>2026</date>
     <category>Fútbol</category>
     <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombiano.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianoprimeradivision.jpg" />
   </programme>
   <programme start="20261209233000 -0300" stop="20261210010000 -0300" channel="0429">
     <title>Lo mejor de la fecha</title>
@@ -368185,7 +368187,7 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Independiente Santa Fe vs Independiente Medellín | Fecha 6 de los cuadrangulares semifinales del Torneo Finalización 2026 de la Categoría Primera A. Duelo del Grupo A entre Independiente Santa Fe e Independiente Medellín. Desde el estadio Nemesio Camacho, en Bogotá, Colombia.</desc>
     <date>2026</date>
     <category>Fútbol</category>
-    <rating><value>18</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianoprimeradivision.jpg" />
   </programme>
   <programme start="20261210050000 -0300" stop="20261210070000 -0300" channel="0429">
@@ -368846,7 +368848,15 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lafecha.jpg" />
   </programme>
-  <programme start="20261207163000 -0300" stop="20261207183000 -0300" channel="0430">
+  <programme start="20261207163000 -0300" stop="20261207180000 -0300" channel="0430">
+    <title>WIN Noticias</title>
+    <desc>La más completa información y todas las novedades del mundo deportivo nacional e internacional. Además, se tiene la más amplia cobertura de los deportistas colombianos en todo el mundo.</desc>
+    <date>2014</date>
+    <category>Reportaje</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winnoticias.jpg" />
+  </programme>
+  <programme start="20261207180000 -0300" stop="20261207200000 -0300" channel="0430">
     <title>Fútbol Colombiano Primera División • Independiente Medellín vs Atlético Nacional</title>
     <sub-title>Independiente Medellín vs. Atlético Nacional</sub-title>
     <desc>Independiente Medellín vs Atlético Nacional | Fecha 5 de los cuadrangulares semifinales del Torneo Finalización 2026 de la Categoría Primera A. Duelo del Grupo A entre Independiente Medellín y Atlético Nacional. Desde el estadio Atanasio Girardot, en Medellín, Colombia.</desc>
@@ -368854,14 +368864,6 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <category>Fútbol</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianoprimeradivision.jpg" />
-  </programme>
-  <programme start="20261207183000 -0300" stop="20261207200000 -0300" channel="0430">
-    <title>WIN Noticias</title>
-    <desc>La más completa información y todas las novedades del mundo deportivo nacional e internacional. Además, se tiene la más amplia cobertura de los deportistas colombianos en todo el mundo.</desc>
-    <date>2014</date>
-    <category>Reportaje</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winnoticias.jpg" />
   </programme>
   <programme start="20261207200000 -0300" stop="20261207210000 -0300" channel="0430">
     <title>Rueda de Prensa</title>
@@ -369126,11 +369128,12 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolprevia.jpg" />
   </programme>
   <programme start="20261209213000 -0300" stop="20261209233000 -0300" channel="0430">
-    <title>Fútbol Colombiano Primera División</title>
-    <desc>Toda la emoción, la acción y los goles, con el recuerdo de los mejores partidos de la Primera División del fútbol colombiano.</desc>
-    <date>2016</date>
+    <title>🔴 Fútbol Colombiano Primera División • Independiente Santa Fe vs Independiente Medellín</title>
+    <sub-title>Independiente Santa Fe vs. Independiente Medellín</sub-title>
+    <desc>En vivo ║ Independiente Santa Fe vs Independiente Medellín | Fecha 6 de los cuadrangulares semifinales del Torneo Finalización 2026 de la Categoría Primera A. Duelo del Grupo A entre Independiente Santa Fe e Independiente Medellín. Desde el estadio Nemesio Camacho, en Bogotá, Colombia.</desc>
+    <date>2026</date>
     <category>Fútbol</category>
-    <rating><value>TE</value></rating>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianoprimeradivision.jpg" />
   </programme>
   <programme start="20261209233000 -0300" stop="20261210010000 -0300" channel="0430">
@@ -724572,7 +724575,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <date>2016</date>
     <category>Acción</category>
     <country>EE. UU</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0832_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jackreachersinregreso.jpg" />
   </programme>
   <programme start="20261209220000 -0300" stop="20261210001600 -0300" channel="0832">
     <title>1917</title>
@@ -725137,7 +725140,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <date>2016</date>
     <category>Acción</category>
     <country>EE. UU</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0832_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jackreachersinregreso.jpg" />
   </programme>
   <programme start="20261210175000 -0300" stop="20261210195600 -0300" channel="0832">
     <title>G.I. Joe: El origen de cobra</title>
@@ -915614,7 +915617,7 @@ Tras la promoción de cinco profesionales destacadas, Vicente invita a las selec
     <category>Comedia</category>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comosifueralaprimeravez.jpg" />
   </programme>
-  <programme start="20261207081500 -0300" stop="20261207091900 -0300" channel="0985">
+  <programme start="20261207081500 -0300" stop="20261207091500 -0300" channel="0985">
     <title>Creed 2: Defendiendo el Legado</title>
     <desc>Adonis Creed se debate entre las obligaciones personales y el entrenamiento para su próxima gran pelea, con el desafío de su vida por delante. Enfrentarse a un oponente que tiene vínculos con el pasado de su familia solo intensifica su inminente batalla en el ring. Afortunadamente Rocky Balboa está a su lado a lo largo de todo el camino, y juntos se cuestionarán por lo que vale la pena luchar y descubrirán que nada es más importante que la familia…</desc>
     <credits>
@@ -915633,7 +915636,7 @@ Tras la promoción de cinco profesionales destacadas, Vicente invita a las selec
     <country>Estados Unidos</country>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creed2defendiendoellegado.jpg" />
   </programme>
-  <programme start="20261207091900 -0300" stop="20261207102600 -0300" channel="0985">
+  <programme start="20261207091500 -0300" stop="20261207102600 -0300" channel="0985">
     <title>Armados y peligrosos</title>
     <desc>Cuando Candy, un poli chapuza y Levy, un inepto abogado, pierden sus trabajos, se juntan en la Compañía de Seguridad “Perro guardián”. Después de un ridículo entrenamiento están listos para salir. Pero no pueden parar los robos que se siguen produciendo delante de sus narices. Pronto se percatan de que éstos no son accidentales, y que su empresa está aliada con el presidente de la unión de seguridad de gángsters...</desc>
     <credits>
