@@ -1084,6 +1084,10 @@
     <display-name lang="es">Discovery Home &amp; Health • Feed 3</display-name>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0601.png" />
   </channel>
+  <channel id="3601">
+    <display-name lang="es">Discovery Home &amp; Health • Feed 4</display-name>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0601.png" />
+  </channel>
   <channel id="0602">
     <display-name lang="es">Discovery Turbo</display-name>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0602.png" />
@@ -420901,7 +420905,7 @@ Estos tres estudiantes intentan ocultar sus habilidades especiales a los demás,
     <date>2000</date>
     <category>Entrevista</category>
     <country>Colombia</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0540_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/playlistmusic.jpg" />
   </programme>
   <programme start="20261207130000 -0300" stop="20261207140000 -0300" channel="0540">
     <title>Lo más +</title>
@@ -421297,7 +421301,7 @@ Estos tres estudiantes intentan ocultar sus habilidades especiales a los demás,
     <date>2000</date>
     <category>Entrevista</category>
     <country>Colombia</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0540_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/playlistmusic.jpg" />
   </programme>
   <programme start="20261209200000 -0300" stop="20261209210000 -0300" channel="0540">
     <title>Videos musicales</title>
@@ -421639,7 +421643,7 @@ Estos tres estudiantes intentan ocultar sus habilidades especiales a los demás,
     <date>2000</date>
     <category>Entrevista</category>
     <country>Colombia</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0540_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/playlistmusic.jpg" />
   </programme>
   <programme start="20261211160000 -0300" stop="20261211170000 -0300" channel="0540">
     <title>Videos musicales</title>
@@ -431989,6 +431993,357 @@ Estos tres estudiantes intentan ocultar sus habilidades especiales a los demás,
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
   </programme>
   <programme start="20261213200000 -0300" stop="20261213235959 -0300" channel="2601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261207120000 -0300" stop="20261207160000 -0300" channel="3601">
+    <title>Bundesliga</title>
+    <desc>Vive las emociones de los partidos de la 64º edición de la Bundesliga, donde compiten los equipos de primera división del fútbol alemán.</desc>
+    <date>2026</date>
+    <category>Ftbol</category>
+    <country>Alemania</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261207160000 -0300" stop="20261207180000 -0300" channel="3601">
+    <title>UEFA Champions League Highlights</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Ftbol</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/uefachampionsleaguehighlights.jpg" />
+  </programme>
+  <programme start="20261207180000 -0300" stop="20261207200000 -0300" channel="3601">
+    <title>English League Championship</title>
+    <desc>Vive los partidos de la 25º edición de la segunda división de Inglaterra, la English Football League Championship con un total de 24 equipos que competirán por el trofeo y el ascenso a la Primera división.</desc>
+    <date>2026</date>
+    <category>Ftbol</category>
+    <country>Inglaterra</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261207200000 -0300" stop="20261207220000 -0300" channel="3601">
+    <title>Turkish Super Lig</title>
+    <desc>Vive las emociones de los partidos de la 69º temporada de la Superliga de Turquía, la máxima categoría del fútbol profesional en Turquía.</desc>
+    <date>2026</date>
+    <category>Ftbol</category>
+    <country>Turquía</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261207220000 -0300" stop="20261208000000 -0300" channel="3601">
+    <title>ESPN Compact - Premier Padel 2026 - Mxico Major</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Pdel</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261208000000 -0300" stop="20261208020000 -0300" channel="3601">
+    <title>English League Championship - Bolton vs...</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261208020000 -0300" stop="20261208030000 -0300" channel="3601">
+    <title>Bundesliga Highlights</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261208030000 -0300" stop="20261208033000 -0300" channel="3601">
+    <title>Racing on the Edge - Episodio: Proving G..</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261208033000 -0300" stop="20261208040000 -0300" channel="3601">
+    <title>Lo mejor de MotoGP</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261208040000 -0300" stop="20261208060000 -0300" channel="3601">
+    <title>ESPN Compact - Premier Padel 2026 - Mxico Major</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Pdel</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261208060000 -0300" stop="20261208090000 -0300" channel="3601">
+    <title>NFL</title>
+    <desc>Vive los partidos de la edición 107º de la NFL. El público podrá disfrutar de los encuentros más emocionantes de la mayor liga de fútbol americano profesional de Estados Unidos.</desc>
+    <credits>
+      <presenter>Laura Rutledge</presenter>
+      <presenter>Peter Schrager</presenter>
+      <presenter>Wendi Nix</presenter>
+      <presenter>Suzy Kolber</presenter>
+      <presenter>Jac Collinsworth</presenter>
+      <presenter>Trey Wingo</presenter>
+    </credits>
+    <date>2026</date>
+    <category>Ftbol americano</category>
+    <country>EE. UU</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nfl.jpg" />
+  </programme>
+  <programme start="20261208090000 -0300" stop="20261208093000 -0300" channel="3601">
+    <title>UEFA Champions League Weekly</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Ftbol</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/uefachampionsleagueweekly.jpg" />
+  </programme>
+  <programme start="20261208093000 -0300" stop="20261208100000 -0300" channel="3601">
+    <title>Lo mejor de MotoGP</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Motociclismo</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261208100000 -0300" stop="20261208120000 -0300" channel="3601">
+    <title>Eredivisie</title>
+    <desc>Vive las emociones de los partidos de la 71º edición de la Eredivisie, la máxima competición profesional de fútbol en Países Bajos que reúne a los equipos más destacados del país en encuentros cargados de adrenalina y competencia.</desc>
+    <date>2026</date>
+    <category>Ftbol</category>
+    <country>Países Bajos</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261208120000 -0300" stop="20261208140000 -0300" channel="3601">
+    <title>ESPN Compact - Premier Padel 2026 - Mxico Major</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Pdel</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261208140000 -0300" stop="20261208141000 -0300" channel="3601">
+    <title>ATP 1000 - Next Gen ATP Finals</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Tenis</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261208141000 -0300" stop="20261208161000 -0300" channel="3601">
+    <title>Bundesliga</title>
+    <desc>Vive las emociones de los partidos de la 64º edición de la Bundesliga, donde compiten los equipos de primera división del fútbol alemán.</desc>
+    <date>2026</date>
+    <category>Ftbol</category>
+    <country>Alemania</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261208161000 -0300" stop="20261208164000 -0300" channel="3601">
+    <title>UEFA Champions League Weekly</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Ftbol</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/uefachampionsleagueweekly.jpg" />
+  </programme>
+  <programme start="20261208164000 -0300" stop="20261208205800 -0300" channel="3601">
+    <title>UEFA Champions League</title>
+    <desc>Vive los partidos de la 72º edición de la UEFA Champions League, la competición internacional de fútbol más prestigiosa a nivel de clubes de Europa.</desc>
+    <date>2026</date>
+    <category>Ftbol</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261208205800 -0300" stop="20261208215800 -0300" channel="3601">
+    <title>NFL Semanal</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Ftbol americano</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261208215800 -0300" stop="20261209000000 -0300" channel="3601">
+    <title>UEFA Champions League</title>
+    <desc>Vive los partidos de la 72º edición de la UEFA Champions League, la competición internacional de fútbol más prestigiosa a nivel de clubes de Europa.</desc>
+    <date>2026</date>
+    <category>Ftbol</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261209000000 -0300" stop="20261209020000 -0300" channel="3601">
+    <title>ESPN Knockout - Angel Patron Cruz vs Jo..</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261209020000 -0300" stop="20261209040000 -0300" channel="3601">
+    <title>UEFA Champions League - AEK (Gre) vs Ga..</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261209040000 -0300" stop="20261209060000 -0300" channel="3601">
+    <title>UEFA Champions League - Viking (Nor) vs...</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261209060000 -0300" stop="20261209090000 -0300" channel="3601">
+    <title>NFL - Houston Texans vs Pittsburgh Stee..</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261209090000 -0300" stop="20261209100000 -0300" channel="3601">
+    <title>UEFA Champions League Highlights</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Ftbol</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/uefachampionsleaguehighlights.jpg" />
+  </programme>
+  <programme start="20261209100000 -0300" stop="20261209120000 -0300" channel="3601">
+    <title>ESPN Knockout</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Boxeo</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/espnknockout.jpg" />
+  </programme>
+  <programme start="20261209120000 -0300" stop="20261209140000 -0300" channel="3601">
+    <title>UEFA Champions League</title>
+    <desc>Vive los partidos de la 72º edición de la UEFA Champions League, la competición internacional de fútbol más prestigiosa a nivel de clubes de Europa.</desc>
+    <date>2026</date>
+    <category>Ftbol</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261209140000 -0300" stop="20261209160000 -0300" channel="3601">
+    <title>ESPN Compact - Premier Padel 2026 - Mxico Major</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Pdel</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261209160000 -0300" stop="20261209161000 -0300" channel="3601">
+    <title>ATP 1000 - Next Gen ATP Finals</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Tenis</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261209161000 -0300" stop="20261209164000 -0300" channel="3601">
+    <title>Lo mejor de MotoGP</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Motociclismo</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261209164000 -0300" stop="20261209185500 -0300" channel="3601">
+    <title>UEFA Champions League</title>
+    <desc>Vive los partidos de la 72º edición de la UEFA Champions League, la competición internacional de fútbol más prestigiosa a nivel de clubes de Europa.</desc>
+    <date>2026</date>
+    <category>Ftbol</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261209185500 -0300" stop="20261209195600 -0300" channel="3601">
+    <title>Dutch League Highlights</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Ftbol</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261209195600 -0300" stop="20261209222800 -0300" channel="3601">
+    <title>UEFA Champions League</title>
+    <desc>Vive los partidos de la 72º edición de la UEFA Champions League, la competición internacional de fútbol más prestigiosa a nivel de clubes de Europa.</desc>
+    <date>2026</date>
+    <category>Ftbol</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261209222800 -0300" stop="20261209230000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261209230000 -0300" stop="20261210030000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261210030000 -0300" stop="20261210070000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261210070000 -0300" stop="20261210110000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261210110000 -0300" stop="20261210150000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261210150000 -0300" stop="20261210190000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261210190000 -0300" stop="20261210230000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261210230000 -0300" stop="20261211030000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261211030000 -0300" stop="20261211070000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261211070000 -0300" stop="20261211110000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261211110000 -0300" stop="20261211150000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261211150000 -0300" stop="20261211190000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261211190000 -0300" stop="20261211230000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261211230000 -0300" stop="20261212030000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261212030000 -0300" stop="20261212070000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261212070000 -0300" stop="20261212110000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261212110000 -0300" stop="20261212150000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261212150000 -0300" stop="20261212190000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261212190000 -0300" stop="20261212230000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261212230000 -0300" stop="20261213030000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261213030000 -0300" stop="20261213070000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261213070000 -0300" stop="20261213110000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261213110000 -0300" stop="20261213150000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261213150000 -0300" stop="20261213190000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261213190000 -0300" stop="20261213230000 -0300" channel="3601">
+    <title>Discovery Home &amp; Health</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
+  </programme>
+  <programme start="20261213230000 -0300" stop="20261213235959 -0300" channel="3601">
     <title>Discovery Home &amp; Health</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0601_fallback.jpg" />
@@ -651693,6 +652048,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <category>Movie</category>
     <category>Western</category>
     <category>Action</category>
+    <country>Estados Unidos</country>
     <rating><value>A</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rapidaymortal.jpg" />
   </programme>
@@ -693570,7 +693926,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
   </programme>
   <programme start="20261211080800 -0300" stop="20261211100700 -0300" channel="1813">
     <title>Hit Man</title>
-    <desc>Gary Johnson es el asesino profesional más buscado de Nueva Orleans. Para sus clientes, él es como algo sacado de una película: el misterioso pistolero a sueldo. Cuando rompe el protocolo para ayudar a una mujer desesperada que intenta huir de un marido abusivo, se convierte en una de sus falsas personalidades, se enamora de la mujer y coquetea con convertirse en un criminal.</desc>
+    <desc>Un profesor puritano descubre su talento oculto como falso asesino a sueldo. Encuentra su pareja en un cliente que le roba el corazón y enciende un polvorín de engaño, deleite e identidades confusas. Inspirado en una increíble historia real.</desc>
     <credits>
       <director>Richard Linklater</director>
       <actor>Glen Powell</actor>
@@ -693587,7 +693943,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <date>2023</date>
     <category>Comedia</category>
     <country>EE. UU</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0813_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hitman.jpg" />
   </programme>
   <programme start="20261211100700 -0300" stop="20261211104100 -0300" channel="1813">
     <title>Oobah Butler Project</title>
@@ -748581,7 +748937,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
   </programme>
   <programme start="20261213234900 -0300" stop="20261214012600 -0300" channel="1830">
     <title>Se los chupó la bruja</title>
-    <desc>Viruta y Capulina, son inventores y deben 14 meses de renta. Don Caritino, el casero, al querer cobrarles cambia la deuda por un favor, que consiste en la ayuda para conquistar a Gloria, vedette del &quot;Cisne Negro&quot;, quien es ahijada de ellos dos. Al no conseguir su propósito Don Caritino los echa del apartamento. A consecuencia de esto, se ven obligados a trabajar.  Una buena noticia les da la oportunidad de cambiar sus vidas, junto con su primo Reynaldo, pues heredan bienes monetarios de su tío abuelo y una mansión junto a un panteón en &quot;El Callejón de las Ánimas&quot;. Hay un tesoro escondido en la mansión que su tío abuelo trató de encontrar, pero el mayordomo de la mansión y su esposa, tratan de encontrar el tesoro, asustando a Viruta, Capulina, Gloria, y Reynaldo de la casa para que su plan se pueda realizar</desc>
+    <desc>Viruta y Capulina son inventores y provocan una explosión en donde viven. Al no cumplir sus promesas con el casero éste los echa. Entonces cantan en las calles para sobrevivir. Se enteran de que un tío les heredó una mansión con un tesoro donde los espantan. La policía descubre a los fantasmas y Capulina provoca otra explosión dejando al descubierto lo que tanto buscaban.</desc>
     <credits>
       <director>Jaime Salvador</director>
       <actor>Viruta</actor>
@@ -768002,7 +768358,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
   </programme>
   <programme start="20261211182500 -0300" stop="20261211201000 -0300" channel="0834">
     <title>Intercambio de hermanas: Navidad en la ciudad</title>
-    <desc>Dos hermanas encuentran un nuevo propósito y descubren lo que realmente necesitan en la vida durante la fiesta navideña.</desc>
+    <desc>Jennifer y Meg son hermanas muy unidas que viven distanciadas. La primera está en Salt Lake City, dirige un exitoso restaurante que abrió con su difunto esposo; la segunda se quedó en Hazelwood, en la panadería local de sus padres.</desc>
     <credits>
       <director>Sean McNamara</director>
       <actor>Jacob Buster</actor>
@@ -769842,7 +770198,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
   </programme>
   <programme start="20261211184000 -0300" stop="20261211202000 -0300" channel="1834">
     <title>Intercambio de hermanas: Navidad en la ciudad</title>
-    <desc>Dos hermanas encuentran un nuevo propósito y descubren lo que realmente necesitan en la vida durante la fiesta navideña.</desc>
+    <desc>Jennifer y Meg son hermanas muy unidas que viven distanciadas. La primera está en Salt Lake City, dirige un exitoso restaurante que abrió con su difunto esposo; la segunda se quedó en Hazelwood, en la panadería local de sus padres.</desc>
     <credits>
       <director>Sean McNamara</director>
       <actor>Kimberly Williams-Paisley</actor>
@@ -887265,7 +887621,7 @@ Quince años más tarde, el abogado Santos Luzardo, primo de Lorenzo, llega a lo
   </programme>
   <programme start="20261214012300 -0300" stop="20261214030000 -0300" channel="0868">
     <title>Amorosos fantasmas</title>
-    <desc>Un detective privado debe resolver dos misteriosos casos: el suicidio de una bella mujer y la muerte de su mejor amigo.</desc>
+    <desc>El investigador Héctor Belascoarán Shane investiga el asesinato de su amigo, el luchador Ángel I, por encargo de su hijo, Ángel II, pero antes de aclarar nada la locutora Laura Ramos, conductora del programa radial La hora de los solitarios, le pide que investigue el aparente suicidio de su amiga la periodista Virginia, que le envió una grabación que parece una despedida, pero Laura no le cree. Héctor descubre que murió por investigar un caso de trata de blancas y luego aclara el asesinato del luchador.</desc>
     <credits>
       <director>Carlos García Agraz</director>
       <actor>Sergio Goyri</actor>
@@ -887283,6 +887639,7 @@ Quince años más tarde, el abogado Santos Luzardo, primo de Lorenzo, llega a lo
     <date>1993</date>
     <category>Movie</category>
     <category>Thriller</category>
+    <country>México</country>
     <rating><value>B</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0868_fallback.jpg" />
   </programme>
@@ -959732,9 +960089,22 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261213042000 -0300" stop="20261213055800 -0300" channel="0988">
     <title>Terror a bordo</title>
-    <desc>John y Rae deciden hacer un viaje en su pequeño yate de vela para intentar olvidar la muerte de su hijo en un accidente. Pero la travesía se ve interrumpida cuando divisan un bote neumático que escapa de una goleta. El único ocupante del bote, un asustado joven, les explica qu...</desc>
+    <desc>John y Rae deciden hacer un viaje en su pequeño yate de vela para intentar olvidar la muerte de su hijo en un accidente. Pero la travesía se ve interrumpida cuando divisan un bote neumático que escapa de una goleta. El único ocupante del bote, un asustado joven, les explica que es el único superviviente de una intoxicación alimentaria que ha acabado con toda la tripulación.</desc>
+    <credits>
+      <director>Phillip Noyce</director>
+      <actor>Nicole Kidman</actor>
+      <actor>Sam Neill</actor>
+      <actor>Billy Zane</actor>
+      <actor>George Shevtsov</actor>
+      <actor>Rod Mullinar</actor>
+      <actor>Joshua Tilden</actor>
+      <actor>Michael Long</actor>
+      <actor>Lisa Collins</actor>
+    </credits>
+    <date>1989</date>
     <category>Suspense</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0988_fallback.jpg" />
+    <country>Australia</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/terrorabordo.jpg" />
   </programme>
   <programme start="20261213055800 -0300" stop="20261213073200 -0300" channel="0988">
     <title>Rocky IV</title>
@@ -959972,8 +960342,21 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   <programme start="20261214083300 -0300" stop="20261214103800 -0300" channel="0988">
     <title>Shang-Chi y la leyenda de los Diez Anillos</title>
     <desc>Shang-Chi debe enfrentarse al pasado que pensó que había dejado atrás cuando se ve atraído por la red de la misteriosa organización de los Diez Anillos.</desc>
+    <credits>
+      <director>Destin Daniel Cretton</director>
+      <actor>Simu Liu</actor>
+      <actor>梁朝偉</actor>
+      <actor>Awkwafina</actor>
+      <actor>Ben Kingsley</actor>
+      <actor>张梦儿</actor>
+      <actor>陳法拉</actor>
+      <actor>Michelle Yeoh</actor>
+      <actor>元華</actor>
+    </credits>
+    <date>2021</date>
     <category>Acción</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0988_fallback.jpg" />
+    <country>Estados Unidos</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/shangchiylaleyendadelosdiezanillos.jpg" />
   </programme>
   <programme start="20261214103800 -0300" stop="20261214124500 -0300" channel="0988">
     <title>La Momia Regresa</title>
