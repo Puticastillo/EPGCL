@@ -74028,7 +74028,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg" />
   </programme>
-  <programme start="20261207233000 -0300" stop="20261208003000 -0300" channel="0208">
+  <programme start="20261207233000 -0300" stop="20261208000000 -0300" channel="0208">
     <title>Meganoticias hora cero</title>
     <desc>Los noticias más relevantes del día.</desc>
     <credits>
@@ -74039,24 +74039,20 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiashoracero.jpg" />
   </programme>
-  <programme start="20261208003000 -0300" stop="20261208010000 -0300" channel="0208">
-    <title>Megatiempo</title>
-    <desc>Espacio dedicado al cambio climático, meteorología y fenómenos naturales.</desc>
+  <programme start="20261208000000 -0300" stop="20261208003000 -0300" channel="0208">
+    <title>Megatiempo al día PM</title>
+    <desc>La edición vespertina del pronóstico del clima para los próximos días en Chile.</desc>
+    <credits>
+      <director>Juan Pastén Orellana</director>
+    </credits>
     <date>2024</date>
+    <category>Relaciones Públicas</category>
     <category>Clima</category>
-    <category>Reportaje</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
-  </programme>
-  <programme start="20261208010000 -0300" stop="20261208011500 -0300" channel="0208">
-    <title>Meganoticias ahora noche</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2024</date>
-    <category>Reportaje</category>
+    <category>Social</category>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoranoche.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiapm.jpg" />
   </programme>
-  <programme start="20261208011500 -0300" stop="20261208021500 -0300" channel="0208">
+  <programme start="20261208003000 -0300" stop="20261208030000 -0300" channel="0208">
     <title>Megainvestiga</title>
     <desc>Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.</desc>
     <credits>
@@ -74067,15 +74063,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg" />
   </programme>
-  <programme start="20261208021500 -0300" stop="20261208024500 -0300" channel="0208">
-    <title>Meganoticias ahora noche</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2024</date>
-    <category>Reportaje</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoranoche.jpg" />
-  </programme>
-  <programme start="20261208024500 -0300" stop="20261208033000 -0300" channel="0208">
+  <programme start="20261208030000 -0300" stop="20261208033000 -0300" channel="0208">
     <title>Meganoticias mundo</title>
     <desc>Una mirada a los acontecimientos mundiales más relevantes.</desc>
     <credits>
@@ -74089,14 +74077,15 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasmundo.jpg" />
   </programme>
   <programme start="20261208033000 -0300" stop="20261208040000 -0300" channel="0208">
-    <title>Meganoticias ahora noche</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Planeta futuro</title>
+    <desc>Las últimas novedades sobre ciencia y tecnología en Chile y alrededor del mundo.</desc>
     <date>2024</date>
+    <category>Entretenimiento</category>
     <category>Reportaje</category>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoranoche.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/planetafuturo.jpg" />
   </programme>
-  <programme start="20261208040000 -0300" stop="20261208043000 -0300" channel="0208">
+  <programme start="20261208040000 -0300" stop="20261208051500 -0300" channel="0208">
     <title>Megainvestiga</title>
     <desc>Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.</desc>
     <credits>
@@ -74107,35 +74096,15 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg" />
   </programme>
-  <programme start="20261208043000 -0300" stop="20261208050000 -0300" channel="0208">
-    <title>Megatiempo</title>
-    <desc>Espacio dedicado al cambio climático, meteorología y fenómenos naturales.</desc>
+  <programme start="20261208051500 -0300" stop="20261208054500 -0300" channel="0208">
+    <title>Megatiempo PM</title>
+    <desc>Espacio de noticias.</desc>
     <date>2024</date>
-    <category>Clima</category>
     <category>Reportaje</category>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
-  <programme start="20261208050000 -0300" stop="20261208051500 -0300" channel="0208">
-    <title>Meganoticias ahora noche</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2024</date>
-    <category>Reportaje</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoranoche.jpg" />
-  </programme>
-  <programme start="20261208051500 -0300" stop="20261208060000 -0300" channel="0208">
-    <title>Megainvestiga</title>
-    <desc>Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.</desc>
-    <credits>
-      <actor>Juan Manuel Astorga</actor>
-    </credits>
-    <date>2024</date>
-    <category>Reportaje</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg" />
-  </programme>
-  <programme start="20261208060000 -0300" stop="20261208080000 -0300" channel="0208">
+  <programme start="20261208054500 -0300" stop="20261208080000 -0300" channel="0208">
     <title>Meganoticias amanece</title>
     <desc>Noticiero matutino.</desc>
     <date>2019</date>
@@ -74143,42 +74112,28 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasamanece.jpg" />
   </programme>
-  <programme start="20261208080000 -0300" stop="20261208090000 -0300" channel="0208">
-    <title>Meganoticias update</title>
-    <desc>Un programa de noticias sobre la actualidad internacional.</desc>
+  <programme start="20261208080000 -0300" stop="20261208123000 -0300" channel="0208">
+    <title>Meganoticias ahora</title>
+    <desc>Cobertura 24/7 con las principales noticias de Chile.</desc>
     <credits>
-      <actor>Bárbara Mena</actor>
-      <actor>Sylvia Córdova</actor>
-      <actor>Rafaella Bremer</actor>
+      <actor>Lucas Quinn</actor>
     </credits>
-    <date>2019</date>
+    <date>2024</date>
+    <category>Relaciones Públicas</category>
     <category>Reportaje</category>
+    <category>Social</category>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0208_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahora.jpg" />
   </programme>
-  <programme start="20261208090000 -0300" stop="20261208114000 -0300" channel="0208">
-    <title>Meganoticias ahora AM</title>
-    <desc>Las principales noticias de Chile.</desc>
-    <credits>
-      <actor>Sabrina Kennard</actor>
-    </credits>
+  <programme start="20261208123000 -0300" stop="20261208130000 -0300" channel="0208">
+    <title>Megatiempo al día AM</title>
+    <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoraam.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiaam.jpg" />
   </programme>
-  <programme start="20261208114000 -0300" stop="20261208120000 -0300" channel="0208">
-    <title>Megainvestiga</title>
-    <desc>Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.</desc>
-    <credits>
-      <actor>Juan Manuel Astorga</actor>
-    </credits>
-    <date>2024</date>
-    <category>Reportaje</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg" />
-  </programme>
-  <programme start="20261208120000 -0300" stop="20261208150000 -0300" channel="0208">
+  <programme start="20261208130000 -0300" stop="20261208150500 -0300" channel="0208">
     <title>Meganoticias alerta</title>
     <desc>Noticiero con la información más relevante de Chile y el mundo.</desc>
     <credits>
@@ -74189,27 +74144,15 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasalerta.jpg" />
   </programme>
-  <programme start="20261208150000 -0300" stop="20261208153000 -0300" channel="0208">
-    <title>Megatiempo</title>
-    <desc>Espacio dedicado al cambio climático, meteorología y fenómenos naturales.</desc>
+  <programme start="20261208150500 -0300" stop="20261208161000 -0300" channel="0208">
+    <title>MegaDeportes</title>
+    <desc>Cobertura de los eventos deportivos internacionales más recientes, además de un enfoque en el fútbol chileno.</desc>
     <date>2024</date>
-    <category>Clima</category>
-    <category>Reportaje</category>
+    <category>Fútbol</category>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megadeportes.jpg" />
   </programme>
-  <programme start="20261208153000 -0300" stop="20261208170000 -0300" channel="0208">
-    <title>La tarde en vivo</title>
-    <desc>Las noticias más relevantes para mantenerse al día.</desc>
-    <credits>
-      <actor>Karim Butte</actor>
-    </credits>
-    <date>2024</date>
-    <category>Reportaje</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/latarde.jpg" />
-  </programme>
-  <programme start="20261208170000 -0300" stop="20261208183000 -0300" channel="0208">
+  <programme start="20261208161000 -0300" stop="20261208183000 -0300" channel="0208">
     <title>Meganoticias ahora PM</title>
     <desc>Las principales noticias de Chile.</desc>
     <credits>
@@ -74220,7 +74163,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahorapm.jpg" />
   </programme>
-  <programme start="20261208183000 -0300" stop="20261208191500 -0300" channel="0208">
+  <programme start="20261208183000 -0300" stop="20261208190000 -0300" channel="0208">
     <title>Meganoticias mundo</title>
     <desc>Una mirada a los acontecimientos mundiales más relevantes.</desc>
     <credits>
@@ -74233,15 +74176,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasmundo.jpg" />
   </programme>
-  <programme start="20261208191500 -0300" stop="20261208201500 -0300" channel="0208">
-    <title>MegaDeportes</title>
-    <desc>Cobertura de los eventos deportivos internacionales más recientes, además de un enfoque en el fútbol chileno.</desc>
-    <date>2024</date>
-    <category>Fútbol</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megadeportes.jpg" />
-  </programme>
-  <programme start="20261208201500 -0300" stop="20261208203000 -0300" channel="0208">
+  <programme start="20261208190000 -0300" stop="20261208193000 -0300" channel="0208">
     <title>Megainvestiga</title>
     <desc>Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.</desc>
     <credits>
@@ -74252,18 +74187,15 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg" />
   </programme>
-  <programme start="20261208203000 -0300" stop="20261208212000 -0300" channel="0208">
-    <title>Con peras y manzanas</title>
-    <desc>De manera accesible, se presentan, analizan y explican los sucesos más relevantes en Chile y en el mundo.</desc>
-    <credits>
-      <actor>Roberto Saa</actor>
-    </credits>
+  <programme start="20261208193000 -0300" stop="20261208200000 -0300" channel="0208">
+    <title>Megatiempo PM</title>
+    <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conperasymanzanas.jpg" />
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
-  <programme start="20261208212000 -0300" stop="20261208224500 -0300" channel="0208">
+  <programme start="20261208200000 -0300" stop="20261208213000 -0300" channel="0208">
     <title>Meganoticias prime</title>
     <desc>Un noticiero que brinda las últimas noticias sobre Chile y el mundo.</desc>
     <credits>
@@ -74275,15 +74207,19 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasprime.jpg" />
   </programme>
-  <programme start="20261208224500 -0300" stop="20261208231500 -0300" channel="0208">
-    <title>La entrevista prime</title>
-    <desc>Un espacio de entrevistas para combatir la desinformación.</desc>
-    <date>2024</date>
-    <category>Entrevista</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevistaprime.jpg" />
+  <programme start="20261208213000 -0300" stop="20261208220000 -0300" channel="0208">
+    <title>Meganoticias prime</title>
+    <desc>Un noticiero que brinda las últimas noticias sobre Chile y el mundo.</desc>
+    <credits>
+      <actor>Juan Manuel Astorga</actor>
+      <actor>Andrea Aristegui</actor>
+    </credits>
+    <date>2019</date>
+    <category>Reportaje</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasprime.jpg" />
   </programme>
-  <programme start="20261208231500 -0300" stop="20261208233000 -0300" channel="0208">
+  <programme start="20261208220000 -0300" stop="20261208233000 -0300" channel="0208">
     <title>Megainvestiga</title>
     <desc>Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.</desc>
     <credits>
@@ -74294,7 +74230,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg" />
   </programme>
-  <programme start="20261208233000 -0300" stop="20261209003000 -0300" channel="0208">
+  <programme start="20261208233000 -0300" stop="20261209000000 -0300" channel="0208">
     <title>Meganoticias hora cero</title>
     <desc>Los noticias más relevantes del día.</desc>
     <credits>
@@ -74305,24 +74241,20 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiashoracero.jpg" />
   </programme>
-  <programme start="20261209003000 -0300" stop="20261209010000 -0300" channel="0208">
-    <title>Megatiempo</title>
-    <desc>Espacio dedicado al cambio climático, meteorología y fenómenos naturales.</desc>
+  <programme start="20261209000000 -0300" stop="20261209003000 -0300" channel="0208">
+    <title>Megatiempo al día PM</title>
+    <desc>La edición vespertina del pronóstico del clima para los próximos días en Chile.</desc>
+    <credits>
+      <director>Juan Pastén Orellana</director>
+    </credits>
     <date>2024</date>
+    <category>Relaciones Públicas</category>
     <category>Clima</category>
-    <category>Reportaje</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
-  </programme>
-  <programme start="20261209010000 -0300" stop="20261209011500 -0300" channel="0208">
-    <title>Meganoticias ahora noche</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2024</date>
-    <category>Reportaje</category>
+    <category>Social</category>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoranoche.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempoaldiapm.jpg" />
   </programme>
-  <programme start="20261209011500 -0300" stop="20261209021500 -0300" channel="0208">
+  <programme start="20261209003000 -0300" stop="20261209030000 -0300" channel="0208">
     <title>Megainvestiga</title>
     <desc>Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.</desc>
     <credits>
@@ -74333,15 +74265,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg" />
   </programme>
-  <programme start="20261209021500 -0300" stop="20261209024500 -0300" channel="0208">
-    <title>Meganoticias ahora noche</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2024</date>
-    <category>Reportaje</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoranoche.jpg" />
-  </programme>
-  <programme start="20261209024500 -0300" stop="20261209033000 -0300" channel="0208">
+  <programme start="20261209030000 -0300" stop="20261209033000 -0300" channel="0208">
     <title>Meganoticias mundo</title>
     <desc>Una mirada a los acontecimientos mundiales más relevantes.</desc>
     <credits>
@@ -74355,14 +74279,17 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasmundo.jpg" />
   </programme>
   <programme start="20261209033000 -0300" stop="20261209040000 -0300" channel="0208">
-    <title>Meganoticias ahora noche</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Con peras y manzanas</title>
+    <desc>De manera accesible, se presentan, analizan y explican los sucesos más relevantes en Chile y en el mundo.</desc>
+    <credits>
+      <actor>Roberto Saa</actor>
+    </credits>
     <date>2024</date>
     <category>Reportaje</category>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoranoche.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/conperasymanzanas.jpg" />
   </programme>
-  <programme start="20261209040000 -0300" stop="20261209043000 -0300" channel="0208">
+  <programme start="20261209040000 -0300" stop="20261209051500 -0300" channel="0208">
     <title>Megainvestiga</title>
     <desc>Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.</desc>
     <credits>
@@ -74373,33 +74300,21 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg" />
   </programme>
-  <programme start="20261209043000 -0300" stop="20261209050000 -0300" channel="0208">
-    <title>Megatiempo</title>
-    <desc>Espacio dedicado al cambio climático, meteorología y fenómenos naturales.</desc>
+  <programme start="20261209051500 -0300" stop="20261209054500 -0300" channel="0208">
+    <title>Megatiempo PM</title>
+    <desc>Espacio de noticias.</desc>
     <date>2024</date>
-    <category>Clima</category>
     <category>Reportaje</category>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempo.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
-  <programme start="20261209050000 -0300" stop="20261209051500 -0300" channel="0208">
-    <title>Meganoticias ahora noche</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2024</date>
+  <programme start="20261209054500 -0300" stop="20261209060000 -0300" channel="0208">
+    <title>Meganoticias amanece</title>
+    <desc>Noticiero matutino.</desc>
+    <date>2019</date>
     <category>Reportaje</category>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasahoranoche.jpg" />
-  </programme>
-  <programme start="20261209051500 -0300" stop="20261209060000 -0300" channel="0208">
-    <title>Megainvestiga</title>
-    <desc>Todas las noticias en videos, artículos, fotos y virales, con los últimos acontecimientos en Chile y el mundo.</desc>
-    <credits>
-      <actor>Juan Manuel Astorga</actor>
-    </credits>
-    <date>2024</date>
-    <category>Reportaje</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megainvestiga.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/meganoticiasamanece.jpg" />
   </programme>
   <programme start="20261209060000 -0300" stop="20261209080000 -0300" channel="0208">
     <title>Meganoticias amanece</title>
@@ -115147,7 +115062,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261208034000 -0300" stop="20261208040000 -0300" channel="0226">
@@ -115388,7 +115303,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261208153000 -0300" stop="20261208160000 -0300" channel="0226">
@@ -115493,7 +115408,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261208194000 -0300" stop="20261208200000 -0300" channel="0226">
@@ -115583,7 +115498,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261208234000 -0300" stop="20261209000000 -0300" channel="0226">
@@ -115668,7 +115583,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261209034000 -0300" stop="20261209040000 -0300" channel="0226">
@@ -115909,7 +115824,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261209153000 -0300" stop="20261209160000 -0300" channel="0226">
@@ -116014,7 +115929,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261209194000 -0300" stop="20261209200000 -0300" channel="0226">
@@ -116104,7 +116019,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261209234000 -0300" stop="20261210000000 -0300" channel="0226">
@@ -116189,7 +116104,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261210034000 -0300" stop="20261210040000 -0300" channel="0226">
@@ -116430,7 +116345,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261210153000 -0300" stop="20261210160000 -0300" channel="0226">
@@ -116535,7 +116450,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261210194000 -0300" stop="20261210200000 -0300" channel="0226">
@@ -116625,7 +116540,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261210234000 -0300" stop="20261211000000 -0300" channel="0226">
@@ -116710,7 +116625,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261211034000 -0300" stop="20261211040000 -0300" channel="0226">
@@ -116951,7 +116866,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261211153000 -0300" stop="20261211160000 -0300" channel="0226">
@@ -117056,7 +116971,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261211194000 -0300" stop="20261211200000 -0300" channel="0226">
@@ -117146,7 +117061,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261211234000 -0300" stop="20261212000000 -0300" channel="0226">
@@ -117231,7 +117146,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261212034000 -0300" stop="20261212040000 -0300" channel="0226">
@@ -117472,7 +117387,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261212153000 -0300" stop="20261212160000 -0300" channel="0226">
@@ -117577,7 +117492,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261212194000 -0300" stop="20261212200000 -0300" channel="0226">
@@ -117667,7 +117582,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261212234000 -0300" stop="20261213000000 -0300" channel="0226">
@@ -117752,7 +117667,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261213034000 -0300" stop="20261213040000 -0300" channel="0226">
@@ -117993,7 +117908,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261213153000 -0300" stop="20261213160000 -0300" channel="0226">
@@ -118098,7 +118013,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261213194000 -0300" stop="20261213200000 -0300" channel="0226">
@@ -118188,7 +118103,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261213234000 -0300" stop="20261214000000 -0300" channel="0226">
@@ -118273,7 +118188,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261214034000 -0300" stop="20261214040000 -0300" channel="0226">
@@ -118514,7 +118429,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261214153000 -0300" stop="20261214160000 -0300" channel="0226">
@@ -118619,7 +118534,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261214194000 -0300" stop="20261214200000 -0300" channel="0226">
@@ -118709,7 +118624,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <desc>Espacio de noticias.</desc>
     <date>2024</date>
     <category>Reportaje</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megatiempopm.jpg" />
   </programme>
   <programme start="20261214234000 -0300" stop="20261215004000 -0300" channel="0226">
@@ -344009,104 +343924,115 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <episode-num system="onscreen">Episodio 1</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261210225000 -0300" stop="20261210235000 -0300" channel="0401">
+  <programme start="20261210225000 -0300" stop="20261210232500 -0300" channel="0401">
     <title>Gary Medel: Corazón de Pitbull • Capítulo 2</title>
     <sub-title>Episodio02</sub-title>
     <desc>Capítulo 2 | La información de este programa no se encuentra disponible.</desc>
     <episode-num system="onscreen">Episodio 2</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261210235000 -0300" stop="20261211000000 -0300" channel="0401">
+  <programme start="20261210232500 -0300" stop="20261211002500 -0300" channel="0401">
+    <title>Copa Chile • Colo Colo vs O&#x27;Higgins</title>
+    <sub-title>Colo Colo vs O&#x27;Higgins</sub-title>
+    <desc>Colo Colo vs O&#x27;Higgins | Vive los partidos de la 46º edición de la Copa Chile, el campeonato nacional de fútbol en el país. El torneo cuenta con una fase de grupos que sólo incluye equipos de Primera División y Ascenso divididos en 8 grupos de 4 equipos.</desc>
+    <date>2026</date>
+    <category>Deportes</category>
+    <category>Fútbol</category>
+    <country>Chile</country>
+    <episode-num system="onscreen">T12 E1</episode-num>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
+  </programme>
+  <programme start="20261211002500 -0300" stop="20261211010000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261211000000 -0300" stop="20261211040000 -0300" channel="0401">
+  <programme start="20261211010000 -0300" stop="20261211050000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261211040000 -0300" stop="20261211080000 -0300" channel="0401">
+  <programme start="20261211050000 -0300" stop="20261211090000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261211080000 -0300" stop="20261211120000 -0300" channel="0401">
+  <programme start="20261211090000 -0300" stop="20261211130000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261211120000 -0300" stop="20261211160000 -0300" channel="0401">
+  <programme start="20261211130000 -0300" stop="20261211170000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261211160000 -0300" stop="20261211200000 -0300" channel="0401">
+  <programme start="20261211170000 -0300" stop="20261211210000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261211200000 -0300" stop="20261212000000 -0300" channel="0401">
+  <programme start="20261211210000 -0300" stop="20261212010000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261212000000 -0300" stop="20261212040000 -0300" channel="0401">
+  <programme start="20261212010000 -0300" stop="20261212050000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261212040000 -0300" stop="20261212080000 -0300" channel="0401">
+  <programme start="20261212050000 -0300" stop="20261212090000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261212080000 -0300" stop="20261212120000 -0300" channel="0401">
+  <programme start="20261212090000 -0300" stop="20261212130000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261212120000 -0300" stop="20261212160000 -0300" channel="0401">
+  <programme start="20261212130000 -0300" stop="20261212170000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261212160000 -0300" stop="20261212200000 -0300" channel="0401">
+  <programme start="20261212170000 -0300" stop="20261212210000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261212200000 -0300" stop="20261213000000 -0300" channel="0401">
+  <programme start="20261212210000 -0300" stop="20261213010000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261213000000 -0300" stop="20261213040000 -0300" channel="0401">
+  <programme start="20261213010000 -0300" stop="20261213050000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261213040000 -0300" stop="20261213080000 -0300" channel="0401">
+  <programme start="20261213050000 -0300" stop="20261213090000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261213080000 -0300" stop="20261213120000 -0300" channel="0401">
+  <programme start="20261213090000 -0300" stop="20261213130000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261213120000 -0300" stop="20261213160000 -0300" channel="0401">
+  <programme start="20261213130000 -0300" stop="20261213170000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261213160000 -0300" stop="20261213200000 -0300" channel="0401">
+  <programme start="20261213170000 -0300" stop="20261213210000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261213200000 -0300" stop="20261213235959 -0300" channel="0401">
+  <programme start="20261213210000 -0300" stop="20261213235959 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
@@ -345248,109 +345174,111 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <episode-num system="onscreen">Episodio 1</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0403_fallback.jpg" />
   </programme>
-  <programme start="20261210215500 -0300" stop="20261210225500 -0300" channel="0403">
+  <programme start="20261210215500 -0300" stop="20261210223000 -0300" channel="0403">
     <title>Gary Medel: Corazón de Pitbull • Capítulo 2</title>
     <sub-title>Episodio02</sub-title>
     <desc>Capítulo 2 | La información de este programa no se encuentra disponible.</desc>
     <episode-num system="onscreen">Episodio 2</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0403_fallback.jpg" />
   </programme>
-  <programme start="20261210225500 -0300" stop="20261210230000 -0300" channel="0403">
+  <programme start="20261210223000 -0300" stop="20261210233000 -0300" channel="0403">
+    <title>Todos Somos Técnicos • 10-12-2026</title>
+    <sub-title>10-12-2026</sub-title>
+    <desc>Repetición ║ 10-12-2026 | La información de este programa no se encuentra disponible.</desc>
+    <episode-num system="onscreen">Episodio 1958</episode-num>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/todossomostecnicos.jpg" />
+  </programme>
+  <programme start="20261210233000 -0300" stop="20261211000000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261210230000 -0300" stop="20261211030000 -0300" channel="0403">
+  <programme start="20261211000000 -0300" stop="20261211040000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261211030000 -0300" stop="20261211070000 -0300" channel="0403">
+  <programme start="20261211040000 -0300" stop="20261211080000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261211070000 -0300" stop="20261211110000 -0300" channel="0403">
+  <programme start="20261211080000 -0300" stop="20261211120000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261211110000 -0300" stop="20261211150000 -0300" channel="0403">
+  <programme start="20261211120000 -0300" stop="20261211160000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261211150000 -0300" stop="20261211190000 -0300" channel="0403">
+  <programme start="20261211160000 -0300" stop="20261211200000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261211190000 -0300" stop="20261211230000 -0300" channel="0403">
+  <programme start="20261211200000 -0300" stop="20261212000000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261211230000 -0300" stop="20261212030000 -0300" channel="0403">
+  <programme start="20261212000000 -0300" stop="20261212040000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261212030000 -0300" stop="20261212070000 -0300" channel="0403">
+  <programme start="20261212040000 -0300" stop="20261212080000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261212070000 -0300" stop="20261212110000 -0300" channel="0403">
+  <programme start="20261212080000 -0300" stop="20261212120000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261212110000 -0300" stop="20261212150000 -0300" channel="0403">
+  <programme start="20261212120000 -0300" stop="20261212160000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261212150000 -0300" stop="20261212190000 -0300" channel="0403">
+  <programme start="20261212160000 -0300" stop="20261212200000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261212190000 -0300" stop="20261212230000 -0300" channel="0403">
+  <programme start="20261212200000 -0300" stop="20261213000000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261212230000 -0300" stop="20261213030000 -0300" channel="0403">
+  <programme start="20261213000000 -0300" stop="20261213040000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261213030000 -0300" stop="20261213070000 -0300" channel="0403">
+  <programme start="20261213040000 -0300" stop="20261213080000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261213070000 -0300" stop="20261213110000 -0300" channel="0403">
+  <programme start="20261213080000 -0300" stop="20261213120000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261213110000 -0300" stop="20261213150000 -0300" channel="0403">
+  <programme start="20261213120000 -0300" stop="20261213160000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261213150000 -0300" stop="20261213190000 -0300" channel="0403">
+  <programme start="20261213160000 -0300" stop="20261213200000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261213190000 -0300" stop="20261213230000 -0300" channel="0403">
-    <title>TNT Sports</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
-  </programme>
-  <programme start="20261213230000 -0300" stop="20261213235959 -0300" channel="0403">
+  <programme start="20261213200000 -0300" stop="20261213235959 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
@@ -638790,7 +638718,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
   </programme>
   <programme start="20261213090400 -0300" stop="20261213103000 -0300" channel="1805">
     <title>#FBF</title>
-    <desc>Annie toma accidentalmente la computadora portátil de su madre y se hace pasar por ella ante su padre para solucionar la relación tras el divorcio.</desc>
+    <desc>Annie, que accidentalmente toma la computadora portátil de su madre en lugar de la suya para visitar a su padre en Nueva Jersey, pronto se da cuenta de que la computadora portátil es todo lo que necesita para hacerse pasar por su madre durante el día y reparar el matrimonio de sus padres.</desc>
     <credits>
       <director>Ilyssa Goodman</director>
       <actor>Cree Cicchino</actor>
@@ -638814,8 +638742,9 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <date>2022</date>
     <category>Movie</category>
     <category>Drama</category>
+    <country>Estados Unidos</country>
     <rating><value>TVG</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0805_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fbf.jpg" />
   </programme>
   <programme start="20261213103000 -0300" stop="20261213110000 -0300" channel="1805">
     <title>Premier League 2026-27: Previa</title>
@@ -639223,8 +639152,9 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <category>Fantasy</category>
     <category>Adventure</category>
     <category>Action</category>
+    <country>Estados Unidos</country>
     <rating><value>B</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0805_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elcazadorylareinadelhielo.jpg" />
   </programme>
   <programme start="20261214135800 -0300" stop="20261214154400 -0300" channel="1805">
     <title>El Grinch</title>
@@ -653569,8 +653499,21 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
   </programme>
   <programme start="20261210012000 -0300" stop="20261210042400 -0300" channel="0807">
     <title>Motín a Bordo</title>
-    <desc>El tiránico capitán Bligh se enfrenta a una rebelión cuando su tripulación organiza un motín en 1789.</desc>
+    <desc>En 1787, el Bounty zarpa del puerto de Portsmouth con destino a Tahití para cargar el fruto del árbol del pan. El capitán Bligh, que desea llegar cuanto antes a la isla, impone una férrea disciplina a bordo. Cuando llegan, la tripulación se encuentra con un auténtico paraíso que nada tiene que ver con el infierno vivido durante el viaje.</desc>
+    <credits>
+      <director>Lewis Milestone</director>
+      <actor>Marlon Brando</actor>
+      <actor>Trevor Howard</actor>
+      <actor>Richard Harris</actor>
+      <actor>Hugh Griffith</actor>
+      <actor>Richard Haydn</actor>
+      <actor>Percy Herbert</actor>
+      <actor>Gordon Jackson</actor>
+      <actor>Chips Rafferty</actor>
+    </credits>
+    <date>1962</date>
     <category>Adventure</category>
+    <country>Estados Unidos</country>
     <rating><value>16</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/motinabordo.jpg" />
   </programme>
@@ -704088,7 +704031,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
   </programme>
   <programme start="20261211021000 -0300" stop="20261211040700 -0300" channel="0816">
     <title>El cazador y la reina del hielo</title>
-    <desc>Mucho antes de ser apuñalada y vencida por Blancanieves, la malvada reina Ravenna fue testigo de cómo su hermana Freya sufría una desgarradora traición y huía del reino. Freya vive desde entonces en un lejano palacio invernal donde prohíbe el amor.</desc>
+    <desc>Mucho antes de ser apuñalada y vencida por Blancanieves, la malvada reina Ravenna fue testigo de cómo su hermana Freya sufría una desgarradora traición y huía del reino. Freya vive desde entonces en un lejano palacio invernal, donde ha creado una legión de cazadores, pero descubre que Eric y la guerrera Sara han incumplido la única regla impuesta a los soldados: desterrar el amor eternamente de sus corazones.</desc>
     <credits>
       <director>Cedric Nicolas-troyan</director>
       <director>Luigi Marchione</director>
@@ -704110,7 +704053,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <category>Aventura</category>
     <country>Estados Unidos</country>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0816_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elcazadorylareinadelhielo.jpg" />
   </programme>
   <programme start="20261211040700 -0300" stop="20261211055600 -0300" channel="0816">
     <title>Gremlins 2: la nueva generación</title>
@@ -890149,7 +890092,7 @@ Tras la promoción de cinco profesionales destacadas, Vicente invita a las selec
   </programme>
   <programme start="20261214004500 -0300" stop="20261214021000 -0300" channel="0870">
     <title>🔴 Tramontana</title>
-    <desc>En vivo ║ En el siglo XIII, ante la miseria que azota a un pueblo pirineo, los habitantes emprenden un largo viaje hacia Valencia.</desc>
+    <desc>En vivo ║ En el siglo XIII, la desolación y la miseria lleva a los habitantes de un poblado de los Pirineos a emigrar a Burriana, en Valencia, región considerada como la Tierra Prometida. Durante el viaje, el amor, el odio y los sufrimientos pondrán en peligro la llegada a tan ansiado destino. Al mismo tiempo, se verán envueltos en la guerra que ha emprendido el rey Jaime I para reconquistar estas tierras en poder de los musulmanes. Llegar al final del viaje será toda una odisea.</desc>
     <credits>
       <director>Carlos Pérez Ferré</director>
       <actor>Jorge Sanz</actor>
@@ -890164,7 +890107,8 @@ Tras la promoción de cinco profesionales destacadas, Vicente invita a las selec
     <category>Movie</category>
     <category>Adventure</category>
     <category>Historical drama</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0870_fallback.jpg" />
+    <country>España</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tramontana.jpg" />
   </programme>
   <programme start="20261214021000 -0300" stop="20261214035000 -0300" channel="0870">
     <title>Historias de la radio</title>
@@ -890292,6 +890236,7 @@ Tras la promoción de cinco profesionales destacadas, Vicente invita a las selec
     <category>Movie</category>
     <category>Comedy</category>
     <category>Western</category>
+    <country>España</country>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aquillegacondemorelpecadordelapradera.jpg" />
   </programme>
   <programme start="20261214105500 -0300" stop="20261214123000 -0300" channel="0870">
