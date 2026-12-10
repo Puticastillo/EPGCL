@@ -78980,13 +78980,23 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpuntoclavedelanoticia.jpg" />
   </programme>
   <programme start="20261210110000 -0300" stop="20261210120000 -0300" channel="0212">
-    <title>Ventana Venezuela</title>
-    <desc>Espacio informativo y de análisis dedicado exclusivamente a la actualidad política, económica y social de Venezuela.</desc>
-    <date>2026</date>
-    <category>Actualidad</category>
+    <title>El informativo</title>
+    <desc>Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.
+
+Dirige: Jason Calderón
+
+Presenta:
+
+Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
+    <credits>
+      <actor>Carlos Eduardo Sánchez</actor>
+      <actor>Andrea Bernal</actor>
+      <actor>Hugo Vecino</actor>
+    </credits>
+    <date>2008</date>
     <category>Reportaje</category>
     <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ventanavenezuela.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg" />
   </programme>
   <programme start="20261210120000 -0300" stop="20261210140000 -0300" channel="0212">
     <title>La mañana</title>
@@ -79055,7 +79065,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lanoche.jpg" />
   </programme>
-  <programme start="20261210210000 -0300" stop="20261210220000 -0300" channel="0212">
+  <programme start="20261210210000 -0300" stop="20261210230000 -0300" channel="0212">
     <title>El informativo</title>
     <desc>Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.
 
@@ -79073,24 +79083,6 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <category>Reportaje</category>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg" />
-  </programme>
-  <programme start="20261210220000 -0300" stop="20261210223000 -0300" channel="0212">
-    <title>Transmisión especial: Posesión Donald Trump</title>
-    <desc>Ceremonia de toma de posesión del presidente número 47 de Estados Unidos.</desc>
-    <date>2025</date>
-    <category>Especial</category>
-    <category>Política</category>
-    <category>Reportaje</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0212_fallback.jpg" />
-  </programme>
-  <programme start="20261210223000 -0300" stop="20261210230000 -0300" channel="0212">
-    <title>Llegada de Edmundo González a Venezuela</title>
-    <desc>El excandidato a la presidencia regresa a Venezuela después de haber permanecido en el exilio en España desde 2024.</desc>
-    <date>2026</date>
-    <category>Especial</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/llegadadeedmundogonzalezavenezuela.jpg" />
   </programme>
   <programme start="20261210230000 -0300" stop="20261210233000 -0300" channel="0212">
     <title>El punto clave de la noticia</title>
@@ -79166,7 +79158,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/clubdeprensa.jpg" />
   </programme>
-  <programme start="20261211050000 -0300" stop="20261211060000 -0300" channel="0212">
+  <programme start="20261211050000 -0300" stop="20261211070000 -0300" channel="0212">
     <title>El informativo</title>
     <desc>Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.
 
@@ -79185,24 +79177,6 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg" />
   </programme>
-  <programme start="20261211060000 -0300" stop="20261211063000 -0300" channel="0212">
-    <title>Transmisión especial: Posesión Donald Trump</title>
-    <desc>Ceremonia de toma de posesión del presidente número 47 de Estados Unidos.</desc>
-    <date>2025</date>
-    <category>Especial</category>
-    <category>Política</category>
-    <category>Reportaje</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0212_fallback.jpg" />
-  </programme>
-  <programme start="20261211063000 -0300" stop="20261211070000 -0300" channel="0212">
-    <title>Llegada de Edmundo González a Venezuela</title>
-    <desc>El excandidato a la presidencia regresa a Venezuela después de haber permanecido en el exilio en España desde 2024.</desc>
-    <date>2026</date>
-    <category>Especial</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/llegadadeedmundogonzalezavenezuela.jpg" />
-  </programme>
   <programme start="20261211070000 -0300" stop="20261211080000 -0300" channel="0212">
     <title>El punto clave de la noticia</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
@@ -79211,25 +79185,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpuntoclavedelanoticia.jpg" />
   </programme>
-  <programme start="20261211080000 -0300" stop="20261211083000 -0300" channel="0212">
-    <title>Transmisión especial: Posesión Donald Trump</title>
-    <desc>Ceremonia de toma de posesión del presidente número 47 de Estados Unidos.</desc>
-    <date>2025</date>
-    <category>Especial</category>
-    <category>Política</category>
-    <category>Reportaje</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0212_fallback.jpg" />
-  </programme>
-  <programme start="20261211083000 -0300" stop="20261211090000 -0300" channel="0212">
-    <title>Llegada de Edmundo González a Venezuela</title>
-    <desc>El excandidato a la presidencia regresa a Venezuela después de haber permanecido en el exilio en España desde 2024.</desc>
-    <date>2026</date>
-    <category>Especial</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/llegadadeedmundogonzalezavenezuela.jpg" />
-  </programme>
-  <programme start="20261211090000 -0300" stop="20261211100000 -0300" channel="0212">
+  <programme start="20261211080000 -0300" stop="20261211100000 -0300" channel="0212">
     <title>El informativo</title>
     <desc>Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.
 
@@ -79256,23 +79212,24 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elpuntoclavedelanoticia.jpg" />
   </programme>
-  <programme start="20261211110000 -0300" stop="20261211113000 -0300" channel="0212">
-    <title>Transmisión especial: Posesión Donald Trump</title>
-    <desc>Ceremonia de toma de posesión del presidente número 47 de Estados Unidos.</desc>
-    <date>2025</date>
-    <category>Especial</category>
-    <category>Política</category>
+  <programme start="20261211110000 -0300" stop="20261211120000 -0300" channel="0212">
+    <title>El informativo</title>
+    <desc>Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.
+
+Dirige: Jason Calderón
+
+Presenta:
+
+Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
+    <credits>
+      <actor>Carlos Eduardo Sánchez</actor>
+      <actor>Andrea Bernal</actor>
+      <actor>Hugo Vecino</actor>
+    </credits>
+    <date>2008</date>
     <category>Reportaje</category>
     <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0212_fallback.jpg" />
-  </programme>
-  <programme start="20261211113000 -0300" stop="20261211120000 -0300" channel="0212">
-    <title>Llegada de Edmundo González a Venezuela</title>
-    <desc>El excandidato a la presidencia regresa a Venezuela después de haber permanecido en el exilio en España desde 2024.</desc>
-    <date>2026</date>
-    <category>Especial</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/llegadadeedmundogonzalezavenezuela.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg" />
   </programme>
   <programme start="20261211120000 -0300" stop="20261211140000 -0300" channel="0212">
     <title>La mañana</title>
@@ -79599,13 +79556,23 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/clubdeprensa.jpg" />
   </programme>
   <programme start="20261212170000 -0300" stop="20261212180000 -0300" channel="0212">
-    <title>Ventana Venezuela</title>
-    <desc>Espacio informativo y de análisis dedicado exclusivamente a la actualidad política, económica y social de Venezuela.</desc>
-    <date>2026</date>
-    <category>Actualidad</category>
+    <title>El informativo</title>
+    <desc>Información inmediata, actual, oportuna y veráz de todo lo que acontece en América Latina, Estados Unidos y el mundo.
+
+Dirige: Jason Calderón
+
+Presenta:
+
+Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
+    <credits>
+      <actor>Carlos Eduardo Sánchez</actor>
+      <actor>Andrea Bernal</actor>
+      <actor>Hugo Vecino</actor>
+    </credits>
+    <date>2008</date>
     <category>Reportaje</category>
     <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ventanavenezuela.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elinformativo.jpg" />
   </programme>
   <programme start="20261212180000 -0300" stop="20261212200000 -0300" channel="0212">
     <title>La tarde FDS</title>
@@ -79819,19 +79786,13 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0212_fallback.jpg" />
   </programme>
   <programme start="20261213110000 -0300" stop="20261213113000 -0300" channel="0212">
-    <title>La entrevista de Tomás Mosciatti</title>
-    <desc>Conversaciones directas y sin reservas con los protagonistas de la noticia.
-
-Dirige: Tomás Mosciatti
-
-Presenta:
-
-Tomás Mosciatti</desc>
-    <date>2009</date>
-    <category>Entrevista</category>
+    <title>Razón de Estado</title>
+    <desc>Un espacio de análisis, opinión y entrevistas con un fuerte compromiso con la libertad, la democracia y el Estado de derecho.</desc>
+    <date>2022</date>
+    <category>Política</category>
     <category>Reportaje</category>
     <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laentrevistadetomasmosciatti.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/razondeestado.jpg" />
   </programme>
   <programme start="20261213113000 -0300" stop="20261213120000 -0300" channel="0212">
     <title>Click verde</title>
@@ -693104,7 +693065,7 @@ Por otro lado, tenemos a Nicolás, un joven humilde que trabaja como mesero de f
   </programme>
   <programme start="20261213220000 -0300" stop="20261214001800 -0300" channel="1814">
     <title>Practical Magic 2</title>
-    <desc>Las hermanas Owens regresan después de que una maldición ancestral resurge, obligándolas a enfrentar magia peligrosa y secretos familiares que amenazan su vínculo para siempre.</desc>
+    <desc>En un mundo envuelto en travesuras a la luz de la luna y una poderosa magia ancestral, las hermanas Owens deberán enfrentar la oscura maldición que amenaza con destruir a su familia de una vez por todas.</desc>
     <credits>
       <director>Susanne Bier</director>
       <actor>Sandra Bullock</actor>
@@ -693151,8 +693112,9 @@ Por otro lado, tenemos a Nicolás, un joven humilde que trabaja como mesero de f
     <category>Movie</category>
     <category>Comedy</category>
     <category>Fantasy</category>
+    <country>Estados Unidos</country>
     <rating><value>PG-13</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0814_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/practicalmagic2.jpg" />
   </programme>
   <programme start="20261214001800 -0300" stop="20261214021100 -0300" channel="1814">
     <title>El Grinch</title>
@@ -704177,8 +704139,21 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
   </programme>
   <programme start="20261210060000 -0300" stop="20261210074500 -0300" channel="0819">
     <title>Entre mujeres</title>
-    <desc>Después de que una separación lo deja desconsolado, un joven se muda con su abuela enferma y se involucra con la familia que vive al otro lado de la calle.</desc>
+    <desc>Destrozado por la ruptura con su novia Sophia (Elena Anaya), Carter Webb (Adam Brody), un aspirante a escritor, abandona Los Ángeles para irse a vivir con su abuela (Olympia Dukakis) a un suburbio de Detroit. Aunque intenta aislarse para poder escribir, conocerá a sus vecinas las Hardwicke: una familia compuesta por mujeres: Sarah (Meg Ryan) y sus dos hijas: Lucy (Kristen Stewart) y Paige (Makenzie Vega), una precoz niña de once años. Gracias a la relación con su abuela y con estas mujeres, Carter empieza a vislumbrar que lo que le parecía un final no es más que el comienzo de su aventura vital.</desc>
+    <credits>
+      <director>Jon Kasdan</director>
+      <actor>Adam Brody</actor>
+      <actor>Meg Ryan</actor>
+      <actor>Kristen Stewart</actor>
+      <actor>Olympia Dukakis</actor>
+      <actor>Makenzie Vega</actor>
+      <actor>Elena Anaya</actor>
+      <actor>Dustin Milligan</actor>
+      <actor>JoBeth Williams</actor>
+    </credits>
+    <date>2007</date>
     <category>Comedy drama</category>
+    <country>Estados Unidos</country>
     <rating><value>PG-13</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/entremujeres.jpg" />
   </programme>
@@ -719648,7 +719623,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
   </programme>
   <programme start="20261215204900 -0300" stop="20261215231900 -0300" channel="1823">
     <title>Marea de fuego</title>
-    <desc>Espectaculares fuegos artificiales resaltan esta historia sobre dos hermanos peleadores del departamento de bomberos.</desc>
+    <desc>Brian era un niño cuando vio morir a su padre en acto de servicio durante un incendio. Veinte años después, tiene que someterse a un duro periodo de pruebas en la compañía que manda su exigente hermano Stephen, para ser bombero en Chicago. Superado el escollo, su trabajo consistirá en investigar incendios para descubrir si han sido provocados. Mientras un pirómano se dedica a provocar incendios, los dos hermanos intentan superar las rencillas del pasado.</desc>
     <credits>
       <director>Ron Howard</director>
       <actor>Kurt Russell</actor>
@@ -719696,8 +719671,9 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <category>Drama</category>
     <category>Action</category>
     <category>Mystery</category>
+    <country>Estados Unidos</country>
     <rating><value>B</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0823_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mareadefuego.jpg" />
   </programme>
   <programme start="20261215231900 -0300" stop="20261216010400 -0300" channel="1823">
     <title>Hard Target: Operación cacería</title>
@@ -719940,7 +719916,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
   </programme>
   <programme start="20261216124600 -0300" stop="20261216151600 -0300" channel="1823">
     <title>Marea de fuego</title>
-    <desc>Espectaculares fuegos artificiales resaltan esta historia sobre dos hermanos peleadores del departamento de bomberos.</desc>
+    <desc>Brian era un niño cuando vio morir a su padre en acto de servicio durante un incendio. Veinte años después, tiene que someterse a un duro periodo de pruebas en la compañía que manda su exigente hermano Stephen, para ser bombero en Chicago. Superado el escollo, su trabajo consistirá en investigar incendios para descubrir si han sido provocados. Mientras un pirómano se dedica a provocar incendios, los dos hermanos intentan superar las rencillas del pasado.</desc>
     <credits>
       <director>Ron Howard</director>
       <actor>Kurt Russell</actor>
@@ -719988,8 +719964,9 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <category>Drama</category>
     <category>Action</category>
     <category>Mystery</category>
+    <country>Estados Unidos</country>
     <rating><value>B</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0823_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mareadefuego.jpg" />
   </programme>
   <programme start="20261216151600 -0300" stop="20261216170100 -0300" channel="1823">
     <title>Hard Target: Operación cacería</title>
@@ -762214,7 +762191,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <date>2021</date>
     <category>Comedia</category>
     <country>EE. UU</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0834_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/proximaparadanavidad.jpg" />
   </programme>
   <programme start="20261213201500 -0300" stop="20261213220000 -0300" channel="0834">
     <title>Una Navidad en Biltmore</title>
@@ -764050,7 +764027,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
   </programme>
   <programme start="20261213185000 -0300" stop="20261213202500 -0300" channel="1834">
     <title>Próxima parada: Navidad</title>
-    <desc>Angie se pregunta cómo hubiera sido la vida si se hubiera casado con un ex que se hizo famoso. Ella es transportada mágicamente al pasado, y Angie tiene la oportunidad de revivir esa Navidad y aprender qué, y quién, es realmente importante para ella.</desc>
+    <desc>Angie está decidida a pasar la Navidad sola, pero su viaje habitual se convierte en un tren navideño que la deja en su ciudad natal en 2011.</desc>
     <credits>
       <director>Dustin Rikert</director>
       <actor>Lyndsy Fonseca</actor>
@@ -764070,7 +764047,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <category>Navidad</category>
     <country>Estados Unidos</country>
     <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0834_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/proximaparadanavidad.jpg" />
   </programme>
   <programme start="20261213202500 -0300" stop="20261213220000 -0300" channel="1834">
     <title>Una Navidad en Biltmore</title>
@@ -1018252,7 +1018229,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
   </programme>
   <programme start="20261212180000 -0300" stop="20261212200000 -0300" channel="co0002">
     <title>¿Por qué dejaron a Nacho</title>
-    <desc>Nacho, un joven bonachón que el día que le pide matrimonio a su bella novia, descubre que ella tiene nuevo amor. Su afán por reconquistarla lo llevará a las más inesperadas aventuras donde su vida y la de su grupo de amigos se pondrán en juego.</desc>
+    <desc>Nacho, un joven bonachón que el día que le pide matrimonio a su novia, descubre que ella tiene un nuevo amor. Su afán por reconquistarla lo llevará a las más inesperadas aventuras donde su vida y la de su grupo de amigos se pondrán en juego.</desc>
     <credits>
       <director>Fernando Ayllón</director>
       <actor>Edmundo Troya</actor>
@@ -1063646,6 +1063623,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <title>Misión: Imposible - Nación secreta</title>
     <desc>Ethan Hunt y el equipo tienen que enfrentarse contra el Sindicato, una red de agentes especiales altamente preparados, cuyo objetivo es crear un nuevo orden mundial mediante una serie de ataques terroristas.</desc>
     <credits>
+      <director>Christopher McQuarrie</director>
       <actor>Jeremy Renner</actor>
       <actor>Rebecca Ferguson</actor>
       <actor>Ving Rhames</actor>
