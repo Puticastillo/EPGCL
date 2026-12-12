@@ -530674,7 +530674,7 @@ Diarios de un nómada es adrenalina, paisajes y experiencias, pero también Hist
   </programme>
   <programme start="20261216230000 -0300" stop="20261217010000 -0300" channel="0642">
     <title>Journey to the Center of the Earth</title>
-    <desc>Un profesor de ciencias y su sobrino se encuentran con criaturas extrañas y tierras desconocidas a medida que viajan por debajo de la superficie de la Tierra.</desc>
+    <desc>Durante una expedición científica en Islandia, el científico y visionario Trevor Anderson, su sobrino Sean y la bella guía local, Hannah, quedan inesperadamente atrapados en una cueva y la única forma de escape posible les lleva a adentrarse cada vez más en las entrañas de la tierra.</desc>
     <credits>
       <director>Eric Brevig</director>
       <actor>Brendan Fraser</actor>
@@ -530708,8 +530708,9 @@ Diarios de un nómada es adrenalina, paisajes y experiencias, pero también Hist
     <category>Action</category>
     <category>Fantasy</category>
     <category>Science fiction</category>
+    <country>Estados Unidos</country>
     <rating><value>B</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0642_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/journeytothecenteroftheearth.jpg" />
   </programme>
   <programme start="20261217010000 -0300" stop="20261217030000 -0300" channel="0642">
     <title>Fugitivas</title>
@@ -630047,8 +630048,9 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <category>Animated</category>
     <category>Children</category>
     <category>Musical comedy</category>
+    <country>Estados Unidos</country>
     <rating><value>AA</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0805_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sing2.jpg" />
   </programme>
   <programme start="20261218232600 -0300" stop="20261219010000 -0300" channel="1805">
     <title>Madagascar</title>
@@ -715857,7 +715859,7 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
   </programme>
   <programme start="20261217083700 -0300" stop="20261217103800 -0300" channel="1823">
     <title>El vendedor chino</title>
-    <desc>Un joven ingeniero chino descubre una conspiración en África cuyo objetivo es obtener un suculento contrato ligado al negocio de la alta tecnología.</desc>
+    <desc>Dos empresas compiten entre sí por controlar las comunicaciones entre el norte y el sur de África. Esto abre la puerta a un juego de intereses comerciales en los que todo valdrá para hacerse con el control de la banda ancha.</desc>
     <credits>
       <director>Tan Bing</director>
       <actor>Mike Tyson</actor>
@@ -715879,8 +715881,9 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
     <category>Action</category>
     <category>Adventure</category>
     <category>Thriller</category>
+    <country>China</country>
     <rating><value>B15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0823_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elvendedorchino.jpg" />
   </programme>
   <programme start="20261217103800 -0300" stop="20261217124600 -0300" channel="1823">
     <title>Hellboy 2: El ejército dorado</title>
@@ -766432,6 +766435,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <date>2018</date>
     <category>Movie</category>
     <category>Drama</category>
+    <country>Estados Unidos</country>
     <rating><value>B</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creedii.jpg" />
   </programme>
@@ -766971,6 +766975,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <date>2018</date>
     <category>Movie</category>
     <category>Drama</category>
+    <country>Estados Unidos</country>
     <rating><value>B</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/creedii.jpg" />
   </programme>
@@ -955635,8 +955640,21 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   <programme start="20261215024100 -0300" stop="20261215041700 -0300" channel="0992">
     <title>Oldboy: Días de Venganza</title>
     <desc>Luego de estar preso durante años, repentinamente liberan a Joe Doucett. Ahora, su única misión es atrapar y castigar a sus captores.</desc>
+    <credits>
+      <director>Spike Lee</director>
+      <actor>Josh Brolin</actor>
+      <actor>Elizabeth Olsen</actor>
+      <actor>Sharlto Copley</actor>
+      <actor>Samuel L. Jackson</actor>
+      <actor>Michael Imperioli</actor>
+      <actor>Pom Klementieff</actor>
+      <actor>James Ransone</actor>
+      <actor>Max Casella</actor>
+    </credits>
+    <date>2013</date>
     <category>Misterio</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0992_fallback.jpg" />
+    <country>Estados Unidos</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/oldboydiasdevenganza.jpg" />
   </programme>
   <programme start="20261215041700 -0300" stop="20261215042500 -0300" channel="0992">
     <title>Drive: El escape</title>
@@ -1066320,7 +1066338,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
   </programme>
   <programme start="20261214150300 -0300" stop="20261214164500 -0300" channel="mx0007">
     <title>Dos pesos dejada</title>
-    <desc>Un vagabundo sale de prisión y un amigo le consigue empleo como cuidador de coches en un cabaret y un lugar para vivir.</desc>
+    <desc>La historia de la relación que tienen Fermín, un mujeriego, y Lupita, la hija de Prudencia (Sara García), una comerciante de fuerte carácter. Después de un tiempo, la joven queda embarazada, pero el padre sólo se hará responsable si doña Prudencia le cumple una serie de condiciones, entre ellas 15 mil pesos y que le dé hospedaje a su amigo, el vago Gabino.</desc>
     <credits>
       <director>Joaquín Pardavé</director>
       <actor>Joaquín Pardavé</actor>
@@ -1066335,6 +1066353,7 @@ El brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capt
     <date>1949</date>
     <category>Movie</category>
     <category>Comedy drama</category>
+    <country>México</country>
     <rating><value>A</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mx0007_fallback.jpg" />
   </programme>
