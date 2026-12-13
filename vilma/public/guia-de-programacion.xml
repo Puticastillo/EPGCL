@@ -805110,9 +805110,22 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261216205000 -0300" stop="20261216211100 -0300" channel="0987">
     <title>Eternamente Joven</title>
-    <desc>Año 1939. Daniel McCormick, piloto de pruebas, es un hombre al que todo le va bien en la vida. Todo cambia una mañana en la que su novia, Helen, tiene un desgraciado accidente. Desolado, se ofrece voluntario para un experimento secreto: El cuerpo de Daniel queda congelado en u...</desc>
+    <desc>Año 1939. Daniel McCormick, piloto de pruebas, es un hombre al que todo le va bien en la vida. Todo cambia una mañana en la que su novia, Helen, tiene un desgraciado accidente. Desolado, se ofrece voluntario para un experimento secreto: El cuerpo de Daniel queda congelado en una cápsula experimental. En 1992, más de cincuenta años después, dos niños descubren la cápsula y descongelan el cuerpo, llevando a Daniel a casa de uno de ellos, que vive con su madre Claire.</desc>
+    <credits>
+      <director>Steve Miner</director>
+      <actor>Mel Gibson</actor>
+      <actor>Jamie Lee Curtis</actor>
+      <actor>Elijah Wood</actor>
+      <actor>Isabel Glasser</actor>
+      <actor>George Wendt</actor>
+      <actor>Joe Morton</actor>
+      <actor>Nicolas Surovy</actor>
+      <actor>David Marshall Grant</actor>
+    </credits>
+    <date>1992</date>
     <category>Aventura</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0987_fallback.jpg" />
+    <country>Estados Unidos</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eternamentejoven.jpg" />
   </programme>
   <programme start="20261216211100 -0300" stop="20261216223100 -0300" channel="0987">
     <title>Pocahontas</title>
