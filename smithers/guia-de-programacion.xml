@@ -160169,6 +160169,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <category>Movie</category>
     <category>Children</category>
     <category>Comedy</category>
+    <country>Estados Unidos</country>
     <rating><value>TVG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/programadeproteccionparaprincesas.jpg" />
   </programme>
@@ -639490,7 +639491,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <date>2014</date>
     <category>Especial</category>
     <category>Entretenimiento</category>
-    <rating><value>18</value></rating>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
   <programme start="20261216162000 -0300" stop="20261216180000 -0300" channel="2804">
@@ -640027,7 +640028,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <date>2014</date>
     <category>Especial</category>
     <category>Entretenimiento</category>
-    <rating><value>18</value></rating>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
   <programme start="20261217163000 -0300" stop="20261217172000 -0300" channel="2804">
@@ -640235,7 +640236,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <date>2014</date>
     <category>Especial</category>
     <category>Entretenimiento</category>
-    <rating><value>18</value></rating>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
   <programme start="20261218014000 -0300" stop="20261218023000 -0300" channel="2804">
@@ -640774,7 +640775,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <date>2014</date>
     <category>Especial</category>
     <category>Entretenimiento</category>
-    <rating><value>18</value></rating>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
   <programme start="20261218231000 -0300" stop="20261219000000 -0300" channel="2804">
@@ -640853,7 +640854,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <date>2014</date>
     <category>Especial</category>
     <category>Entretenimiento</category>
-    <rating><value>18</value></rating>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
   <programme start="20261219023000 -0300" stop="20261219032000 -0300" channel="2804">
@@ -641298,7 +641299,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <date>2014</date>
     <category>Especial</category>
     <category>Entretenimiento</category>
-    <rating><value>18</value></rating>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
   <programme start="20261219194000 -0300" stop="20261219212000 -0300" channel="2804">
@@ -641333,7 +641334,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <date>2014</date>
     <category>Especial</category>
     <category>Entretenimiento</category>
-    <rating><value>18</value></rating>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
   <programme start="20261219221000 -0300" stop="20261219230000 -0300" channel="2804">
@@ -646896,7 +646897,7 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
   </programme>
   <programme start="20261220213200 -0300" stop="20261220232000 -0300" channel="1805">
     <title>Si yo tuviera 30</title>
-    <desc>Una impopular jovencita se convierte por arte de magia en una exitosa adulta tras haber conjurado un deseo en su fiesta.</desc>
+    <desc>Una chica pide un deseo en su decimotercer cumpleaños, y se despierta al día siguiente como una mujer de treinta años.</desc>
     <credits>
       <director>Gary Winick</director>
       <actor>Jennifer Garner</actor>
@@ -646932,8 +646933,9 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
     <category>Comedy</category>
     <category>Drama</category>
     <category>Romance</category>
+    <country>Estados Unidos</country>
     <rating><value>B</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0805_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/siyotuviera30.jpg" />
   </programme>
   <programme start="20261220232000 -0300" stop="20261221010400 -0300" channel="1805">
     <title>Matilda</title>
@@ -717973,8 +717975,21 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
   </programme>
   <programme start="20261216203000 -0300" stop="20261216220500 -0300" channel="0819">
     <title>Free Fire</title>
-    <desc>Ambientada en Boston, en 1978, dos bandas se encontrarán en un galpón abandonado, donde deberán sobrevivir a toda costa.</desc>
+    <desc>Boston, año 1978. El líder de una banda que trafica con armas está realizando una venta a un par de irlandeses en un almacén abandonado. Pero el intercambio comienza a complicarse hasta extremos insospechados y no tardará en iniciarse un largo tiroteo.</desc>
+    <credits>
+      <director>Ben Wheatley</director>
+      <actor>Cillian Murphy</actor>
+      <actor>Brie Larson</actor>
+      <actor>Armie Hammer</actor>
+      <actor>Sharlto Copley</actor>
+      <actor>Jack Reynor</actor>
+      <actor>Sam Riley</actor>
+      <actor>Michael Smiley</actor>
+      <actor>Noah Taylor</actor>
+    </credits>
+    <date>2017</date>
     <category>Action</category>
+    <country>Reino Unido</country>
     <rating><value>R</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/freefire.jpg" />
   </programme>
@@ -725138,7 +725153,7 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
   </programme>
   <programme start="20261219233000 -0300" stop="20261220012600 -0300" channel="1821">
     <title>El maestro luchador</title>
-    <desc>Scott Voss, quien alguna vez fue un luchador colegial, tiene 42 años y es maestro de biología en una escuela. Cuando los cortes amenazan con eliminar el programa musical de su escuela y a su maestro, Scott entra en acción. Él usa sus habilidades de luchador y gana dinero para el programa como luchador de artes marciales mixtas. Aunque la enfermera de la escuela cree que está loco, Scott consigue algo que nunca hubiera esperado.</desc>
+    <desc>“El Maestro Luchador” cuenta la historia de un maestro de biología que ingresa al mundo de las peleas de artes marciales mixtas para de esta forma salvar el programa de música de su escuela.</desc>
     <credits>
       <director>Frank Coraci</director>
       <actor>Kevin James</actor>
@@ -725175,8 +725190,9 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
     <category>Movie</category>
     <category>Comedy</category>
     <category>Action</category>
+    <country>Estados Unidos</country>
     <rating><value>A</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0821_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmaestroluchador.jpg" />
   </programme>
   <programme start="20261220012600 -0300" stop="20261220033000 -0300" channel="1821">
     <title>Miss Simpatía 2: Armada y fabulosa</title>
@@ -725470,7 +725486,7 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
   </programme>
   <programme start="20261220174900 -0300" stop="20261220194500 -0300" channel="1821">
     <title>El maestro luchador</title>
-    <desc>Scott Voss, quien alguna vez fue un luchador colegial, tiene 42 años y es maestro de biología en una escuela. Cuando los cortes amenazan con eliminar el programa musical de su escuela y a su maestro, Scott entra en acción. Él usa sus habilidades de luchador y gana dinero para el programa como luchador de artes marciales mixtas. Aunque la enfermera de la escuela cree que está loco, Scott consigue algo que nunca hubiera esperado.</desc>
+    <desc>“El Maestro Luchador” cuenta la historia de un maestro de biología que ingresa al mundo de las peleas de artes marciales mixtas para de esta forma salvar el programa de música de su escuela.</desc>
     <credits>
       <director>Frank Coraci</director>
       <actor>Kevin James</actor>
@@ -725507,8 +725523,9 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
     <category>Movie</category>
     <category>Comedy</category>
     <category>Action</category>
+    <country>Estados Unidos</country>
     <rating><value>A</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0821_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmaestroluchador.jpg" />
   </programme>
   <programme start="20261220194500 -0300" stop="20261220213000 -0300" channel="1821">
     <title>Una entrevista con Dios</title>
@@ -732526,7 +732543,7 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
   </programme>
   <programme start="20261219205200 -0300" stop="20261219224200 -0300" channel="1823">
     <title>El redentor</title>
-    <desc>El Redentor (1959) forma parte de una trilogía de películas dirigidas por Joseph Breen y producidas por el Padre Patrick Peyton. La trilogía trata sobre los misterios del rosario, Gozosos, Dolorosos y Gloriosos (posteriormente el Papa Juan Pablo II agregó los misterios Luminosos).  Las tres películas son El Salvador, El Redentor, El Maestro, todas filmadas en 1959.  El Redentor tiene segmentos de 20 minutos actuados sobre cada uno de los Misterios Dolorosos.</desc>
+    <desc>Joey Jones es un ex soldado de las Fuerzas Especiales, vagabundo y atormentado por un trágico pasado. Harto de las injusticias que ve constantemente a su alrededor, los acontecimientos le llevan a convertirle en un “ángel vengador”. Pronto verá como su pasado se mezcla con su turbio presente y cómo sus intentos de forjar una nueva vida comienzan a desmontarse.</desc>
     <credits>
       <director>Steven Knight</director>
       <actor>Jason Statham</actor>
@@ -732553,9 +732570,9 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
     <category>Thriller</category>
     <category>Action</category>
     <category>Crime drama</category>
-    <country>EE. UU</country>
+    <country>Estados Unidos</country>
     <rating><value>C</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0823_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elredentor.jpg" />
   </programme>
   <programme start="20261219224200 -0300" stop="20261220004700 -0300" channel="1823">
     <title>Guerra Mundial Z</title>
@@ -967653,9 +967670,22 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261220004700 -0300" stop="20261220024300 -0300" channel="0988">
     <title>Ojos de serpiente</title>
-    <desc>Ricky Santoro es un turbio agente de policía de Atlantic City que, en la noche en que se disputa el combate de boxeo por el campeonato del mundo de los pesos pesados, debe evitar el asesinato del Secretario de Defensa de los Estados Unidos. Tiene la misión de ayudar a su amigo...</desc>
+    <desc>Ricky Santoro es un turbio agente de policía de Atlantic City que, en la noche en que se disputa el combate de boxeo por el campeonato del mundo de los pesos pesados, debe evitar el asesinato del Secretario de Defensa de los Estados Unidos. Tiene la misión de ayudar a su amigo Kevin Dunne, comandante de la Marina. Pronto descubrirá una conspiración en la que está implicada una extraña mujer de traje blanco</desc>
+    <credits>
+      <director>Brian De Palma</director>
+      <actor>Nicolas Cage</actor>
+      <actor>Gary Sinise</actor>
+      <actor>Carla Gugino</actor>
+      <actor>John Heard</actor>
+      <actor>Stan Shaw</actor>
+      <actor>Kevin Dunn</actor>
+      <actor>Michael Rispoli</actor>
+      <actor>Joel Fabiani</actor>
+    </credits>
+    <date>1998</date>
     <category>Crimen</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0988_fallback.jpg" />
+    <country>Estados Unidos</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ojosdeserpiente.jpg" />
   </programme>
   <programme start="20261220024300 -0300" stop="20261220043000 -0300" channel="0988">
     <title>Obsesión mortal</title>
@@ -1047201,7 +1047231,32 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261214013000 -0300" stop="20261214080000 -0300" channel="co0006">
+  <programme start="20261214013000 -0300" stop="20261214020000 -0300" channel="co0006">
+    <title>Cierre de transmisiones</title>
+    <desc>El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.</desc>
+    <date>2005</date>
+    <category>Especial</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg" />
+  </programme>
+  <programme start="20261214020000 -0300" stop="20261214030000 -0300" channel="co0006">
+    <title>Nocturnos</title>
+    <desc>Se abordan problemáticas sociales y personales en torno a la salud mental. Un espacio de escucha y acompañamiento, con la participación de psicólogos y expertos.</desc>
+    <date>2024</date>
+    <category>Salud</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261214030000 -0300" stop="20261214040000 -0300" channel="co0006">
+    <title>Tener la razón no es suficiente</title>
+    <desc>Un programa donde el diálogo cobra vida y muestra que en el juego de las ideas, tener razón no es lo más importante.</desc>
+    <date>2024</date>
+    <category>Entretenimiento</category>
+    <category>Talk Show</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261214040000 -0300" stop="20261214043000 -0300" channel="co0006">
     <title>Teleantioquia Noticias</title>
     <desc>En su nueva etapa, Teleantioquia Noticias presenta información de una manera más profunda, más análisis, más contexto e investigación, y mayor participación noticiosa desde las regiones.</desc>
     <credits>
@@ -1047210,6 +1047265,60 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <date>2002</date>
     <category>Reportaje</category>
     <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261214043000 -0300" stop="20261214050000 -0300" channel="co0006">
+    <title>No es cuento</title>
+    <desc>Espacio de entrevistas para conocer las historias y testimonios de distintas figuras.</desc>
+    <date>2024</date>
+    <category>Entrevista</category>
+    <category>Talk Show</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261214050000 -0300" stop="20261214053000 -0300" channel="co0006">
+    <title>Cazador de cascadas</title>
+    <desc>Una aventura por el departamento de Antioquia para conocer el esplendor oculto en sus cavernas, parajes y arboledas espesas.</desc>
+    <date>2022</date>
+    <category>Otros</category>
+    <category>Viajes</category>
+    <category>Aventura</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261214053000 -0300" stop="20261214060000 -0300" channel="co0006">
+    <title>Ladran, Sancho</title>
+    <desc>Los divertidos sueños de Fede Rivera.</desc>
+    <date>2024</date>
+    <category>Comedia</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261214060000 -0300" stop="20261214063000 -0300" channel="co0006">
+    <title>La sartén por el mango</title>
+    <desc>Un grupo de expertos enseñan diferentes técnicas, recetas, consejos prácticos, guías de compras, aportes nutricionales y curiosidades de la cocina.</desc>
+    <date>2011</date>
+    <category>Gastronomía</category>
+    <category>Salud</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261214063000 -0300" stop="20261214070000 -0300" channel="co0006">
+    <title>Doc, una consultica</title>
+    <desc>Se repasan algunas afecciones de salud y se dan consejos para mejorar la calidad de vida.</desc>
+    <date>2024</date>
+    <category>Salud</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261214070000 -0300" stop="20261214080000 -0300" channel="co0006">
+    <title>Lo que no dijimos</title>
+    <desc>Un video pódcast sobre salud mental que propone abrir un espacio íntimo y honesto para conversar sobre esos temas de los que muchas veces no se habla.</desc>
+    <date>2025</date>
+    <category>Salud</category>
+    <category>Entrevista</category>
+    <category>Talk Show</category>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261214080000 -0300" stop="20261214100000 -0300" channel="co0006">
@@ -1047221,12 +1047330,11 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261214100000 -0300" stop="20261214110000 -0300" channel="co0006">
-    <title>Lo que no dijimos</title>
-    <desc>Un video pódcast sobre salud mental que propone abrir un espacio íntimo y honesto para conversar sobre esos temas de los que muchas veces no se habla.</desc>
-    <date>2025</date>
-    <category>Salud</category>
-    <category>Entrevista</category>
-    <category>Talk Show</category>
+    <title>Ruta por Colombia</title>
+    <desc>40 viajeros emprenderán un increíble viaje a través de los distintos paisajes y culturas de Colombia.</desc>
+    <date>2022</date>
+    <category>Reality</category>
+    <category>Viajes</category>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
@@ -1047242,33 +1047350,39 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261214130000 -0300" stop="20261214140000 -0300" channel="co0006">
-    <title>Ciudadanos inteligentes</title>
-    <desc>Una visión crítica sobre el impacto de tecnologías emergentes. Cómo la adopción de nuevas tecnologías está transformando nuestras vidas. Cómo la inteligencia artificial, ciberseguridad, redes neuronales y robótica están redefiniendo la sociedad.</desc>
-    <date>2025</date>
-    <category>Tecnología</category>
+  <programme start="20261214130000 -0300" stop="20261214133000 -0300" channel="co0006">
+    <title>La Dra. Lau Vet, dejando huella</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Mascotas</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261214133000 -0300" stop="20261214140000 -0300" channel="co0006">
+    <title>Rutas, llamado a la aventura</title>
+    <desc>Un programa donde cuatro creadores de contenido digital recorren los municipios de Antioquia en busca de aventuras e inmersión profunda en la cultura.</desc>
+    <date>2026</date>
+    <category>Al aire libre</category>
+    <category>Acción</category>
+    <category>Viajes</category>
+    <category>Aventura</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261214140000 -0300" stop="20261214143000 -0300" channel="co0006">
-    <title>Clave de retiro</title>
-    <desc>Entrevistas con abogados y expertos en temas de pensiones, que informan a la comunidad sobre sus derechos y deberes en torno a su retiro.</desc>
-    <date>2025</date>
-    <category>Entrevista</category>
-    <category>Talk Show</category>
+    <title>Caminos que conectan</title>
+    <desc>Espacio para recorrer las regiones de Colombia, conocer a sus protagonistas y compartir las historias, experiencias y proyectos que nacen alrededor de las concesiones.</desc>
+    <date>2026</date>
+    <category>Entretenimiento</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261214143000 -0300" stop="20261214150000 -0300" channel="co0006">
-    <title>Investigaciones Teleantioquia</title>
-    <desc>Un espacio que explora a profundidad temas de impacto social, político, económico, ambiental o cultural a nivel regional, nacional o internacional.</desc>
+    <title>La canasta: Saber y sabor</title>
+    <desc>Viaje lleno de historias maravillosas, mucha tradición y sazón a través de diferentes plazas y mercados en la región de Antioquia, Colombia.</desc>
     <date>2024</date>
-    <category>Entrevista</category>
-    <category>Relaciones Públicas</category>
-    <category>Política</category>
-    <category>Talk Show</category>
-    <category>Social</category>
-    <category>Empresarial</category>
+    <category>Gastronomía</category>
+    <category>Viajes</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
@@ -1047294,20 +1047408,23 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261214173000 -0300" stop="20261214180000 -0300" channel="co0006">
-    <title>Antioquia asombrosa</title>
-    <desc>Los lugares más increíbles de Antioquia, Colombia, los cuales no son muy conocidos por las personas y guardan hermosos secretos en su geografía e historia, así como también múltiples actividades por realizar.</desc>
-    <date>2017</date>
+    <title>Rutas, llamado a la aventura</title>
+    <desc>Un programa donde cuatro creadores de contenido digital recorren los municipios de Antioquia en busca de aventuras e inmersión profunda en la cultura.</desc>
+    <date>2026</date>
+    <category>Al aire libre</category>
+    <category>Acción</category>
     <category>Viajes</category>
+    <category>Aventura</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261214180000 -0300" stop="20261214183000 -0300" channel="co0006">
-    <title>Todo Deporte DW</title>
-    <desc>La cara más emocionante del deporte, entrevistas a estrellas y reportajes de todo el mundo. Cada semana se aborda una aventura deportiva que muestra cómo transforma las vidas de las personas.</desc>
+    <title>Todo deporte</title>
+    <desc>Programa de televisión dedicado a la actualidad deportiva, análisis de partidos, cobertura de disciplinas nacionales e internacionales, entrevistas y los acontecimientos más relevantes del mundo del deporte.</desc>
     <date>2020</date>
     <category>Deportes</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tododeporte.jpg" />
   </programme>
   <programme start="20261214183000 -0300" stop="20261214203000 -0300" channel="co0006">
     <title>Te hacemos la tarde</title>
@@ -1047318,12 +1047435,13 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261214203000 -0300" stop="20261214205500 -0300" channel="co0006">
-    <title>Nada que ver</title>
-    <desc>Un programa que brinda las últimas noticias del mundo del cine y la música. Además, toda la información sobre los eventos de la ciudad.</desc>
-    <date>2020</date>
+    <title>InfluenSer</title>
+    <desc>Una mirada al ser que hay detrás de los creadores de contenido.</desc>
+    <date>2024</date>
+    <category>Entretenimiento</category>
     <category>Entrevista</category>
     <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nadaquever.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261214205500 -0300" stop="20261214210000 -0300" channel="co0006">
     <title>JFK, el valor de hacerlo juntos</title>
@@ -1047354,56 +1047472,29 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261214223000 -0300" stop="20261214230000 -0300" channel="co0006">
-    <title>Rutas, llamado a la aventura</title>
-    <desc>Un programa donde cuatro creadores de contenido digital recorren los municipios de Antioquia en busca de aventuras e inmersión profunda en la cultura.</desc>
+  <programme start="20261214223000 -0300" stop="20261215000000 -0300" channel="co0006">
+    <title>Magacín navideño</title>
+    <desc>Espacio creado para celebrar las tradiciones decembrinas.</desc>
     <date>2026</date>
-    <category>Al aire libre</category>
-    <category>Acción</category>
-    <category>Viajes</category>
-    <category>Aventura</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261214230000 -0300" stop="20261214233000 -0300" channel="co0006">
-    <title>Cazador de cascadas</title>
-    <desc>Una aventura por el departamento de Antioquia para conocer el esplendor oculto en sus cavernas, parajes y arboledas espesas.</desc>
-    <date>2022</date>
-    <category>Otros</category>
-    <category>Viajes</category>
-    <category>Aventura</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261214233000 -0300" stop="20261215000000 -0300" channel="co0006">
-    <title>Rutas, llamado a la aventura</title>
-    <desc>Un programa donde cuatro creadores de contenido digital recorren los municipios de Antioquia en busca de aventuras e inmersión profunda en la cultura.</desc>
-    <date>2026</date>
-    <category>Al aire libre</category>
-    <category>Acción</category>
-    <category>Viajes</category>
-    <category>Aventura</category>
+    <category>Noticias</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261215000000 -0300" stop="20261215003000 -0300" channel="co0006">
-    <title>Una historia en bicicleta</title>
-    <desc>Dos fotógrafos aventureros viajan en bicicleta por carreteras, trochas y caminos de herradura mostrando aspectos desconocidos de pueblos remotos, personajes e historias encontrados por los nueve departamentos de Colombia.</desc>
-    <date>2013</date>
-    <category>Al aire libre</category>
-    <category>Entretenimiento</category>
-    <category>Viajes</category>
-    <category>Aventura</category>
-    <rating><value>+15</value></rating>
+    <title>Ladran, Sancho</title>
+    <desc>Los divertidos sueños de Fede Rivera.</desc>
+    <date>2024</date>
+    <category>Comedia</category>
+    <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261215003000 -0300" stop="20261215010000 -0300" channel="co0006">
-    <title>Nada personal</title>
-    <desc>Tres personas de diferentes grupos poblacionales se encuentran alrededor de una mesa. Sobre la mesa hay un par de dados y un juego de cartas. Los participantes lanzan los dados, y el que saque menor puntaje responde a las preguntas en las cartas.</desc>
-    <date>2023</date>
-    <category>Entretenimiento</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nadapersonal.jpg" />
+    <title>Antioquia asombrosa</title>
+    <desc>Los lugares más increíbles de Antioquia, Colombia, los cuales no son muy conocidos por las personas y guardan hermosos secretos en su geografía e historia, así como también múltiples actividades por realizar.</desc>
+    <date>2017</date>
+    <category>Viajes</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261215010000 -0300" stop="20261215020000 -0300" channel="co0006">
     <title>Teleantioquia Noticias</title>
@@ -1047489,87 +1047580,76 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261215080000 -0300" stop="20261215091500 -0300" channel="co0006">
-    <title>Consejo de redacción</title>
-    <desc>Espacio dedicado a las noticias de Antioquia, que tiene como objetivo informar a todos los sectores de la sociedad sobre los acontecimientos de la región, promover la investigación y reflexión de la ciudadanía como veedores de la función pública.</desc>
-    <date>2017</date>
-    <category>Entretenimiento</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261215091500 -0300" stop="20261215092000 -0300" channel="co0006">
-    <title>Corantioquia</title>
-    <desc>Una entidad corporativa con ochenta municipios cuyos territorios se localizan en las vertientes y tierras tributarias del Cauca antioqueño y la cuenca del Río Medellín, Porce, Nechí, así como parte del Magdalena antioqueño.</desc>
-    <date>2013</date>
-    <category>Noticias</category>
-    <category>Navidad</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261215092000 -0300" stop="20261215100000 -0300" channel="co0006">
-    <title>Consejo de redacción</title>
-    <desc>Espacio dedicado a las noticias de Antioquia, que tiene como objetivo informar a todos los sectores de la sociedad sobre los acontecimientos de la región, promover la investigación y reflexión de la ciudadanía como veedores de la función pública.</desc>
-    <date>2017</date>
-    <category>Entretenimiento</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261215100000 -0300" stop="20261215100500 -0300" channel="co0006">
-    <title>JFK, el valor de hacerlo juntos</title>
-    <desc>Un espacio con los temas financieros más relevantes para las personas.</desc>
+  <programme start="20261215080000 -0300" stop="20261215083000 -0300" channel="co0006">
+    <title>Zooñadores</title>
+    <desc>En la ciudad más importante del reino animal, diferentes especies viven en una sociedad consumista y acelerada, donde cada uno busca lograr la distinción.</desc>
     <date>2021</date>
-    <category>Noticias</category>
-    <category>Empresarial</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261215100500 -0300" stop="20261215110000 -0300" channel="co0006">
-    <title>Lo que no dijimos</title>
-    <desc>Un video pódcast sobre salud mental que propone abrir un espacio íntimo y honesto para conversar sobre esos temas de los que muchas veces no se habla.</desc>
-    <date>2025</date>
-    <category>Salud</category>
-    <category>Entrevista</category>
-    <category>Talk Show</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261215110000 -0300" stop="20261215130000 -0300" channel="co0006">
-    <title>Mañanas en casa</title>
-    <desc>Magacín diario con un variado contenido dirigido a brindar diversión a las amas de casa y la familia, con información útil y amena para todos los públicos.</desc>
-    <date>2024</date>
     <category>Entretenimiento</category>
-    <category>Actualidad</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261215083000 -0300" stop="20261215090000 -0300" channel="co0006">
+    <title>Burro y Cebra</title>
+    <desc>Se siguen las aventuras de un burrito imaginativo y su hermana cebra mientras promueven la seguridad vial, buenos hábitos y competencias ciudadanas positivas.</desc>
+    <date>2024</date>
+    <category>Educativo</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261215090000 -0300" stop="20261215101500 -0300" channel="co0006">
+    <title>Cata mestiza</title>
+    <desc>Cata, una niña de diez años, emprende junto a sus amigos una misión para cumplir la última voluntad de su abuelo.</desc>
+    <date>2019</date>
+    <category>Aventura</category>
+    <category>Entretenimiento</category>
+    <category>Niños</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261215101500 -0300" stop="20261215110000 -0300" channel="co0006">
+    <title>Zooñadores</title>
+    <desc>En la ciudad más importante del reino animal, diferentes especies viven en una sociedad consumista y acelerada, donde cada uno busca lograr la distinción.</desc>
+    <date>2021</date>
+    <category>Entretenimiento</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261215110000 -0300" stop="20261215113000 -0300" channel="co0006">
+    <title>Resolvámoslo</title>
+    <desc>Una serie que fomenta el diálogo intercultural y el entendimiento mutuo, abordando temas importantes como el maltrato animal, la contaminación auditiva, el bullying y la equidad de género.</desc>
+    <date>2025</date>
+    <category>Otros</category>
     <category>Relaciones Públicas</category>
-    <category>Reportaje</category>
     <category>Social</category>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261215130000 -0300" stop="20261215133000 -0300" channel="co0006">
-    <title>Parques Naturales</title>
-    <desc>El programa explica y presenta los diferentes parques naturales a través de Colombia, áreas de incalculable belleza que debido a su diversidad natural tienen la necesidad de ser conservadas y protegidas.</desc>
-    <date>2002</date>
-    <category>Otros</category>
+  <programme start="20261215113000 -0300" stop="20261215120000 -0300" channel="co0006">
+    <title>Creativadores</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Educativo</category>
+    <category>Niños</category>
+    <category>Talk Show</category>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261215133000 -0300" stop="20261215140000 -0300" channel="co0006">
-    <title>No me etiquetes</title>
-    <desc>Las nuevas generaciones están llamadas a romper los estereotipos de género. Niñas y niños de Bogotá han decidido enfrentar dichas estructuras para desarrollar sus intereses, talentos, emociones, formas de pensar y de actuar con libertad y autonomía.</desc>
-    <date>2023</date>
-    <category>Otros</category>
+  <programme start="20261215120000 -0300" stop="20261215140000 -0300" channel="co0006">
+    <title>Rodando: Festival de cine Santa Fe de Antioquia</title>
+    <desc>Evento cultural que transforma el pueblo colonial en un escenario cinematográfico, destacando el cine colombiano y ofreciendo proyecciones, talleres y encuentros bajo las estrellas.</desc>
+    <date>2013</date>
+    <category>Entretenimiento</category>
     <category>Relaciones Públicas</category>
     <category>Social</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261215140000 -0300" stop="20261215143000 -0300" channel="co0006">
-    <title>Inversas</title>
-    <desc>Un proyecto que da visibilidad a científicas, artistas, líderes comunitarias, deportistas y mujeres cuyas extraordinarias historias han transformado la sociedad. Todas ellas tienen algo en común: no siguieron el camino esperado, lo reinventaron.</desc>
-    <date>2025</date>
-    <category>Noticias</category>
-    <category>Biográfica</category>
-    <rating><value>+15</value></rating>
+    <title>Italiana Magazine</title>
+    <desc>Arte, diseño, arquitectura, gastronomía, cultura. Estas son las tendencias de Italiana Magazine, que toma una pequeña pista de la EXPO para explotar todo lo que Italia ofrece.</desc>
+    <date>2015</date>
+    <category>Actualidad</category>
+    <category>Reportaje</category>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261215143000 -0300" stop="20261215150000 -0300" channel="co0006">
@@ -1047580,42 +1047660,60 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261215150000 -0300" stop="20261215160000 -0300" channel="co0006">
-    <title>Teleantioquia Noticias</title>
-    <desc>En su nueva etapa, Teleantioquia Noticias presenta información de una manera más profunda, más análisis, más contexto e investigación, y mayor participación noticiosa desde las regiones.</desc>
+  <programme start="20261215150000 -0300" stop="20261215151500 -0300" channel="co0006">
+    <title>Teleantioquia noticias de la 1:00 PM</title>
+    <desc>Las noticias más importantes del día, proporcionadas por el equipo periodístico más capacitado.</desc>
     <credits>
-      <director>Jorge González</director>
+      <actor>Luis Horacio Escobar</actor>
+      <actor>Felipe Aramburo</actor>
+      <actor>Isabel Echeverrí</actor>
     </credits>
-    <date>2002</date>
+    <date>2023</date>
     <category>Reportaje</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261215160000 -0300" stop="20261215173000 -0300" channel="co0006">
-    <title>Las tres gracias</title>
-    <desc>Programa de variedades orientado para todo público en donde se trata temas del hogar y mucho más.</desc>
-    <date>2006</date>
+  <programme start="20261215151500 -0300" stop="20261215161500 -0300" channel="co0006">
+    <title>Maribel</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261215161500 -0300" stop="20261215163000 -0300" channel="co0006">
+    <title>Aqua</title>
+    <desc>Se habla de la importancia de los ríos y las comunidades. Se abordan temas como la deforestación, la minería, las actividades petroleras, y el vertimiento de aguas sin tratamiento de las ciudades y municipios que circundan los ríos de la región.</desc>
+    <date>2023</date>
+    <category>Otros</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261215163000 -0300" stop="20261215170000 -0300" channel="co0006">
+    <title>Así se hizo &#x27;Cosiaca&#x27;</title>
+    <desc>Un especial que muestra cómo se creó la serie de ficción «Cosiaca» y su universo transmedia, con motivo de los 40 años del canal.</desc>
+    <date>2026</date>
+    <category>Especial</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261215170000 -0300" stop="20261215180000 -0300" channel="co0006">
+    <title>Rodando: Festival de cine Santa Fe de Antioquia</title>
+    <desc>Evento cultural que transforma el pueblo colonial en un escenario cinematográfico, destacando el cine colombiano y ofreciendo proyecciones, talleres y encuentros bajo las estrellas.</desc>
+    <date>2013</date>
     <category>Entretenimiento</category>
-    <category>Actualidad</category>
-    <category>Reportaje</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261215173000 -0300" stop="20261215180000 -0300" channel="co0006">
-    <title>El Guardián De La Salud</title>
-    <desc>Especialistas de la salud nos enseñan en torno a patologías generales y cómo, a través de los alimentos naturales, prever y tener mayor bienestar.</desc>
-    <date>2021</date>
-    <category>Salud</category>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261215180000 -0300" stop="20261215183000 -0300" channel="co0006">
-    <title>RPM</title>
-    <desc>Programa sobre el automóvil y la movilidad.</desc>
-    <date>2020</date>
-    <category>Series</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rpm.jpg" />
+    <title>Así se hizo &#x27;Cosiaca&#x27;</title>
+    <desc>Un especial que muestra cómo se creó la serie de ficción «Cosiaca» y su universo transmedia, con motivo de los 40 años del canal.</desc>
+    <date>2026</date>
+    <category>Especial</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261215183000 -0300" stop="20261215203000 -0300" channel="co0006">
     <title>Te hacemos la tarde</title>
@@ -1047625,24 +1047723,15 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261215203000 -0300" stop="20261215205500 -0300" channel="co0006">
-    <title>Nada que ver</title>
-    <desc>Un programa que brinda las últimas noticias del mundo del cine y la música. Además, toda la información sobre los eventos de la ciudad.</desc>
-    <date>2020</date>
-    <category>Entrevista</category>
+  <programme start="20261215203000 -0300" stop="20261215210000 -0300" channel="co0006">
+    <title>Así se hizo &#x27;Cosiaca&#x27;</title>
+    <desc>Un especial que muestra cómo se creó la serie de ficción «Cosiaca» y su universo transmedia, con motivo de los 40 años del canal.</desc>
+    <date>2026</date>
+    <category>Especial</category>
     <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nadaquever.jpg" />
-  </programme>
-  <programme start="20261215205500 -0300" stop="20261215210000 -0300" channel="co0006">
-    <title>JFK, el valor de hacerlo juntos</title>
-    <desc>Un espacio con los temas financieros más relevantes para las personas.</desc>
-    <date>2021</date>
-    <category>Noticias</category>
-    <category>Empresarial</category>
-    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261215210000 -0300" stop="20261215214500 -0300" channel="co0006">
+  <programme start="20261215210000 -0300" stop="20261215213000 -0300" channel="co0006">
     <title>Teleantioquia Noticias</title>
     <desc>En su nueva etapa, Teleantioquia Noticias presenta información de una manera más profunda, más análisis, más contexto e investigación, y mayor participación noticiosa desde las regiones.</desc>
     <credits>
@@ -1047653,75 +1047742,42 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261215214500 -0300" stop="20261215220000 -0300" channel="co0006">
-    <title>Teleantioquia Deportes</title>
-    <desc>La información más completa, eventos y los últimos acontecimientos sobre los deportes nacionales e internacionales son presentados por un equipo periodístico audaz y profesional.</desc>
+  <programme start="20261215213000 -0300" stop="20261215233000 -0300" channel="co0006">
+    <title>Rodando: Festival de cine Santa Fe de Antioquia</title>
+    <desc>Evento cultural que transforma el pueblo colonial en un escenario cinematográfico, destacando el cine colombiano y ofreciendo proyecciones, talleres y encuentros bajo las estrellas.</desc>
     <date>2013</date>
-    <category>Deportes</category>
-    <category>Acción</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261215220000 -0300" stop="20261215223000 -0300" channel="co0006">
-    <title>La Dra. Lau Vet, dejando huella</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2026</date>
-    <category>Mascotas</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261215223000 -0300" stop="20261215233000 -0300" channel="co0006">
-    <title>La doctora Sara</title>
-    <desc>Se visitan granjas y otros fascinantes lugares para aprender acerca del cuidado de los animales y seguir promoviendo su bienestar.</desc>
-    <date>2024</date>
-    <category>Mascotas</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261215233000 -0300" stop="20261216000000 -0300" channel="co0006">
-    <title>La Dra. Lau Vet, dejando huella</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2026</date>
-    <category>Mascotas</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261216000000 -0300" stop="20261216003000 -0300" channel="co0006">
-    <title>Una historia en bicicleta</title>
-    <desc>Dos fotógrafos aventureros viajan en bicicleta por carreteras, trochas y caminos de herradura mostrando aspectos desconocidos de pueblos remotos, personajes e historias encontrados por los nueve departamentos de Colombia.</desc>
-    <date>2013</date>
-    <category>Al aire libre</category>
     <category>Entretenimiento</category>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261215233000 -0300" stop="20261216010000 -0300" channel="co0006">
+    <title>Rendición de Cuentas Gobernación de Antioquia</title>
+    <desc>La rendición de cuentas de la Gobernación de Antioquia, al servicio de toda la comunidad, para repasar la forma en que la administración departamental y la local invirtieron los recursos asignados en sus respectivas gestiones.</desc>
+    <date>2019</date>
+    <category>Política</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261216010000 -0300" stop="20261216013000 -0300" channel="co0006">
+    <title>Teleantioquia Noticias</title>
+    <desc>En su nueva etapa, Teleantioquia Noticias presenta información de una manera más profunda, más análisis, más contexto e investigación, y mayor participación noticiosa desde las regiones.</desc>
+    <credits>
+      <director>Jorge González</director>
+    </credits>
+    <date>2002</date>
+    <category>Reportaje</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261216013000 -0300" stop="20261216020000 -0300" channel="co0006">
+    <title>Cazador de cascadas</title>
+    <desc>Una aventura por el departamento de Antioquia para conocer el esplendor oculto en sus cavernas, parajes y arboledas espesas.</desc>
+    <date>2022</date>
+    <category>Otros</category>
     <category>Viajes</category>
     <category>Aventura</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261216003000 -0300" stop="20261216010000 -0300" channel="co0006">
-    <title>Nada personal</title>
-    <desc>Tres personas de diferentes grupos poblacionales se encuentran alrededor de una mesa. Sobre la mesa hay un par de dados y un juego de cartas. Los participantes lanzan los dados, y el que saque menor puntaje responde a las preguntas en las cartas.</desc>
-    <date>2023</date>
-    <category>Entretenimiento</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nadapersonal.jpg" />
-  </programme>
-  <programme start="20261216010000 -0300" stop="20261216010500 -0300" channel="co0006">
-    <title>JFK, el valor de hacerlo juntos</title>
-    <desc>Un espacio con los temas financieros más relevantes para las personas.</desc>
-    <date>2021</date>
-    <category>Noticias</category>
-    <category>Empresarial</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261216010500 -0300" stop="20261216020000 -0300" channel="co0006">
-    <title>Teleantioquia Noticias</title>
-    <desc>En su nueva etapa, Teleantioquia Noticias presenta información de una manera más profunda, más análisis, más contexto e investigación, y mayor participación noticiosa desde las regiones.</desc>
-    <credits>
-      <director>Jorge González</director>
-    </credits>
-    <date>2002</date>
-    <category>Reportaje</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
@@ -1047742,7 +1047798,7 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261216040000 -0300" stop="20261216050000 -0300" channel="co0006">
+  <programme start="20261216040000 -0300" stop="20261216043000 -0300" channel="co0006">
     <title>Teleantioquia Noticias</title>
     <desc>En su nueva etapa, Teleantioquia Noticias presenta información de una manera más profunda, más análisis, más contexto e investigación, y mayor participación noticiosa desde las regiones.</desc>
     <credits>
@@ -1047750,6 +1047806,15 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     </credits>
     <date>2002</date>
     <category>Reportaje</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261216043000 -0300" stop="20261216050000 -0300" channel="co0006">
+    <title>No es cuento</title>
+    <desc>Espacio de entrevistas para conocer las historias y testimonios de distintas figuras.</desc>
+    <date>2024</date>
+    <category>Entrevista</category>
+    <category>Talk Show</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
@@ -1047798,7 +1047863,7 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261216080000 -0300" stop="20261216091500 -0300" channel="co0006">
+  <programme start="20261216080000 -0300" stop="20261216100000 -0300" channel="co0006">
     <title>Consejo de redacción</title>
     <desc>Espacio dedicado a las noticias de Antioquia, que tiene como objetivo informar a todos los sectores de la sociedad sobre los acontecimientos de la región, promover la investigación y reflexión de la ciudadanía como veedores de la función pública.</desc>
     <date>2017</date>
@@ -1047806,29 +1047871,20 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261216091500 -0300" stop="20261216092000 -0300" channel="co0006">
-    <title>Viva mi casa</title>
-    <desc>El sector de la construcción de Antioquia se articula al programa &#x27;Viva mi casa&#x27;, para aportar un grano de arena a la Gobernación y el IDEA.</desc>
-    <date>2024</date>
-    <category>Entretenimiento</category>
+  <programme start="20261216100000 -0300" stop="20261216100500 -0300" channel="co0006">
+    <title>Camino al suroeste</title>
+    <desc>Espacio dedicado a los avances en la estructura vial de la región del Suroeste del Departamento.</desc>
+    <date>2018</date>
+    <category>Reportaje</category>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261216092000 -0300" stop="20261216100000 -0300" channel="co0006">
-    <title>Consejo de redacción</title>
-    <desc>Espacio dedicado a las noticias de Antioquia, que tiene como objetivo informar a todos los sectores de la sociedad sobre los acontecimientos de la región, promover la investigación y reflexión de la ciudadanía como veedores de la función pública.</desc>
-    <date>2017</date>
-    <category>Entretenimiento</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261216100000 -0300" stop="20261216110000 -0300" channel="co0006">
-    <title>Lo que no dijimos</title>
-    <desc>Un video pódcast sobre salud mental que propone abrir un espacio íntimo y honesto para conversar sobre esos temas de los que muchas veces no se habla.</desc>
-    <date>2025</date>
-    <category>Salud</category>
-    <category>Entrevista</category>
-    <category>Talk Show</category>
+  <programme start="20261216100500 -0300" stop="20261216110000 -0300" channel="co0006">
+    <title>Ruta por Colombia</title>
+    <desc>40 viajeros emprenderán un increíble viaje a través de los distintos paisajes y culturas de Colombia.</desc>
+    <date>2022</date>
+    <category>Reality</category>
+    <category>Viajes</category>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
@@ -1047845,24 +1047901,6 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261216130000 -0300" stop="20261216133000 -0300" channel="co0006">
-    <title>Parques Naturales</title>
-    <desc>El programa explica y presenta los diferentes parques naturales a través de Colombia, áreas de incalculable belleza que debido a su diversidad natural tienen la necesidad de ser conservadas y protegidas.</desc>
-    <date>2002</date>
-    <category>Otros</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261216133000 -0300" stop="20261216140000 -0300" channel="co0006">
-    <title>No me etiquetes</title>
-    <desc>Las nuevas generaciones están llamadas a romper los estereotipos de género. Niñas y niños de Bogotá han decidido enfrentar dichas estructuras para desarrollar sus intereses, talentos, emociones, formas de pensar y de actuar con libertad y autonomía.</desc>
-    <date>2023</date>
-    <category>Otros</category>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261216140000 -0300" stop="20261216143000 -0300" channel="co0006">
     <title>La Dra. Lau Vet, dejando huella</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <date>2026</date>
@@ -1047870,12 +1047908,32 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261216143000 -0300" stop="20261216150000 -0300" channel="co0006">
-    <title>InfluenSer</title>
-    <desc>Una mirada al ser que hay detrás de los creadores de contenido.</desc>
-    <date>2024</date>
-    <category>Entretenimiento</category>
+  <programme start="20261216133000 -0300" stop="20261216140000 -0300" channel="co0006">
+    <title>Rutas, llamado a la aventura</title>
+    <desc>Un programa donde cuatro creadores de contenido digital recorren los municipios de Antioquia en busca de aventuras e inmersión profunda en la cultura.</desc>
+    <date>2026</date>
+    <category>Al aire libre</category>
+    <category>Acción</category>
+    <category>Viajes</category>
+    <category>Aventura</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261216140000 -0300" stop="20261216143000 -0300" channel="co0006">
+    <title>Clave de retiro</title>
+    <desc>Entrevistas con abogados y expertos en temas de pensiones, que informan a la comunidad sobre sus derechos y deberes en torno a su retiro.</desc>
+    <date>2025</date>
     <category>Entrevista</category>
+    <category>Talk Show</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261216143000 -0300" stop="20261216150000 -0300" channel="co0006">
+    <title>La canasta: Saber y sabor</title>
+    <desc>Viaje lleno de historias maravillosas, mucha tradición y sazón a través de diferentes plazas y mercados en la región de Antioquia, Colombia.</desc>
+    <date>2024</date>
+    <category>Gastronomía</category>
+    <category>Viajes</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
@@ -1047909,11 +1047967,12 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261216173000 -0300" stop="20261216180000 -0300" channel="co0006">
-    <title>El Guardián De La Salud</title>
-    <desc>Especialistas de la salud nos enseñan en torno a patologías generales y cómo, a través de los alimentos naturales, prever y tener mayor bienestar.</desc>
-    <date>2021</date>
-    <category>Salud</category>
-    <rating><value>+15</value></rating>
+    <title>Italiana Magazine</title>
+    <desc>Arte, diseño, arquitectura, gastronomía, cultura. Estas son las tendencias de Italiana Magazine, que toma una pequeña pista de la EXPO para explotar todo lo que Italia ofrece.</desc>
+    <date>2015</date>
+    <category>Actualidad</category>
+    <category>Reportaje</category>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261216180000 -0300" stop="20261216183000 -0300" channel="co0006">
@@ -1047924,21 +1047983,22 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ecolatinoamerica.jpg" />
   </programme>
-  <programme start="20261216183000 -0300" stop="20261216203000 -0300" channel="co0006">
-    <title>Te hacemos la tarde</title>
-    <desc>Es un espacio de radio en televisión, dirigido a la familia, principalmente a hombres y mujeres jóvenes mayores de 18 años que se propone llevar a la pantalla la dinámica que se vive dentro de un programa de radio.</desc>
-    <date>2024</date>
-    <category>Noticias</category>
+  <programme start="20261216183000 -0300" stop="20261216190000 -0300" channel="co0006">
+    <title>Antioquia asombrosa</title>
+    <desc>Los lugares más increíbles de Antioquia, Colombia, los cuales no son muy conocidos por las personas y guardan hermosos secretos en su geografía e historia, así como también múltiples actividades por realizar.</desc>
+    <date>2017</date>
+    <category>Viajes</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261216203000 -0300" stop="20261216205500 -0300" channel="co0006">
-    <title>Nada que ver</title>
-    <desc>Un programa que brinda las últimas noticias del mundo del cine y la música. Además, toda la información sobre los eventos de la ciudad.</desc>
-    <date>2020</date>
-    <category>Entrevista</category>
+  <programme start="20261216190000 -0300" stop="20261216205500 -0300" channel="co0006">
+    <title>Rendición de Cuentas</title>
+    <desc>Balance de la gestión realizada por la administración departamental durante los primeros seis meses.</desc>
+    <date>2010</date>
+    <category>Política</category>
+    <category>Talk Show</category>
     <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nadaquever.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261216205500 -0300" stop="20261216210000 -0300" channel="co0006">
     <title>JFK, el valor de hacerlo juntos</title>
@@ -1047969,50 +1048029,34 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261216220000 -0300" stop="20261216223000 -0300" channel="co0006">
-    <title>Tener la razón no es suficiente</title>
-    <desc>Un programa donde el diálogo cobra vida y muestra que en el juego de las ideas, tener razón no es lo más importante.</desc>
-    <date>2024</date>
-    <category>Entretenimiento</category>
-    <category>Talk Show</category>
+  <programme start="20261216220000 -0300" stop="20261217000000 -0300" channel="co0006">
+    <title>Navidad en modo antioqueño</title>
+    <desc>Magacín televisivo diseñado para acompañar a las familias durante el inicio de la temporada decembrina, celebrando las costumbres, el humor y la cultura navideña propia de Antioquia.</desc>
+    <date>2026</date>
+    <category>Festividades</category>
+    <category>Actualidad</category>
+    <category>Reportaje</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261216223000 -0300" stop="20261216230000 -0300" channel="co0006">
-    <title>Especiales Teleantioquia</title>
-    <desc>Presentación de diferentes temas de interés social, nacional e internacional, cultura, arte, ciencia, economía y política.</desc>
-    <date>2012</date>
-    <category>Entretenimiento</category>
-    <rating><value>+15</value></rating>
+  <programme start="20261217000000 -0300" stop="20261217010000 -0300" channel="co0006">
+    <title>Su majestad, la trova</title>
+    <desc>Un recorrido a través de la fascinante tradición de la trova surgida en el municipio de Caramanta ubicado en Antioquia, Colombia.</desc>
+    <date>2022</date>
+    <category>Especial</category>
+    <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261216230000 -0300" stop="20261216233000 -0300" channel="co0006">
-    <title>Cámara y Senado</title>
-    <desc>Las últimas noticias y eventos importantes del senado y la cámara, así como las decisiones tomadas en sus plenarias.</desc>
-    <date>2012</date>
-    <category>Política</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261216233000 -0300" stop="20261217003000 -0300" channel="co0006">
-    <title>Lo que no dijimos</title>
-    <desc>Un video pódcast sobre salud mental que propone abrir un espacio íntimo y honesto para conversar sobre esos temas de los que muchas veces no se habla.</desc>
-    <date>2025</date>
-    <category>Salud</category>
-    <category>Entrevista</category>
-    <category>Talk Show</category>
+  <programme start="20261217010000 -0300" stop="20261217010500 -0300" channel="co0006">
+    <title>JFK, el valor de hacerlo juntos</title>
+    <desc>Un espacio con los temas financieros más relevantes para las personas.</desc>
+    <date>2021</date>
+    <category>Noticias</category>
+    <category>Empresarial</category>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261217003000 -0300" stop="20261217010000 -0300" channel="co0006">
-    <title>Nada personal</title>
-    <desc>Tres personas de diferentes grupos poblacionales se encuentran alrededor de una mesa. Sobre la mesa hay un par de dados y un juego de cartas. Los participantes lanzan los dados, y el que saque menor puntaje responde a las preguntas en las cartas.</desc>
-    <date>2023</date>
-    <category>Entretenimiento</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nadapersonal.jpg" />
-  </programme>
-  <programme start="20261217010000 -0300" stop="20261217020000 -0300" channel="co0006">
+  <programme start="20261217010500 -0300" stop="20261217020000 -0300" channel="co0006">
     <title>Teleantioquia Noticias</title>
     <desc>En su nueva etapa, Teleantioquia Noticias presenta información de una manera más profunda, más análisis, más contexto e investigación, y mayor participación noticiosa desde las regiones.</desc>
     <credits>
@@ -1048146,11 +1048190,11 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261217100000 -0300" stop="20261217110000 -0300" channel="co0006">
-    <title>Creciendo juntas</title>
-    <desc>Un programa enfocado en inspirar a las mujeres y madres a conectar con su poder y sabiduría femenina.</desc>
+    <title>Ruta por Colombia</title>
+    <desc>40 viajeros emprenderán un increíble viaje a través de los distintos paisajes y culturas de Colombia.</desc>
     <date>2022</date>
-    <category>Otros</category>
-    <category>Talk Show</category>
+    <category>Reality</category>
+    <category>Viajes</category>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
@@ -1048167,20 +1048211,21 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261217130000 -0300" stop="20261217133000 -0300" channel="co0006">
-    <title>Parques Naturales</title>
-    <desc>El programa explica y presenta los diferentes parques naturales a través de Colombia, áreas de incalculable belleza que debido a su diversidad natural tienen la necesidad de ser conservadas y protegidas.</desc>
-    <date>2002</date>
-    <category>Otros</category>
-    <rating><value>TE</value></rating>
+    <title>La Dra. Lau Vet, dejando huella</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Mascotas</category>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261217133000 -0300" stop="20261217140000 -0300" channel="co0006">
-    <title>No me etiquetes</title>
-    <desc>Las nuevas generaciones están llamadas a romper los estereotipos de género. Niñas y niños de Bogotá han decidido enfrentar dichas estructuras para desarrollar sus intereses, talentos, emociones, formas de pensar y de actuar con libertad y autonomía.</desc>
-    <date>2023</date>
-    <category>Otros</category>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
+    <title>Rutas, llamado a la aventura</title>
+    <desc>Un programa donde cuatro creadores de contenido digital recorren los municipios de Antioquia en busca de aventuras e inmersión profunda en la cultura.</desc>
+    <date>2026</date>
+    <category>Al aire libre</category>
+    <category>Acción</category>
+    <category>Viajes</category>
+    <category>Aventura</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
@@ -1048233,11 +1048278,12 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261217173000 -0300" stop="20261217180000 -0300" channel="co0006">
-    <title>Antioquia asombrosa</title>
-    <desc>Los lugares más increíbles de Antioquia, Colombia, los cuales no son muy conocidos por las personas y guardan hermosos secretos en su geografía e historia, así como también múltiples actividades por realizar.</desc>
-    <date>2017</date>
-    <category>Viajes</category>
-    <rating><value>+15</value></rating>
+    <title>Italiana Magazine</title>
+    <desc>Arte, diseño, arquitectura, gastronomía, cultura. Estas son las tendencias de Italiana Magazine, que toma una pequeña pista de la EXPO para explotar todo lo que Italia ofrece.</desc>
+    <date>2015</date>
+    <category>Actualidad</category>
+    <category>Reportaje</category>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261217180000 -0300" stop="20261217183000 -0300" channel="co0006">
@@ -1048257,12 +1048303,13 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261217203000 -0300" stop="20261217204500 -0300" channel="co0006">
-    <title>Nada que ver</title>
-    <desc>Un programa que brinda las últimas noticias del mundo del cine y la música. Además, toda la información sobre los eventos de la ciudad.</desc>
-    <date>2020</date>
+    <title>InfluenSer</title>
+    <desc>Una mirada al ser que hay detrás de los creadores de contenido.</desc>
+    <date>2024</date>
+    <category>Entretenimiento</category>
     <category>Entrevista</category>
     <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nadaquever.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261217204500 -0300" stop="20261217205500 -0300" channel="co0006">
     <title>Tierra de campeones</title>
