@@ -571954,10 +571954,23 @@ Combinando imágenes generadas por ordenador con reconstrucciones dramáticas, e
   </programme>
   <programme start="20261214155600 -0300" stop="20261214155700 -0300" channel="0807">
     <title>Fuerte Apache</title>
-    <desc>El coronel Owen Thursday llega al desierto para hacerse cargo del Fuerte Apache, mientras comienza la guerra entre los indios y los pobladores del lugar.</desc>
+    <desc>Terminada la Guerra de Secesión (1861-1865), el general Owen Thursday, tras ser degradado, es enviado a Fort Apache en calidad de coronel para hacerse cargo del mando. El fuerte, situado en medio del desierto de Arizona, es un puesto militar fronterizo cuyos soldados están curtidos en la lucha contra los apaches mescaleros.</desc>
+    <credits>
+      <director>John Ford</director>
+      <actor>John Wayne</actor>
+      <actor>Henry Fonda</actor>
+      <actor>Shirley Temple</actor>
+      <actor>Pedro Armendáriz</actor>
+      <actor>Ward Bond</actor>
+      <actor>George O&#x27;Brien</actor>
+      <actor>Victor McLaglen</actor>
+      <actor>Anna Lee</actor>
+    </credits>
+    <date>1948</date>
     <category>Western</category>
+    <country>Estados Unidos</country>
     <rating><value>U</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0807_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fuerteapache.jpg" />
   </programme>
   <programme start="20261214155700 -0300" stop="20261214181400 -0300" channel="0807">
     <title>Fort Apache</title>
@@ -780811,7 +780824,7 @@ Tras la promoción de cinco profesionales destacadas, Vicente invita a las selec
   </programme>
   <programme start="20261221001500 -0300" stop="20261221020000 -0300" channel="0870">
     <title>Vientos de La Habana</title>
-    <desc>El inspector de policía Mario Conde conoce en una de las tantas noches cálidas de La Habana a Karina, una misteriosa mujer de la que se enamora locamente.</desc>
+    <desc>Mientras los cálidos vientos azotan las noches de La Habana, el inspector de policía Conde conoce a Karina, una enigmática mujer por la cual se siente profundamente atraído. Al mismo tiempo le asignan a un policía tan poco ortodoxo como él la investigación del asesinato de Lissette Núñez, profesora del mismo instituto preuniversitario donde el propio Conde estudió.  Conforme comienza una intensa relación con Karina, Conde va construyendo un retrato de la vida oculta de Lissette que le permita dar con el asesino y descubrir que el escenario de sus antiguos recuerdos de estudiante ha cambiado demasiado, como ha cambiado la indescifrable y contradictoria ciudad de La Habana.</desc>
     <credits>
       <director>Félix Viscarret</director>
       <actor>Jorge Perugorría</actor>
@@ -780827,8 +780840,9 @@ Tras la promoción de cinco profesionales destacadas, Vicente invita a las selec
     <category>Miniseries</category>
     <category>Crime drama</category>
     <category>Thriller</category>
+    <country>Cuba</country>
     <rating><value>TVMA</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0870_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vientosdelahabana.jpg" />
   </programme>
   <programme start="20261221020000 -0300" stop="20261221034500 -0300" channel="0870">
     <title>El Juego de la Oca</title>
