@@ -370861,13 +370861,22 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcopacolombia.jpg" />
   </programme>
-  <programme start="20261215043000 -0300" stop="20261215060000 -0300" channel="0429">
+  <programme start="20261215043000 -0300" stop="20261215053000 -0300" channel="0429">
     <title>WIN Noticias</title>
     <desc>La más completa información y todas las novedades del mundo deportivo nacional e internacional. Además, se tiene la más amplia cobertura de los deportistas colombianos en todo el mundo.</desc>
     <date>2014</date>
     <category>Reportaje</category>
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winnoticias.jpg" />
+  </programme>
+  <programme start="20261215053000 -0300" stop="20261215060000 -0300" channel="0429">
+    <title>Campañas • Once Caldas: Campeón Liga I 2003</title>
+    <sub-title>Once Caldas: Campeón Liga I 2003</sub-title>
+    <desc>Once Caldas: Campeón Liga I 2003 | El rumbo de Once Caldas a la final del Torneo Apertura 2003 de la Primera A, en el que consiguió su segundo título.</desc>
+    <date>2026</date>
+    <category>Fútbol</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/campanas.jpg" />
   </programme>
   <programme start="20261215060000 -0300" stop="20261215080000 -0300" channel="0429">
     <title>Futsal Liga de Colombia • Independiente Barranquilla Futsal vs Lyon Cali</title>
@@ -371064,23 +371073,14 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0429_fallback.jpg" />
   </programme>
-  <programme start="20261217060000 -0300" stop="20261217070000 -0300" channel="0429">
-    <title>Mesa de análisis • Liga II 2026: Final Vuelta Especiales Importantes</title>
-    <sub-title>Liga II 2026: Final Vuelta Especiales Importantes</sub-title>
-    <desc>Liga II 2026: Final Vuelta Especiales Importantes | Se analiza el encuentro final de la Liga II 2026 entre Once Caldas y América de Cali en el Estadio Palogrande de Manizales.</desc>
+  <programme start="20261217060000 -0300" stop="20261217080000 -0300" channel="0429">
+    <title>Fútbol Colombiano Primera División • Atlético Bucaramanga vs Independiente Santa Fe</title>
+    <sub-title>Atlético Bucaramanga vs. Independiente Santa Fe</sub-title>
+    <desc>Atlético Bucaramanga vs Independiente Santa Fe | Acción de la final de vuelta del Torneo Finalización 2026 de la Categoría Primera A. Atlético Bucaramanga se enfrenta a Independiente Santa Fe. Desde el estadio Américo Montanini, en Bucaramanga, Santander, Colombia.</desc>
     <date>2026</date>
-    <category>Especial</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0429_fallback.jpg" />
-  </programme>
-  <programme start="20261217070000 -0300" stop="20261217080000 -0300" channel="0429">
-    <title>Mesa de análisis • Liga II 2026: Final de vuelta</title>
-    <sub-title>Liga II 2026: Final de vuelta</sub-title>
-    <desc>Liga II 2026: Final de vuelta | Análisis y comentarios de lo ocurrido en la final de vuelta del Torneo Finalización 2026 de la Categoría Primera A entre Atlético Bucaramanga e Independiente Santa Fe.</desc>
-    <date>2026</date>
-    <category>Especial</category>
+    <category>Fútbol</category>
     <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0429_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianoprimeradivision.jpg" />
   </programme>
   <programme start="20261217080000 -0300" stop="20261217100000 -0300" channel="0429">
     <title>Planeta Fútbol</title>
@@ -371128,9 +371128,9 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolprevia.jpg" />
   </programme>
   <programme start="20261217180000 -0300" stop="20261217200000 -0300" channel="0429">
-    <title>🔴 Fútbol Copa de Portugal • U.D. Leiria vs Porto</title>
-    <sub-title>U.D. Leiria vs. Porto</sub-title>
-    <desc>En vivo ║ U.D. Leiria vs Porto | Cobertura de los octavos de final de la Copa de Portugal 2026-27. U.D. Leiria se enfrenta a Porto. Desde el estadio Dr. Magalhães Pessoa, en Leiría.</desc>
+    <title>🔴 Fútbol Copa de Portugal • Benfica vs CD Tondela</title>
+    <sub-title>Benfica vs. CD Tondela</sub-title>
+    <desc>En vivo ║ Benfica vs CD Tondela | Quinta ronda del Taca de Portugal 2026-27. En el último cara a cara, en febrero de este año, los equipos se fueron sin hacerse daño. Desde el Estádio da Luz, en Lisboa.</desc>
     <date>2026</date>
     <category>Fútbol</category>
     <rating><value>+15</value></rating>
@@ -371144,15 +371144,7 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/saquelargo.jpg" />
   </programme>
-  <programme start="20261217213000 -0300" stop="20261217220000 -0300" channel="0429">
-    <title>Sorteo Fixture Liga I 2027</title>
-    <desc>Cobertura del sorteo que determinará el fixture de la Liga Dimayor temporada 2027.</desc>
-    <date>2026</date>
-    <category>Series</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0429_fallback.jpg" />
-  </programme>
-  <programme start="20261217220000 -0300" stop="20261218000000 -0300" channel="0429">
+  <programme start="20261217213000 -0300" stop="20261217233000 -0300" channel="0429">
     <title>Fútbol Colombiano Primera División • Atlético Bucaramanga vs Independiente Santa Fe</title>
     <sub-title>Atlético Bucaramanga vs. Independiente Santa Fe</sub-title>
     <desc>Atlético Bucaramanga vs Independiente Santa Fe | Acción de la final de vuelta del Torneo Finalización 2026 de la Categoría Primera A. Atlético Bucaramanga se enfrenta a Independiente Santa Fe. Desde el estadio Américo Montanini, en Bucaramanga, Santander, Colombia.</desc>
@@ -371161,15 +371153,15 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcolombianoprimeradivision.jpg" />
   </programme>
-  <programme start="20261218000000 -0300" stop="20261218010000 -0300" channel="0429">
-    <title>WIN Noticias</title>
-    <desc>La más completa información y todas las novedades del mundo deportivo nacional e internacional. Además, se tiene la más amplia cobertura de los deportistas colombianos en todo el mundo.</desc>
+  <programme start="20261217233000 -0300" stop="20261218003000 -0300" channel="0429">
+    <title>Win Noticias Noche</title>
+    <desc>Un completo recorrido por el deporte nacional e internacional en un show dinámico e informativo, con las mejores noticias.</desc>
     <date>2014</date>
     <category>Reportaje</category>
     <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winnoticias.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winnoticiasnoche.jpg" />
   </programme>
-  <programme start="20261218010000 -0300" stop="20261218030000 -0300" channel="0429">
+  <programme start="20261218003000 -0300" stop="20261218023000 -0300" channel="0429">
     <title>El Chiringuito</title>
     <desc>Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.</desc>
     <credits>
@@ -371181,7 +371173,7 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchiringuito.jpg" />
   </programme>
-  <programme start="20261218030000 -0300" stop="20261218050000 -0300" channel="0429">
+  <programme start="20261218023000 -0300" stop="20261218043000 -0300" channel="0429">
     <title>Fútbol Copa de Portugal • Benfica vs CD Tondela</title>
     <sub-title>Benfica vs. CD Tondela</sub-title>
     <desc>Benfica vs CD Tondela | Quinta ronda del Taca de Portugal 2026-27. En el último cara a cara, en febrero de este año, los equipos se fueron sin hacerse daño. Desde el Estádio da Luz, en Lisboa.</desc>
@@ -371189,6 +371181,15 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <category>Fútbol</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0429_fallback.jpg" />
+  </programme>
+  <programme start="20261218043000 -0300" stop="20261218050000 -0300" channel="0429">
+    <title>Campañas • Once Caldas: Campeón Liga II 2010</title>
+    <sub-title>Once Caldas: Campeón Liga II 2010</sub-title>
+    <desc>Once Caldas: Campeón Liga II 2010 | El rumbo de Once Caldas a la final del Torneo Finalización 2010 de la Categoría Primera A, en el que consiguió su cuarto título.</desc>
+    <date>2026</date>
+    <category>Fútbol</category>
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/campanas.jpg" />
   </programme>
   <programme start="20261218050000 -0300" stop="20261218070000 -0300" channel="0429">
     <title>Fútbol Copa de Portugal • U.D. Leiria vs Porto</title>
@@ -371237,24 +371238,15 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0429_fallback.jpg" />
   </programme>
-  <programme start="20261218160000 -0300" stop="20261218170000 -0300" channel="0429">
-    <title>Fútbol: Previa</title>
-    <desc>Reportajes, análisis y comentarios previo al gran evento deportivo.</desc>
-    <date>2003</date>
-    <category>Fútbol</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolprevia.jpg" />
-  </programme>
-  <programme start="20261218170000 -0300" stop="20261218190000 -0300" channel="0429">
-    <title>🔴 Fútbol Copa de Francia • Stade Bordelais vs FC Lorient</title>
-    <sub-title>Stade Bordelais vs. FC Lorient</sub-title>
-    <desc>En vivo ║ Stade Bordelais vs FC Lorient | Ronda de 64 de la Copa de Francia 2026-27. Stade Bordelais enfrenta a FC Lorient. Desde el Stade Sainte-Germaine, en Bordeaux.</desc>
+  <programme start="20261218160000 -0300" stop="20261218180000 -0300" channel="0429">
+    <title>Medio tiempo</title>
+    <desc>Todo el análisis e información de la primera mitad del partido y lo que se espera en el segundo tiempo.</desc>
     <date>2026</date>
     <category>Fútbol</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0429_fallback.jpg" />
+    <rating><value>+15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mediotiempo.jpg" />
   </programme>
-  <programme start="20261218190000 -0300" stop="20261218210000 -0300" channel="0429">
+  <programme start="20261218180000 -0300" stop="20261218210000 -0300" channel="0429">
     <title>Saque largo</title>
     <desc>Una forma diferente de ver y vivir el fútbol, con debate y análisis sobre lo que pasa a nivel nacional e internacional.</desc>
     <date>2014</date>
@@ -371716,7 +371708,16 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolcopacolombia.jpg" />
   </programme>
-  <programme start="20261215023000 -0300" stop="20261215040000 -0300" channel="0430">
+  <programme start="20261215023000 -0300" stop="20261215030000 -0300" channel="0430">
+    <title>Campañas • Once Caldas: Campeón Liga I 2003</title>
+    <sub-title>Once Caldas: Campeón Liga I 2003</sub-title>
+    <desc>Once Caldas: Campeón Liga I 2003 | El rumbo de Once Caldas a la final del Torneo Apertura 2003 de la Primera A, en el que consiguió su segundo título.</desc>
+    <date>2026</date>
+    <category>Fútbol</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/campanas.jpg" />
+  </programme>
+  <programme start="20261215030000 -0300" stop="20261215040000 -0300" channel="0430">
     <title>WIN Noticias</title>
     <desc>La más completa información y todas las novedades del mundo deportivo nacional e internacional. Además, se tiene la más amplia cobertura de los deportistas colombianos en todo el mundo.</desc>
     <date>2014</date>
@@ -371802,6 +371803,14 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winnoticias.jpg" />
   </programme>
   <programme start="20261215183000 -0300" stop="20261215193000 -0300" channel="0430">
+    <title>Fútbol: Previa</title>
+    <desc>Reportajes, análisis y comentarios previo al gran evento deportivo.</desc>
+    <date>2003</date>
+    <category>Fútbol</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolprevia.jpg" />
+  </programme>
+  <programme start="20261215193000 -0300" stop="20261215203000 -0300" channel="0430">
     <title>Rueda de prensa • Liga II 2026: Final de vuelta</title>
     <sub-title>Liga II 2026: Final de vuelta</sub-title>
     <desc>Liga II 2026: Final de vuelta | Cobertura de la conferencia de prensa de lo ocurrido en la final de vuelta del Torneo Finalización 2026 de la Categoría Primera A entre Atlético Bucaramanga e Independiente Santa Fe.</desc>
@@ -371810,7 +371819,7 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0430_fallback.jpg" />
   </programme>
-  <programme start="20261215193000 -0300" stop="20261215213000 -0300" channel="0430">
+  <programme start="20261215203000 -0300" stop="20261215213000 -0300" channel="0430">
     <title>Fútbol: Previa</title>
     <desc>Reportajes, análisis y comentarios previo al gran evento deportivo.</desc>
     <date>2003</date>
@@ -372055,9 +372064,9 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolprevia.jpg" />
   </programme>
   <programme start="20261217160000 -0300" stop="20261217180000 -0300" channel="0430">
-    <title>🔴 Fútbol Copa de Portugal • Benfica vs CD Tondela</title>
-    <sub-title>Benfica vs. CD Tondela</sub-title>
-    <desc>En vivo ║ Benfica vs CD Tondela | Quinta ronda del Taca de Portugal 2026-27. En el último cara a cara, en febrero de este año, los equipos se fueron sin hacerse daño. Desde el Estádio da Luz, en Lisboa.</desc>
+    <title>🔴 Fútbol Copa de Portugal • U.D. Leiria vs Porto</title>
+    <sub-title>U.D. Leiria vs. Porto</sub-title>
+    <desc>En vivo ║ U.D. Leiria vs Porto | Cobertura de los octavos de final de la Copa de Portugal 2026-27. U.D. Leiria se enfrenta a Porto. Desde el estadio Dr. Magalhães Pessoa, en Leiría.</desc>
     <date>2026</date>
     <category>Fútbol</category>
     <rating><value>+15</value></rating>
@@ -372081,9 +372090,9 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mediotiempo.jpg" />
   </programme>
   <programme start="20261217213000 -0300" stop="20261217233000 -0300" channel="0430">
-    <title>Fútbol Copa de Portugal • U.D. Leiria vs Porto</title>
-    <sub-title>U.D. Leiria vs. Porto</sub-title>
-    <desc>U.D. Leiria vs Porto | Cobertura de los octavos de final de la Copa de Portugal 2026-27. U.D. Leiria se enfrenta a Porto. Desde el estadio Dr. Magalhães Pessoa, en Leiría.</desc>
+    <title>Fútbol Copa de Portugal • Benfica vs CD Tondela</title>
+    <sub-title>Benfica vs. CD Tondela</sub-title>
+    <desc>Benfica vs CD Tondela | Quinta ronda del Taca de Portugal 2026-27. En el último cara a cara, en febrero de este año, los equipos se fueron sin hacerse daño. Desde el Estádio da Luz, en Lisboa.</desc>
     <date>2026</date>
     <category>Fútbol</category>
     <rating><value>+15</value></rating>
@@ -372098,9 +372107,9 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/winnoticias.jpg" />
   </programme>
   <programme start="20261218003000 -0300" stop="20261218023000 -0300" channel="0430">
-    <title>Fútbol Copa de Portugal • Benfica vs CD Tondela</title>
-    <sub-title>Benfica vs. CD Tondela</sub-title>
-    <desc>Benfica vs CD Tondela | Quinta ronda del Taca de Portugal 2026-27. En el último cara a cara, en febrero de este año, los equipos se fueron sin hacerse daño. Desde el Estádio da Luz, en Lisboa.</desc>
+    <title>Fútbol Copa de Portugal • U.D. Leiria vs Porto</title>
+    <sub-title>U.D. Leiria vs. Porto</sub-title>
+    <desc>U.D. Leiria vs Porto | Cobertura de los octavos de final de la Copa de Portugal 2026-27. U.D. Leiria se enfrenta a Porto. Desde el estadio Dr. Magalhães Pessoa, en Leiría.</desc>
     <date>2026</date>
     <category>Fútbol</category>
     <rating><value>+15</value></rating>
@@ -372201,12 +372210,12 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbolprevia.jpg" />
   </programme>
   <programme start="20261218170000 -0300" stop="20261218190000 -0300" channel="0430">
-    <title>🔴 Fútbol Copa de Francia • US Oberlauterbach-Eberbach vs RC Strasbourg Alsace</title>
-    <sub-title>US Oberlauterbach-Eberbach vs. RC Strasbourg Alsace</sub-title>
-    <desc>En vivo ║ US Oberlauterbach-Eberbach vs RC Strasbourg Alsace | Ronda de 64 de la Copa de Francia 2026-27. Oberlauterbach-Eberbach enfrenta a Strasbourg Alsace. Desde el Stade de la Meinau, en Estrasburgo, Occitania.</desc>
+    <title>🔴 Fútbol Copa de Francia • Stade Bordelais vs FC Lorient</title>
+    <sub-title>Stade Bordelais vs. FC Lorient</sub-title>
+    <desc>En vivo ║ Stade Bordelais vs FC Lorient | Ronda de 64 de la Copa de Francia 2026-27. Stade Bordelais enfrenta a FC Lorient. Desde el Stade Sainte-Germaine, en Bordeaux.</desc>
     <date>2026</date>
     <category>Fútbol</category>
-    <rating><value>+15</value></rating>
+    <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0430_fallback.jpg" />
   </programme>
   <programme start="20261218190000 -0300" stop="20261218210000 -0300" channel="0430">
@@ -769413,29 +769422,28 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hollywoodoneonone.jpg" />
   </programme>
-  <programme start="20261215080000 -0300" stop="20261215090800 -0300" channel="2840">
-    <title>E.T. El extraterrestre</title>
-    <desc>Una amistad muy especial se desarrolla entre Elliott, un chico joven y solitario que reside en un barrio en las afueras de una ciudad californiana, y un visitante sabio y de gran corazón procedente de otro planeta que se pierde en la Tierra. Mientras Elliott intenta ayudar a su compañero extraterrestre a contactar con su planeta natal para que le rescaten, deben escapar de científicos y agentes del gobierno que desean apresar al alienígena. El resultado es una aventura mucho mayor de lo que ninguno de los dos podría haber imaginado.</desc>
+  <programme start="20261215080000 -0300" stop="20261215083200 -0300" channel="2840">
+    <title>El nuevo traje nuevo del emperador</title>
+    <desc>Un emperador al que nadie se atreve a contradecir recibe una lección de humildad cuando un niño expresa lo que todos piensan y, por temor, nadie manifiesta.</desc>
     <credits>
-      <director>Steven Spielberg</director>
-      <actor>Henry Thomas</actor>
-      <actor>Dee Wallace</actor>
-      <actor>Peter Coyote</actor>
-      <actor>Drew Barrymore</actor>
-      <actor>C. Thomas Howell</actor>
-      <actor>Robert Macnaughton</actor>
-      <actor>K.C. Martel</actor>
-      <actor>Sean Frye</actor>
-      <actor>Allen Daviau</actor>
-      <actor>Carol Littleton</actor>
+      <director>Simon Wilches-Castro</director>
+      <actor>Alan Alda</actor>
+      <actor>Jeff Daniels</actor>
+      <actor>Alison Pill</actor>
+      <actor>John Early</actor>
+      <actor>Tim Heidecker</actor>
+      <actor>Gabriel Sunday</actor>
+      <actor>Matt Hobby</actor>
+      <actor>Sheila Nevins</actor>
     </credits>
-    <date>1982</date>
-    <category>Aventura</category>
-    <country>Estados Unidos</country>
+    <date>2018</date>
+    <category>Dibujo Animado</category>
+    <category>Especial</category>
+    <category>Musica</category>
     <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/etelextraterrestre.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elnuevotrajenuevodelemperador.jpg" />
   </programme>
-  <programme start="20261215090800 -0300" stop="20261215110800 -0300" channel="2840">
+  <programme start="20261215083200 -0300" stop="20261215103500 -0300" channel="2840">
     <title>Protegiendo al enemigo</title>
     <desc>Tras diez años sin dar señales de vida, Tobin Frost, un inteligente y manipulador ex agente de la CIA que se sospecha vendía información secreta, se entrega en el consulado norteamericano de Ciudad del Cabo. Cuando unos mercenarios atacan el piso franco al que lo llevan, un agente novato llamado Matt Weston escapa con él. Ambos intentarán sobrevivir para averiguar quién quiere acabar con ellos.</desc>
     <credits>
@@ -769460,7 +769468,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/protegiendoalenemigo.jpg" />
   </programme>
-  <programme start="20261215110800 -0300" stop="20261215132100 -0300" channel="2840">
+  <programme start="20261215103500 -0300" stop="20261215125000 -0300" channel="2840">
     <title>La momia</title>
     <desc>El aventurero Rick O&#x27;Connell es liberado de la prisión por Evelyn, una bella egiptóloga británica, y su hermano Jonathan, para encontrar la ciudad de Hamunaptra, donde Imhotep sufrió un final peor que la muerte.</desc>
     <credits>
@@ -769484,7 +769492,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamomia.jpg" />
   </programme>
-  <programme start="20261215132100 -0300" stop="20261215153900 -0300" channel="2840">
+  <programme start="20261215125000 -0300" stop="20261215151700 -0300" channel="2840">
     <title>Parque Jurásico 2: El mundo perdido</title>
     <desc>Cuatro años después del desastre en el Parque Jurásico, Ian Malcolm llega a una isla situada en Costa Rica donde los dinosaurios, modificados genéticamente, viven y se reproducen en libertad.</desc>
     <credits>
@@ -769508,7 +769516,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0840_fallback.jpg" />
   </programme>
-  <programme start="20261215153900 -0300" stop="20261215171700 -0300" channel="2840">
+  <programme start="20261215151700 -0300" stop="20261215165800 -0300" channel="2840">
     <title>Shrek the Third</title>
     <desc>Designado a regañadientes como el heredero de la tierra de Muy Muy Lejano, Shrek urde un plan para instalar al rebelde Artie como el nuevo rey mientras la princesa Fiona trata de evitar un golpe de estado por parte del Príncipe Encantador.</desc>
     <credits>
@@ -769535,7 +769543,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/shrekthethird.jpg" />
   </programme>
-  <programme start="20261215171700 -0300" stop="20261215192300 -0300" channel="2840">
+  <programme start="20261215165800 -0300" stop="20261215191100 -0300" channel="2840">
     <title>E.T. El extraterrestre</title>
     <desc>Una amistad muy especial se desarrolla entre Elliott, un chico joven y solitario que reside en un barrio en las afueras de una ciudad californiana, y un visitante sabio y de gran corazón procedente de otro planeta que se pierde en la Tierra. Mientras Elliott intenta ayudar a su compañero extraterrestre a contactar con su planeta natal para que le rescaten, deben escapar de científicos y agentes del gobierno que desean apresar al alienígena. El resultado es una aventura mucho mayor de lo que ninguno de los dos podría haber imaginado.</desc>
     <credits>
@@ -769557,7 +769565,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/etelextraterrestre.jpg" />
   </programme>
-  <programme start="20261215192300 -0300" stop="20261215213600 -0300" channel="2840">
+  <programme start="20261215191100 -0300" stop="20261215212900 -0300" channel="2840">
     <title>La momia</title>
     <desc>El aventurero Rick O&#x27;Connell es liberado de la prisión por Evelyn, una bella egiptóloga británica, y su hermano Jonathan, para encontrar la ciudad de Hamunaptra, donde Imhotep sufrió un final peor que la muerte.</desc>
     <credits>
@@ -769581,7 +769589,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamomia.jpg" />
   </programme>
-  <programme start="20261215213600 -0300" stop="20261216000000 -0300" channel="2840">
+  <programme start="20261215212900 -0300" stop="20261216000000 -0300" channel="2840">
     <title>Parque Jurásico 2: El mundo perdido</title>
     <desc>Cuatro años después del desastre en el Parque Jurásico, Ian Malcolm llega a una isla situada en Costa Rica donde los dinosaurios, modificados genéticamente, viven y se reproducen en libertad.</desc>
     <credits>
@@ -769605,7 +769613,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0840_fallback.jpg" />
   </programme>
-  <programme start="20261216000000 -0300" stop="20261216013800 -0300" channel="2840">
+  <programme start="20261216000000 -0300" stop="20261216014200 -0300" channel="2840">
     <title>Shrek the Third</title>
     <desc>Designado a regañadientes como el heredero de la tierra de Muy Muy Lejano, Shrek urde un plan para instalar al rebelde Artie como el nuevo rey mientras la princesa Fiona trata de evitar un golpe de estado por parte del Príncipe Encantador.</desc>
     <credits>
@@ -769632,7 +769640,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/shrekthethird.jpg" />
   </programme>
-  <programme start="20261216013800 -0300" stop="20261216033500 -0300" channel="2840">
+  <programme start="20261216014200 -0300" stop="20261216034500 -0300" channel="2840">
     <title>El camino de regreso</title>
     <desc>Una ex estrella del baloncesto juvenil, en medio de un momento difícil en el que padece problemas de adicción, comienza a entrenar a un equipo mediocre de instituto, el cual está compuesto por un grupo de estudiantes muy diferentes entre sí. ¿Será esto suficiente para recomponer su vida.</desc>
     <credits>
@@ -769655,7 +769663,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elcaminoderegreso.jpg" />
   </programme>
-  <programme start="20261216033500 -0300" stop="20261216054000 -0300" channel="2840">
+  <programme start="20261216034500 -0300" stop="20261216055300 -0300" channel="2840">
     <title>Cincuenta sombras de Grey</title>
     <desc>Cuando la estudiante de Literatura Anastasia Steele recibe el encargo de entrevistar al exitoso y joven empresario Christian Grey, queda impresionada al encontrarse ante un hombre atractivo, seductor y también muy intimidante. La inexperta e inocente Ana intenta olvidarle, pero pronto comprende cuánto le desea. Cuando la pareja por fin inicia una apasionada relación, Ana se sorprende por las peculiares prácticas eróticas de Grey, al tiempo que descubre los límites de sus propios y más oscuros deseos.</desc>
     <credits>
@@ -769679,7 +769687,7 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cincuentasombrasdegrey.jpg" />
   </programme>
-  <programme start="20261216054000 -0300" stop="20261216073700 -0300" channel="2840">
+  <programme start="20261216055300 -0300" stop="20261216075300 -0300" channel="2840">
     <title>Protegiendo al enemigo</title>
     <desc>Tras diez años sin dar señales de vida, Tobin Frost, un inteligente y manipulador ex agente de la CIA que se sospecha vendía información secreta, se entrega en el consulado norteamericano de Ciudad del Cabo. Cuando unos mercenarios atacan el piso franco al que lo llevan, un agente novato llamado Matt Weston escapa con él. Ambos intentarán sobrevivir para averiguar quién quiere acabar con ellos.</desc>
     <credits>
@@ -769704,28 +769712,13 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
     <rating><value>12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/protegiendoalenemigo.jpg" />
   </programme>
-  <programme start="20261216073700 -0300" stop="20261216080000 -0300" channel="2840">
-    <title>El camino de regreso</title>
-    <desc>Una ex estrella del baloncesto juvenil, en medio de un momento difícil en el que padece problemas de adicción, comienza a entrenar a un equipo mediocre de instituto, el cual está compuesto por un grupo de estudiantes muy diferentes entre sí. ¿Será esto suficiente para recomponer su vida.</desc>
-    <credits>
-      <director>Gavin O&#x27;connor</director>
-      <director>Bradley Rubin</director>
-      <actor>Ben Affleck</actor>
-      <actor>Al Madrigal</actor>
-      <actor>Janina Gavankar</actor>
-      <actor>Jeremy Radin</actor>
-      <actor>Brandon Wilson</actor>
-      <actor>Melvin Gregg</actor>
-      <actor>Michaela Watkins</actor>
-      <actor>Will Ropp</actor>
-      <actor>T.K. Carter</actor>
-      <actor>Glynn Turman</actor>
-    </credits>
-    <date>2020</date>
-    <category>Drama</category>
-    <country>Estados Unidos</country>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elcaminoderegreso.jpg" />
+  <programme start="20261216075300 -0300" stop="20261216080000 -0300" channel="2840">
+    <title>TNT Buzz</title>
+    <desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
+    <date>2014</date>
+    <category>Entretenimiento</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntbuzz.jpg" />
   </programme>
   <programme start="20261216080000 -0300" stop="20261216084900 -0300" channel="2840">
     <title>Definitivamente, tal vez</title>
@@ -934586,7 +934579,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <country>EE. UU</country>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hombresdenegro2.jpg" />
   </programme>
-  <programme start="20261215090000 -0300" stop="20261215093000 -0300" channel="0989">
+  <programme start="20261215090000 -0300" stop="20261215092500 -0300" channel="0989">
     <title>Dinosaurios • La vida en el carril de Fausto</title>
     <sub-title>La vida en el carril de Fausto</sub-title>
     <desc>La vida en el carril de Fausto | Después de ver la serie de televisión &quot;Estilos de vida de aquellos a los que envidiamos&quot;, Earl hace un trato con el diablo para conseguir una taza, pensando que eso le hará feliz.</desc>
@@ -934604,7 +934597,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <country>Estados Unidos</country>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/dinosaurios.jpg" />
   </programme>
-  <programme start="20261215093000 -0300" stop="20261215100000 -0300" channel="0989">
+  <programme start="20261215092500 -0300" stop="20261215100000 -0300" channel="0989">
     <title>La niñera • Fran es auditada</title>
     <sub-title>Fran es auditada</sub-title>
     <desc>Fran es auditada | Fran es auditada y por sus inconsistencias fiscales es castigada con una fuerte multa que no puede pagar.</desc>
@@ -942181,14 +942174,14 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>B</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lasirenita.jpg" />
   </programme>
-  <programme start="20261215090000 -0300" stop="20261215092900 -0300" channel="0991">
+  <programme start="20261215090000 -0300" stop="20261215092400 -0300" channel="0991">
     <title>El Chavo del 8 • Los bomberos</title>
     <sub-title>Los bomberos</sub-title>
     <desc>Los bomberos | Los niños están jugando a los bomberos y pasan todo el tiempo prendiendo y apagando el switch general de la vecindad. Eso enfurece a Don Ramón, que no consigue planchar ropa.</desc>
     <category>Serie</category>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchavodel8.jpg" />
   </programme>
-  <programme start="20261215092900 -0300" stop="20261215100000 -0300" channel="0991">
+  <programme start="20261215092400 -0300" stop="20261215100000 -0300" channel="0991">
     <title>El chapulín colorado • El cofre del pirata</title>
     <sub-title>El cofre del pirata</sub-title>
     <desc>El cofre del pirata | El Chapulín Colorado es una serie de televisión mexicana, parodia de los  programas de superhéroes, creada por Chespirito. Fue transmitida en  México por primera vez en 1970 como un segmento del programa &quot;Los  Supergenios de la mesa cuadrada&quot; donde actuaba Chespirito y tres de los  futuros miembros de la serie. Entre 1972 y 1979 paso a tener su propio  programa, al igual que su producción hermana El Chavo del Ocho y tuvo un  capítulo final donde se agradeció a los espectadores. Pero luego  continuo como un segmento de la serie Chespirito hasta 1993. Su nombre  se refiere a un chapulín (el nombre dado en México a una especie de  saltamontes) de color rojo o colorado.
@@ -1013393,21 +1013386,10 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261217140000 -0300" stop="20261217143000 -0300" channel="co0006">
-    <title>Clave de retiro</title>
-    <desc>Entrevistas con abogados y expertos en temas de pensiones, que informan a la comunidad sobre sus derechos y deberes en torno a su retiro.</desc>
-    <date>2025</date>
-    <category>Entrevista</category>
-    <category>Talk Show</category>
-    <rating><value>+15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
-  </programme>
-  <programme start="20261217143000 -0300" stop="20261217150000 -0300" channel="co0006">
-    <title>La canasta: Saber y sabor</title>
-    <desc>Viaje lleno de historias maravillosas, mucha tradición y sazón a través de diferentes plazas y mercados en la región de Antioquia, Colombia.</desc>
-    <date>2024</date>
-    <category>Gastronomía</category>
-    <category>Viajes</category>
+  <programme start="20261217140000 -0300" stop="20261217150000 -0300" channel="co0006">
+    <title>Acueducto Urabá</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Especial</category>
     <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
@@ -1013630,7 +1013612,14 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <rating><value>TE</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
-  <programme start="20261218100000 -0300" stop="20261218110000 -0300" channel="co0006">
+  <programme start="20261218100000 -0300" stop="20261218100500 -0300" channel="co0006">
+    <title>Anglogold</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Especial</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
+  </programme>
+  <programme start="20261218100500 -0300" stop="20261218110000 -0300" channel="co0006">
     <title>Ruta por Colombia</title>
     <desc>40 viajeros emprenderán un increíble viaje a través de los distintos paisajes y culturas de Colombia.</desc>
     <date>2022</date>
@@ -1013718,18 +1013707,11 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261218180000 -0300" stop="20261218183000 -0300" channel="co0006">
-    <title>¿Cómo te afecta?</title>
-    <desc>El programa para los jóvenes de América Latina
-
-Las nuevas generaciones consumen noticias, sobre todo, en redes sociales. ¿Cómo te afecta? quiere llegar a jóvenes y adolescentes de América Latina con temas de actualidad que les preocupan y afectan.
-
-El lenguaje visual de ¿Cómo te afecta? es fresco, dinámico, basado en el estilo que impera en YouTube y al que están acostumbrados los jóvenes de hoy en día, alejados de los programas tradicionales de televisión.
-
-Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de  jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo.</desc>
-    <date>2026</date>
+    <title>Anglogold</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
     <category>Especial</category>
     <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comoteafecta.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261218183000 -0300" stop="20261218193000 -0300" channel="co0006">
     <title>La región se siente</title>
@@ -1013757,11 +1013739,11 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
   </programme>
   <programme start="20261218200000 -0300" stop="20261218205500 -0300" channel="co0006">
     <title>Novena de Navidad</title>
-    <desc>La tradición de las novenas navideñas.</desc>
-    <date>2018</date>
+    <desc>Una oración preparatoria para la Navidad.</desc>
+    <date>2000</date>
     <category>Religioso</category>
-    <category>Festividades</category>
-    <rating><value>TE</value></rating>
+    <category>Navidad</category>
+    <rating><value>+15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/co0006_fallback.jpg" />
   </programme>
   <programme start="20261218205500 -0300" stop="20261218210000 -0300" channel="co0006">
