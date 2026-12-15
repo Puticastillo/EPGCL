@@ -366783,19 +366783,26 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/holadeportes.jpg" />
   </programme>
   <programme start="20261216013000 -0300" stop="20261216030000 -0300" channel="0422">
-    <title>CDO Basquetbol</title>
-    <desc>En CDO Básquetbol repasamos lo más destacado del baloncesto masculino nacional con entrevistas, análisis, jugadas y mucho más.</desc>
+    <title>Liga Betclic Elite de Francia</title>
+    <desc>Acción de la Liga Betclic Elite de Francia.</desc>
     <date>2026</date>
     <category>Basketball</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cdobasquetbol.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0422_fallback.jpg" />
   </programme>
-  <programme start="20261216030000 -0300" stop="20261216050000 -0300" channel="0422">
+  <programme start="20261216030000 -0300" stop="20261216033000 -0300" channel="0422">
     <title>Metrópolis Central</title>
     <desc>Se presentan las noticias más relevantes del deporte nacional e internacional.</desc>
     <date>2026</date>
     <category>Noticias</category>
     <category>Noticias Deportivas</category>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/metropoliscentral.jpg" />
+  </programme>
+  <programme start="20261216033000 -0300" stop="20261216050000 -0300" channel="0422">
+    <title>Resumen en 30: Liga Chery by Cecinas Llanquihue Clausura 2026: Play In</title>
+    <desc>Cápsulas con lo más destacado de la Liga Chery by Cecinas Llanquihue.</desc>
+    <date>2026</date>
+    <category>Basketball</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/resumenen30ligacherybycecinasllanquihueclausura2026playin.jpg" />
   </programme>
   <programme start="20261216050000 -0300" stop="20261216070000 -0300" channel="0422">
     <title>Liga ACB Endesa</title>
@@ -366804,13 +366811,20 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <category>Basketball</category>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ligaacbendesa.jpg" />
   </programme>
-  <programme start="20261216070000 -0300" stop="20261216090000 -0300" channel="0422">
+  <programme start="20261216070000 -0300" stop="20261216073000 -0300" channel="0422">
     <title>Metrópolis Central</title>
     <desc>Se presentan las noticias más relevantes del deporte nacional e internacional.</desc>
     <date>2026</date>
     <category>Noticias</category>
     <category>Noticias Deportivas</category>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/metropoliscentral.jpg" />
+  </programme>
+  <programme start="20261216073000 -0300" stop="20261216090000 -0300" channel="0422">
+    <title>Liga ACB Endesa</title>
+    <desc>Toda la acción de la Liga Endesa, la mejor liga de baloncesto de Europa.</desc>
+    <date>2026</date>
+    <category>Basketball</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ligaacbendesa.jpg" />
   </programme>
   <programme start="20261216090000 -0300" stop="20261216103000 -0300" channel="0422">
     <title>Hola Deportes</title>
@@ -366842,19 +366856,26 @@ Así los dos se embarcan en un viaje para regresar a casa, pero en su camino Mar
     <category>Noticias Deportivas</category>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/metropoliscentral.jpg" />
   </programme>
-  <programme start="20261216150000 -0300" stop="20261216173000 -0300" channel="0422">
+  <programme start="20261216150000 -0300" stop="20261216170000 -0300" channel="0422">
     <title>Campeonato Nacional de Canotaje 2026</title>
     <desc>Acción del Campeonato Nacional de Canotaje desde la Laguna Chica de San Pedro de la Paz, Chile.</desc>
     <date>2026</date>
     <category>Deporte</category>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0422_fallback.jpg" />
   </programme>
-  <programme start="20261216173000 -0300" stop="20261216180000 -0300" channel="0422">
+  <programme start="20261216170000 -0300" stop="20261216173000 -0300" channel="0422">
     <title>Resumen en 30: Liga Betclic Elite de Francia</title>
     <desc>Cápsulas de 30 minutos con lo más destacado de la Liga Betclic Elite de Francia.</desc>
     <date>2026</date>
     <category>Basketball</category>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0422_fallback.jpg" />
+  </programme>
+  <programme start="20261216173000 -0300" stop="20261216180000 -0300" channel="0422">
+    <title>Liga ACB Endesa</title>
+    <desc>Toda la acción de la Liga Endesa, la mejor liga de baloncesto de Europa.</desc>
+    <date>2026</date>
+    <category>Basketball</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ligaacbendesa.jpg" />
   </programme>
   <programme start="20261216180000 -0300" stop="20261216194500 -0300" channel="0422">
     <title>Hola Deportes</title>
@@ -722725,7 +722746,7 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
     <date>2017</date>
     <category>Fantasía</category>
     <country>EE. UU</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0829_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elreyarturolaleyendadelaespada.jpg" />
   </programme>
   <programme start="20261218122100 -0300" stop="20261218150400 -0300" channel="0829">
     <title>Una tormenta perfecta</title>
@@ -852117,8 +852138,26 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
   </programme>
   <programme start="20261216180800 -0300" stop="20261216194500 -0300" channel="0852">
     <title>I Love You Phillip Morris</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0852_fallback.jpg" />
+    <desc>La historia se centra en Steven Russell, un modélico y convencional padre de familia que tras sufrir un accidente de tráfico decide dejar atrás la farsa que estaba viviendo: Es gay y además lo sabe desde niño. Así, Steven comienza una nueva y disipada vida, viéndose obligado a cometer una serie de fraudes para poder costearse sus gastos. Sus acciones lo conducirán a la cárcel, donde se enamora de su compañero de celda, Phillip Morris, con quien inicia una relación. Sin embargo, el sistema penitenciario separará a la pareja, y Russell perpetrará varios intentos de fuga para reunirse de nuevo con su amado.</desc>
+    <credits>
+      <director>Glenn Ficarra</director>
+      <director>John Requa</director>
+      <actor>Jim Carrey</actor>
+      <actor>Ewan McGregor</actor>
+      <actor>Leslie Mann</actor>
+      <actor>Rodrigo Santoro</actor>
+      <actor>Antoni Corone</actor>
+      <actor>Brennan Brown</actor>
+      <actor>Michael Mandell</actor>
+      <actor>Annie Golden</actor>
+    </credits>
+    <date>2010</date>
+    <category>Comedia</category>
+    <category>Crimen</category>
+    <category>Drama</category>
+    <category>Romance</category>
+    <country>Francia</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/iloveyouphillipmorris.jpg" />
   </programme>
   <programme start="20261216194500 -0300" stop="20261216210900 -0300" channel="0852">
     <title>Idiocracia</title>
