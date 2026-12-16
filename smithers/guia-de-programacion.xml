@@ -457499,7 +457499,7 @@ En colaboración con Tom Hanks, Gary Goetzman y Mark Herzog y producida por la C
   </programme>
   <programme start="20261219004000 -0300" stop="20261219022000 -0300" channel="0609">
     <title>El vuelo antes de Navidad</title>
-    <desc>Emocionada para dar el siguiente paso en su relación y mudarse con su novio, a Stephanie se le viene el mundo abajo cuando descubre que él quiere romper. Frente a pasar las vacaciones con el corazón roto y sin hogar, decide volar a la casa de Connecticut. El día antes de Navidad, Stephanie se encuentra a sí misma sentada junto a Michael, que está planeando proponerle matrimonio a su novia de la universidad. Los dos tienen un comienzo difícil, pero las cosas se ponen aún peor cuando el piloto anuncia que un enorme tormenta de nieve inesperada está atravesando el país. Su vuelo se desvía a un pequeño pueblo de Montana, donde Stephanie engancha la última habitación disponible en alojamiento de la ciudad. A pesar de sus diferencias, se ofrece compartir la habitación con Michael y hacer todo lo posible para llevarse bien.</desc>
+    <desc>Dos desconocidos comparten habitación cuando una tormenta inesperada de nieve retrasa su vuelo en Nochebuena.</desc>
     <credits>
       <director>Peter Sullivan</director>
       <actor>Ryan McPartlin</actor>
@@ -457517,7 +457517,7 @@ En colaboración con Tom Hanks, Gary Goetzman y Mark Herzog y producida por la C
     <date>2015</date>
     <category>Romántica</category>
     <country>EE. UU</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0609_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elvueloantesdenavidad.jpg" />
   </programme>
   <programme start="20261219022000 -0300" stop="20261219040000 -0300" channel="0609">
     <title>Hotel Navidad</title>
@@ -459701,7 +459701,7 @@ En colaboración con Tom Hanks, Gary Goetzman y Mark Herzog y producida por la C
   </programme>
   <programme start="20261219024000 -0300" stop="20261219042000 -0300" channel="1609">
     <title>El vuelo antes de Navidad</title>
-    <desc>Dos extraños comparten una habitación en un alojamiento, cuando una tormenta de nieve inesperada retrasa su vuelo en la víspera de Navidad.</desc>
+    <desc>Dos desconocidos comparten habitación cuando una tormenta inesperada de nieve retrasa su vuelo en Nochebuena.</desc>
     <credits>
       <director>Peter Sullivan</director>
       <actor>Mayim Bialik</actor>
@@ -459729,8 +459729,9 @@ En colaboración con Tom Hanks, Gary Goetzman y Mark Herzog y producida por la C
     <category>Movie</category>
     <category>Holiday</category>
     <category>Romantic comedy</category>
+    <country>Estados Unidos</country>
     <rating><value>TVPG</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0609_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elvueloantesdenavidad.jpg" />
   </programme>
   <programme start="20261219042000 -0300" stop="20261219060000 -0300" channel="1609">
     <title>Hotel Navidad</title>
@@ -460009,7 +460010,7 @@ En colaboración con Tom Hanks, Gary Goetzman y Mark Herzog y producida por la C
   </programme>
   <programme start="20261219164000 -0300" stop="20261219182000 -0300" channel="1609">
     <title>El vuelo antes de Navidad</title>
-    <desc>Dos extraños comparten una habitación en un alojamiento, cuando una tormenta de nieve inesperada retrasa su vuelo en la víspera de Navidad.</desc>
+    <desc>Dos desconocidos comparten habitación cuando una tormenta inesperada de nieve retrasa su vuelo en Nochebuena.</desc>
     <credits>
       <director>Peter Sullivan</director>
       <actor>Mayim Bialik</actor>
@@ -460037,8 +460038,9 @@ En colaboración con Tom Hanks, Gary Goetzman y Mark Herzog y producida por la C
     <category>Movie</category>
     <category>Holiday</category>
     <category>Romantic comedy</category>
+    <country>Estados Unidos</country>
     <rating><value>TVPG</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0609_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elvueloantesdenavidad.jpg" />
   </programme>
   <programme start="20261219182000 -0300" stop="20261219200000 -0300" channel="1609">
     <title>Hotel Navidad</title>
@@ -733827,6 +733829,7 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
     <category>Drama</category>
     <category>Mystery</category>
     <category>Thriller</category>
+    <country>México</country>
     <rating><value>B15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heroico.jpg" />
   </programme>
@@ -734215,6 +734218,7 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
     <category>Drama</category>
     <category>Mystery</category>
     <category>Thriller</category>
+    <country>México</country>
     <rating><value>B15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/heroico.jpg" />
   </programme>
@@ -888269,8 +888273,24 @@ Han Yeo Reum acaba de comenzar su nueva relación con Nam Ha Jin pero su ex-novi
   </programme>
   <programme start="20261218025400 -0300" stop="20261218050400 -0300" channel="0853">
     <title>Las torres gemelas</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0853_fallback.jpg" />
+    <desc>El 11 de septiembre de 2001, dos aviones de pasajeros se estrellan contra las Torres Gemelas del complejo World Trade Center de Nueva York. Dos policías, el sargento John McLoughlin (Nicolas Cage) y Will Jimeno (Michael Peña), intentarán ayudar a las personas afectadas por la tragedia.</desc>
+    <credits>
+      <director>Oliver Stone</director>
+      <actor>Nicolas Cage</actor>
+      <actor>Maria Bello</actor>
+      <actor>Connor Paolo</actor>
+      <actor>Anthony Piccininni</actor>
+      <actor>Alexa Gerasimovich</actor>
+      <actor>Morgan Flynn</actor>
+      <actor>Michael Peña</actor>
+      <actor>Armando Riesco</actor>
+    </credits>
+    <date>2006</date>
+    <category>Drama</category>
+    <category>Historia</category>
+    <category>Suspense</category>
+    <country>Estados Unidos</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lastorresgemelas.jpg" />
   </programme>
   <programme start="20261218050400 -0300" stop="20261218064000 -0300" channel="0853">
     <title>Monster vs Aliens</title>
