@@ -139020,6 +139020,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <title>Tiny Christmas</title>
     <desc>Cuando un torpe elfo encoge accidentalmente a dos niñas en la víspera de Navidad, son recogidas en el saco de Santa Claus. Cuando caen al otro lado de la calle, las niñas tienen que navegar por los peligros de las fiestas para llegar a casa de forma segura.</desc>
     <credits>
+      <director>Jonathan A. Rosenbaum</director>
       <actor>Graeme McComb</actor>
       <actor>Panou</actor>
       <actor>Patricia Drake</actor>
@@ -139032,7 +139033,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <category>Cine</category>
     <category>Familiar</category>
     <country>Canadá</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0303_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tinychristmas.jpg" />
   </programme>
   <programme start="20261221230500 -0300" stop="20261221233000 -0300" channel="0303">
     <title>The Thundermans: Undercover • Cambio de padres</title>
@@ -721379,7 +721380,7 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
   </programme>
   <programme start="20261223134400 -0300" stop="20261223160600 -0300" channel="0822">
     <title>Noah</title>
-    <desc>Dios elige a Noé para construir un arca y salvar a los animales y su familia de una inundación apocalíptica.</desc>
+    <desc>Superproducción épica sobre la figura bíblica de Noé. En un mundo destruido por la perversión de los hombres, un humilde carpintero llamado Noé recibe una importante misión que será trascendental para la evolución y el desarrollo de la raza humana. Dios, cansado del corrupto y depravado comportamiento de los seres humanos a los que él mismo dio vida, advierte a Noé de un necesario e inminente diluvio universal que depure y libere a la tierra de la acción humana. Noé tendrá que construir un arca gigante para salvar a su familia, donde deberá reunir a una pareja de cada especie animal para preservar su conservación y crecimiento tras el apocalíptico diluvio que acabará con la humanidad y su fatídica conducta. El arca evitará que los seres que estén dentro mueran ahogados y los mantendrá con vida para una posterior reconstrucción del universo.</desc>
     <credits>
       <director>Darren Aronofsky</director>
       <actor>Russell Crowe</actor>
@@ -721408,8 +721409,9 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
     <category>Historical drama</category>
     <category>Adventure</category>
     <category>Fantasy</category>
+    <country>Estados Unidos</country>
     <rating><value>B</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0822_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noah.jpg" />
   </programme>
   <programme start="20261223160600 -0300" stop="20261223173600 -0300" channel="0822">
     <title>El mesero</title>
@@ -721861,7 +721863,7 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
   </programme>
   <programme start="20261224140200 -0300" stop="20261224162400 -0300" channel="0822">
     <title>Noah</title>
-    <desc>Dios elige a Noé para construir un arca y salvar a los animales y su familia de una inundación apocalíptica.</desc>
+    <desc>Superproducción épica sobre la figura bíblica de Noé. En un mundo destruido por la perversión de los hombres, un humilde carpintero llamado Noé recibe una importante misión que será trascendental para la evolución y el desarrollo de la raza humana. Dios, cansado del corrupto y depravado comportamiento de los seres humanos a los que él mismo dio vida, advierte a Noé de un necesario e inminente diluvio universal que depure y libere a la tierra de la acción humana. Noé tendrá que construir un arca gigante para salvar a su familia, donde deberá reunir a una pareja de cada especie animal para preservar su conservación y crecimiento tras el apocalíptico diluvio que acabará con la humanidad y su fatídica conducta. El arca evitará que los seres que estén dentro mueran ahogados y los mantendrá con vida para una posterior reconstrucción del universo.</desc>
     <credits>
       <director>Darren Aronofsky</director>
       <actor>Russell Crowe</actor>
@@ -721890,8 +721892,9 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
     <category>Historical drama</category>
     <category>Adventure</category>
     <category>Fantasy</category>
+    <country>Estados Unidos</country>
     <rating><value>B</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0822_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noah.jpg" />
   </programme>
   <programme start="20261224162400 -0300" stop="20261224180200 -0300" channel="0822">
     <title>Mi segunda vez</title>
@@ -1105018,18 +1105021,42 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261219140000 -0300" stop="20261219160000 -0300" channel="sv0003">
     <title>La leyenda de la bruja de Navidad</title>
-    <desc>Paola es una profesora de primaria normal y corriente, pero por la noche se convierte en la bruja de la Navidad. Una noche, Paola desaparece y sus alumnos deciden buscarla para desentrañar el secreto de su profesora.</desc>
+    <desc>Durante el día, Paola (Paola Cortellesi) es una profesora de primaria normal y corriente, pero por la noche se convierte en &quot;La bruja de la Navidad&quot;, una criatura mágica que se dedica a llevar regalos a los niños más pobres. Una noche, Paola desaparece tras ser raptada por el cruel Mr. Johnny, a quien la bruja arruinó la infancia. Un grupo de seis alumnos se pondrán en marcha para desentrañar el secreto de su profesora. ¿Serán capaces de salvar a Paola y a la Navidad?</desc>
+    <credits>
+      <director>Michele Soavi</director>
+      <actor>Paola Cortellesi</actor>
+      <actor>Stefano Fresi</actor>
+      <actor>Fausto Maria Sciarappa</actor>
+      <actor>Giovanni Calcagno</actor>
+      <actor>Clòe Romagnoli</actor>
+      <actor>Diego Delpiano</actor>
+      <actor>Giuseppe Lo Piccolo</actor>
+      <actor>Luca Avagliano</actor>
+    </credits>
     <date>2018</date>
     <category>Fantasía</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+    <country>Italia</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/laleyendadelabrujadenavidad.jpg" />
   </programme>
   <programme start="20261219160000 -0300" stop="20261219180000 -0300" channel="sv0003">
     <title>Navidad en el paraíso</title>
-    <desc>Las vacaciones de Joanna se hacen añicos cuando sus hermanas le dicen que su padre ha dejado, no responde a ninguna llamada y desapareció en una isla del Caribe. Las hermanas deciden ir a salvar a su padre y traerlo a casa para Navidad.</desc>
+    <desc>Kelsey Grammer, Elizabeth Hurley y Billy Ray Cyrus protagonizan esta historia de tres peculiares hermanas que persiguen a su padre desaparecido hasta el Caribe, donde encuentran vida, amor y risas.</desc>
+    <credits>
+      <director>Philippe Martinez</director>
+      <actor>Kelsey Grammer</actor>
+      <actor>Elizabeth Hurley</actor>
+      <actor>Billy Ray Cyrus</actor>
+      <actor>Nathalie Cox</actor>
+      <actor>Naomi Frederick</actor>
+      <actor>Ray Fearon</actor>
+      <actor>Victoria Ekanoye</actor>
+      <actor>Rafael Martinez</actor>
+    </credits>
     <date>2022</date>
     <category>Comedia</category>
+    <country>St. Kitts &amp; Nevis</country>
     <rating><value>3.6</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/navidadenelparaiso.jpg" />
   </programme>
   <programme start="20261219180000 -0300" stop="20261219200000 -0300" channel="sv0003">
     <title>Una Navidad de alta costura</title>
