@@ -370554,12 +370554,19 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <category>Basketball</category>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ligacherybycecinasllanquihueclausura2026big8.jpg" />
   </programme>
-  <programme start="20261218170000 -0300" stop="20261218180000 -0300" channel="0422">
+  <programme start="20261218170000 -0300" stop="20261218173000 -0300" channel="0422">
     <title>CDO Basquetbol</title>
     <desc>En CDO Básquetbol repasamos lo más destacado del baloncesto masculino nacional con entrevistas, análisis, jugadas y mucho más.</desc>
     <date>2026</date>
     <category>Basketball</category>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cdobasquetbol.jpg" />
+  </programme>
+  <programme start="20261218173000 -0300" stop="20261218180000 -0300" channel="0422">
+    <title>Resumen en 30&#x27;</title>
+    <desc>Cápsulas de 30 minutos con lo más destacado del mundo deportivo.</desc>
+    <date>2026</date>
+    <category>Revista Deportiva</category>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/resumenen30.jpg" />
   </programme>
   <programme start="20261218180000 -0300" stop="20261218194500 -0300" channel="0422">
     <title>Hola Deportes</title>
@@ -541087,7 +541094,7 @@ Diarios de un nómada es adrenalina, paisajes y experiencias, pero también Hist
   </programme>
   <programme start="20261223110000 -0300" stop="20261223130000 -0300" channel="0642">
     <title>George and the Dragon</title>
-    <desc>Sir George le promete al rey Edgar salvar a la princesa Luna, quien ha sido raptada por un dragón. Pero para poder llevarla de vuelta a palacio, Sir George debe transportar un huevo de dragón y evadir en su camino a Sir Garth.</desc>
+    <desc>Cuando el caballero Jorge regresa de las Cruzadas a su Inglaterra natal, su único sueño es llevar una vida tranquila y en paz ocupándose de sus tierras. Pero para poder tomar posesión de las mismas tendrá que ayudar primero a encontrar a la hija del rey Edgar, que ha desaparecido misteriosamente. Junto a Garth de Guerney, prometido de la princesa Lunna, se lanzan en busca de ésta y, tras varias aventuras, la encuentran. Pero Lunna no está secuestrada, sino que está custodiando un huevo de dragón, que también es codiciado por un grupo de mercenarios. Lunna quiere mantener con vida el huevo, pero Jorge es partidario de destruirlo. Garth, vista la falta de entusiasmo de Lunna respecto a su matrimonio, decide raptarla para luego arrebatar el trono al rey Edgar. Al final todos se verán implicados en una batalla en la que aparece un visitante inesperado: la madre del pequeño dragón.</desc>
     <credits>
       <director>Tom Reeve</director>
       <actor>James Purefoy</actor>
@@ -541119,8 +541126,9 @@ Diarios de un nómada es adrenalina, paisajes y experiencias, pero también Hist
     <date>2004</date>
     <category>Movie</category>
     <category>Adventure</category>
+    <country>Alemania</country>
     <rating><value>A</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0642_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/georgeandthedragon.jpg" />
   </programme>
   <programme start="20261223130000 -0300" stop="20261223140000 -0300" channel="0642">
     <title>Amigos por siempre</title>
@@ -544996,69 +545004,10 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>B15</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casocerrado.jpg" />
   </programme>
-  <programme start="20261217230000 -0300" stop="20261218090000 -0300" channel="0646">
+  <programme start="20261217230000 -0300" stop="20261218140000 -0300" channel="0646">
     <title>Caso cerrado • Capítulo 132</title>
     <sub-title>Episode 132</sub-title>
     <desc>Capítulo 132 | Series • 2018. Adoptaron a un bebé y fingieron un parto. Fueron estafadas mientras repartían publicidad.</desc>
-    <credits>
-      <director>Steven Feldman</director>
-      <actor>Ana María Polo</actor>
-      <presenter>Ana María Polo</presenter>
-    </credits>
-    <date>2002</date>
-    <category>Series • 2018</category>
-    <country>EE. UU</country>
-    <rating><value>B15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casocerrado.jpg" />
-  </programme>
-  <programme start="20261218090000 -0300" stop="20261218100000 -0300" channel="0646">
-    <title>Escape perfecto • Season 1 • Episode 156</title>
-    <sub-title>Season 1 • Episode 156</sub-title>
-    <desc>Season 1 • Episode 156 | Series • 2015. Leticia y Araceli llegan dispuestas a enamorar a Rafa y llevarse todos los premios de la jaula.</desc>
-    <category>Series • 2015</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/escapeperfecto.jpg" />
-  </programme>
-  <programme start="20261218100000 -0300" stop="20261218110000 -0300" channel="0646">
-    <title>Escape perfecto • Season 1 • Episode 157</title>
-    <sub-title>Season 1 • Episode 157</sub-title>
-    <desc>Season 1 • Episode 157 | Series • 2015. Pablo llega con su jefe Mario para duplicar todos los premios que logren sacar de la jaula.</desc>
-    <category>Series • 2015</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/escapeperfecto.jpg" />
-  </programme>
-  <programme start="20261218110000 -0300" stop="20261218120000 -0300" channel="0646">
-    <title>Caso cerrado • Capítulo 128</title>
-    <sub-title>Episode 128</sub-title>
-    <desc>Capítulo 128 | Series • 2022. Pide el divorcio y la mitad de lo recaudado para su esposo. La deja en los Everglades por ser vieja.</desc>
-    <credits>
-      <director>Steven Feldman</director>
-      <actor>Ana María Polo</actor>
-      <presenter>Ana María Polo</presenter>
-    </credits>
-    <date>2002</date>
-    <category>Series • 2022</category>
-    <country>EE. UU</country>
-    <rating><value>B15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casocerrado.jpg" />
-  </programme>
-  <programme start="20261218120000 -0300" stop="20261218130000 -0300" channel="0646">
-    <title>Caso cerrado • Capítulo 147</title>
-    <sub-title>Episode 147</sub-title>
-    <desc>Capítulo 147 | Series • 2018. Camila escala montañas y sus padres quieren que pare. Natalia no puede vivir más con su esposo.</desc>
-    <credits>
-      <director>Steven Feldman</director>
-      <actor>Ana María Polo</actor>
-      <presenter>Ana María Polo</presenter>
-    </credits>
-    <date>2002</date>
-    <category>Series • 2018</category>
-    <country>EE. UU</country>
-    <rating><value>B15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casocerrado.jpg" />
-  </programme>
-  <programme start="20261218130000 -0300" stop="20261218140000 -0300" channel="0646">
-    <title>Caso cerrado • Capítulo 136</title>
-    <sub-title>Episode 136</sub-title>
-    <desc>Capítulo 136 | Series • 2018. Leo y Kenia quieren desalojar a su madrastra. Marion no desea tener sexo con Erenio.</desc>
     <credits>
       <director>Steven Feldman</director>
       <actor>Ana María Polo</actor>
@@ -550115,7 +550064,7 @@ Hank en su nueva vida tendrá como acompañantes a su hermano, quien ve tener un
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0648_fallback.jpg" />
   </programme>
-  <programme start="20261217230000 -0300" stop="20261218073000 -0300" channel="0649">
+  <programme start="20261217230000 -0300" stop="20261218133000 -0300" channel="0649">
     <title>Sin senos sí hay paraíso • Season 4 • Episode 21</title>
     <sub-title>Season 4 • Episode 21</sub-title>
     <desc>Season 4 • Episode 21 | Series • 2026. Una cruel represalia de Israel pone a Catalina Santana en peligro, y Titi lucha por contenerse.</desc>
@@ -550135,34 +550084,6 @@ Hank en su nueva vida tendrá como acompañantes a su hermano, quien ve tener un
     <country>Colombia</country>
     <rating><value>TV14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sinsenossihayparaiso.jpg" />
-  </programme>
-  <programme start="20261218073000 -0300" stop="20261218080000 -0300" channel="0649">
-    <title>Noticias Telemundo en la noche • Capítulo 351</title>
-    <sub-title>Episode 351</sub-title>
-    <desc>Capítulo 351 | Series • 2026. Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-    <category>Series • 2026</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0649_fallback.jpg" />
-  </programme>
-  <programme start="20261218080000 -0300" stop="20261218090000 -0300" channel="0649">
-    <title>Al rojo vivo • Capítulo 251</title>
-    <sub-title>Episode 251</sub-title>
-    <desc>Capítulo 251 | Series • 2026. La revista noticiosa que define la agenda de la televisión en español.</desc>
-    <category>Series • 2026</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0649_fallback.jpg" />
-  </programme>
-  <programme start="20261218090000 -0300" stop="20261218100000 -0300" channel="0649">
-    <title>Noticias Telemundo AHORA • Capítulo 252</title>
-    <sub-title>Episode 252</sub-title>
-    <desc>Capítulo 252 | Series • 2026. Las noticias más recientes y las historias más importantes para la comunidad latina.</desc>
-    <category>Series • 2026</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0649_fallback.jpg" />
-  </programme>
-  <programme start="20261218100000 -0300" stop="20261218133000 -0300" channel="0649">
-    <title>Hoy día • Season 6 • Episode 252</title>
-    <sub-title>Season 6 • Episode 252</sub-title>
-    <desc>Season 6 • Episode 252 | Series • 2026. Un espacio dedicado a promover hábitos saludables para mejorar tu calidad de vida cada día.</desc>
-    <category>Series • 2026</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0649_fallback.jpg" />
   </programme>
   <programme start="20261218133000 -0300" stop="20261218140000 -0300" channel="0649">
     <title>Reina de corazones • Season 1 • Episode 105</title>
@@ -857539,68 +857460,10 @@ Serie italiana protagonizada por el inolvidable compañero de aventuras de Bud S
     <country>Estados Unidos</country>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/headoffice.jpg" />
   </programme>
-  <programme start="20261217222700 -0300" stop="20261218091300 -0300" channel="0863">
+  <programme start="20261217222700 -0300" stop="20261218130300 -0300" channel="0863">
     <title>Kiss of the Spider Woman</title>
     <desc>Feature Film • 1985. A homosexual film-buff (William Hurt) and a rebel (Raul Julia) share a prison cell in Latin America.</desc>
     <category>Feature Film • 1985</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0863_fallback.jpg" />
-  </programme>
-  <programme start="20261218091300 -0300" stop="20261218104200 -0300" channel="0863">
-    <title>Mom and Dad Save the World</title>
-    <desc>El emperador Spengo ve a Marge Nelson y usando un magneto gigante la secuestra junto a su esposo Dick. Él empieza a revivir episodios de Flash Gordon y Buck Rogers para rescatar a Marge, salvar la Tierra y restituir al emperador correcto y justo</desc>
-    <credits>
-      <director>Greg Beeman</director>
-      <actor>Teri Garr</actor>
-      <actor>Jeffrey Jones</actor>
-      <actor>Jon Lovitz</actor>
-      <actor>Thalmus Rasulala</actor>
-      <actor>Wallace Shawn</actor>
-      <actor>Eric Idle</actor>
-      <actor>Dwier Brown</actor>
-      <actor>Kathy Ireland</actor>
-    </credits>
-    <date>1992</date>
-    <category>Feature Film • 1992</category>
-    <country>Estados Unidos</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/momanddadsavetheworld.jpg" />
-  </programme>
-  <programme start="20261218104200 -0300" stop="20261218121300 -0300" channel="0863">
-    <title>Destroy All Monsters!</title>
-    <desc>Feature Film • 1968. Scientists face Godzilla, Rodan, Mothra and lesser monsters.</desc>
-    <category>Feature Film • 1968</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0863_fallback.jpg" />
-  </programme>
-  <programme start="20261218121300 -0300" stop="20261218122700 -0300" channel="0863">
-    <title>Pure</title>
-    <desc>Día de las hijas. Varias muchachas adolescentes realizan un ritual secreto en un Retiro de Pureza y, cuando una de ellas comienza a ver una entidad sobrenatural, la pregunta aterradora se convierte en qué es más peligroso; el demonio que han desatado, o la presión de sus padres controladores.</desc>
-    <credits>
-      <director>Hannah Macpherson</director>
-      <actor>Jahkara Smith</actor>
-      <actor>McKaley Miller</actor>
-      <actor>Scott Porter</actor>
-      <actor>Annalisa Cochrane</actor>
-      <actor>Ciara Bravo</actor>
-      <actor>Jonathan Chase</actor>
-      <actor>Jose Velazquez</actor>
-      <actor>Jim Klock</actor>
-    </credits>
-    <date>2019</date>
-    <category>Short Film • 2021</category>
-    <country>Estados Unidos</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pure.jpg" />
-  </programme>
-  <programme start="20261218122700 -0300" stop="20261218124400 -0300" channel="0863">
-    <title>Reframed: Next Gen Narratives • Season 1 • Episode 3</title>
-    <sub-title>Season 1 • Episode 3</sub-title>
-    <desc>Season 1 • Episode 3 | Series • 2025. When Jack, a neurodivergent young man, is denied a promotion, he has to push for what&#x27;s right.</desc>
-    <category>Series • 2025</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0863_fallback.jpg" />
-  </programme>
-  <programme start="20261218124400 -0300" stop="20261218130300 -0300" channel="0863">
-    <title>Reframed: Next Gen Narratives • Season 1 • Episode 4</title>
-    <sub-title>Season 1 • Episode 4</sub-title>
-    <desc>Season 1 • Episode 4 | Series • 2025. After crashing his car, a Latino teenager is sentenced to community service at an art gallery.</desc>
-    <category>Series • 2025</category>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0863_fallback.jpg" />
   </programme>
   <programme start="20261218130300 -0300" stop="20261218132400 -0300" channel="0863">
@@ -858738,7 +858601,7 @@ Serie italiana protagonizada por el inolvidable compañero de aventuras de Bud S
     <category>Feature Film • 2011</category>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0863_fallback.jpg" />
   </programme>
-  <programme start="20261217230600 -0300" stop="20261218085700 -0300" channel="0864">
+  <programme start="20261217230600 -0300" stop="20261218131200 -0300" channel="0864">
     <title>MacGruber</title>
     <desc>Después de pudrirse en prisión durante más de una década, el héroe supremo de Estados Unidos y super patriota MacGruber finalmente es liberado. Su misión: acabar con un misterioso villano de su pasado: el comandante de brigada Enos Queeth. Con el mundo entero en la mira, MacGruber debe volver a reunir a su antiguo equipo para derrotar a las fuerzas del mal.</desc>
     <credits>
@@ -858756,34 +858619,6 @@ Serie italiana protagonizada por el inolvidable compañero de aventuras de Bud S
     <category>Feature Film • 2010</category>
     <country>Estados Unidos</country>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/macgruber.jpg" />
-  </programme>
-  <programme start="20261218085700 -0300" stop="20261218111400 -0300" channel="0864">
-    <title>Mickey 17</title>
-    <desc>Durante una expedición humana para colonizar el espacio, Mickey 17, un empleado llamado prescindible, es enviado como explorador a un planeta helado.</desc>
-    <credits>
-      <director>Bong Joon-ho</director>
-      <actor>Robert Pattinson</actor>
-      <actor>Steven Yeun</actor>
-      <actor>Patsy Ferran</actor>
-      <actor>Michael Monroe</actor>
-      <actor>Cameron Britton</actor>
-      <actor>Christian Patterson</actor>
-      <actor>Lloyd Hutchinson</actor>
-      <actor>Samuel Blenkin</actor>
-      <actor>Ian Hanmore</actor>
-      <actor>Sabet Choudhury</actor>
-    </credits>
-    <date>2025</date>
-    <category>Feature Film • 2025</category>
-    <country>EE. UU</country>
-    <rating><value>R</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mickey17.jpg" />
-  </programme>
-  <programme start="20261218111400 -0300" stop="20261218131200 -0300" channel="0864">
-    <title>3 Days to Kill</title>
-    <desc>Feature Film • 2014. A gravely ill spy must look after his teenage daughter while hunting a ruthless terrorist.</desc>
-    <category>Feature Film • 2014</category>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0864_fallback.jpg" />
   </programme>
   <programme start="20261218131200 -0300" stop="20261218144600 -0300" channel="0864">
     <title>Aftermath</title>
