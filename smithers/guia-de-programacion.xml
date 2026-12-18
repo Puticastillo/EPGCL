@@ -36855,7 +36855,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
   </programme>
   <programme start="20261218210000 -0300" stop="20261218212500 -0300" channel="0142">
     <title>Resumen legislativo</title>
-    <desc>Todos los detalles sobre el trabajo que realizan los diputados salteños en sus sesiones. Leyes, normativas y toda la actualidad en 30 minutos.</desc>
+    <desc>Resumen legislativo del Senado de Chile.</desc>
     <date>2024</date>
     <category>Especial</category>
     <category>Política</category>
@@ -36901,7 +36901,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
   </programme>
   <programme start="20261219015000 -0300" stop="20261219020500 -0300" channel="0142">
     <title>Resumen legislativo</title>
-    <desc>Todos los detalles sobre el trabajo que realizan los diputados salteños en sus sesiones. Leyes, normativas y toda la actualidad en 30 minutos.</desc>
+    <desc>Resumen legislativo del Senado de Chile.</desc>
     <date>2024</date>
     <category>Especial</category>
     <category>Política</category>
@@ -36925,7 +36925,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg" />
   </programme>
-  <programme start="20261219070000 -0300" stop="20261219072000 -0300" channel="0142">
+  <programme start="20261219070000 -0300" stop="20261219080000 -0300" channel="0142">
     <title>Apertura de transmisiones</title>
     <desc>Inicio de emisión diaria del canal.</desc>
     <date>2007</date>
@@ -36933,97 +36933,50 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/iniciotx.jpg" />
   </programme>
-  <programme start="20261219072000 -0300" stop="20261219083000 -0300" channel="0142">
-    <title>Congreso futuro</title>
-    <desc>Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.</desc>
-    <date>2015</date>
-    <category>Noticias</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg" />
-  </programme>
-  <programme start="20261219083000 -0300" stop="20261219125500 -0300" channel="0142">
-    <title>Sesión infantil</title>
-    <desc>Un espacio dedicado al entretenimiento y a la educación de los infantes.</desc>
-    <date>2023</date>
-    <category>Niños</category>
+  <programme start="20261219080000 -0300" stop="20261219094500 -0300" channel="0142">
+    <title>Película</title>
+    <desc>Arte cinematográfico mundial.</desc>
     <category>Entretenimiento</category>
     <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioninfantil.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pelicula.jpg" />
   </programme>
-  <programme start="20261219125500 -0300" stop="20261219135000 -0300" channel="0142">
-    <title>Especiales del Senado</title>
-    <desc>Asuntos que interpelan al Senado de Chile.</desc>
-    <date>2020</date>
-    <category>Relaciones Públicas</category>
-    <category>Política</category>
-    <category>Social</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg" />
-  </programme>
-  <programme start="20261219135000 -0300" stop="20261219142500 -0300" channel="0142">
-    <title>Enfoque social</title>
-    <desc>Un espacio para hablar libremente sobre la realidad social y económica de Chile.</desc>
-    <date>2022</date>
-    <category>Reportaje</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoquesocial.jpg" />
-  </programme>
-  <programme start="20261219142500 -0300" stop="20261219165500 -0300" channel="0142">
-    <title>Especiales del Senado</title>
-    <desc>Asuntos que interpelan al Senado de Chile.</desc>
-    <date>2020</date>
-    <category>Relaciones Públicas</category>
-    <category>Política</category>
-    <category>Social</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg" />
-  </programme>
-  <programme start="20261219165500 -0300" stop="20261219173500 -0300" channel="0142">
-    <title>Alquimistas</title>
-    <desc>Una serie protagonizada por niños, niñas y adolescentes, que nos presentan un nuevo universo de creación, participación y transformación, desde múltiples y diversas expresiones.</desc>
-    <date>2022</date>
-    <category>Series</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alquimistas.jpg" />
-  </programme>
-  <programme start="20261219173500 -0300" stop="20261219191500 -0300" channel="0142">
-    <title>Especiales del Senado</title>
-    <desc>Asuntos que interpelan al Senado de Chile.</desc>
-    <date>2020</date>
-    <category>Relaciones Públicas</category>
-    <category>Política</category>
-    <category>Social</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg" />
-  </programme>
-  <programme start="20261219191500 -0300" stop="20261219194000 -0300" channel="0142">
-    <title>Despierta conciencia</title>
-    <desc>Análisis de las problemáticas ambientales que afectan la vida de todos los seres vivos del planeta, las energías renovables y la sustentabilidad que están al servicio de la humanidad.</desc>
-    <date>2022</date>
-    <category>Ecología</category>
-    <category>Educativo</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaconciencia.jpg" />
-  </programme>
-  <programme start="20261219194000 -0300" stop="20261219202000 -0300" channel="0142">
-    <title>Especiales del Senado</title>
-    <desc>Asuntos que interpelan al Senado de Chile.</desc>
-    <date>2020</date>
-    <category>Relaciones Públicas</category>
-    <category>Política</category>
-    <category>Social</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg" />
-  </programme>
-  <programme start="20261219202000 -0300" stop="20261219212500 -0300" channel="0142">
+  <programme start="20261219094500 -0300" stop="20261219111000 -0300" channel="0142">
     <title>Congreso futuro</title>
     <desc>Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.</desc>
     <date>2015</date>
     <category>Noticias</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg" />
   </programme>
-  <programme start="20261219212500 -0300" stop="20261219235500 -0300" channel="0142">
+  <programme start="20261219111000 -0300" stop="20261219112500 -0300" channel="0142">
+    <title>Resumen legislativo</title>
+    <desc>Resumen legislativo del Senado de Chile.</desc>
+    <date>2024</date>
+    <category>Especial</category>
+    <category>Política</category>
+    <category>Reportaje</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/resumenlegislativo.jpg" />
+  </programme>
+  <programme start="20261219112500 -0300" stop="20261219121500 -0300" channel="0142">
+    <title>La previa CF 2027</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapreviacf2027.jpg" />
+  </programme>
+  <programme start="20261219121500 -0300" stop="20261219130500 -0300" channel="0142">
+    <title>Profundidad de campos</title>
+    <desc>Conversaciones con los legisladores enfocadas en abordar la agenda legislativa, actualidad política, desarrollo regional y seguridad con diversos senadores de la República.</desc>
+    <date>2018</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/profundidaddecampos.jpg" />
+  </programme>
+  <programme start="20261219130500 -0300" stop="20261219153500 -0300" channel="0142">
     <title>Especiales del Senado</title>
     <desc>Asuntos que interpelan al Senado de Chile.</desc>
     <date>2020</date>
@@ -37033,23 +36986,112 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg" />
   </programme>
-  <programme start="20261219235500 -0300" stop="20261220013600 -0300" channel="0142">
-    <title>Aula media</title>
-    <desc>Un espacio para aprender acerca de diversos contenidos relacionados con la música, la historia, el arte y la interpretación.</desc>
+  <programme start="20261219153500 -0300" stop="20261219161500 -0300" channel="0142">
+    <title>Sobre libros</title>
+    <desc>Se abordan diversos períodos de la historia chilena y mundial desde la perspectiva de la literatura, a través de sus exponentes más importantes. De este modo, se analiza la creación de paradigmas culturales relacionados con temas trascendentales.</desc>
+    <date>2018</date>
     <category>Educativo</category>
-    <category>Musica</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aulamedia.jpg" />
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sobrelibros.jpg" />
   </programme>
-  <programme start="20261220013600 -0300" stop="20261220070000 -0300" channel="0142">
+  <programme start="20261219161500 -0300" stop="20261219174500 -0300" channel="0142">
+    <title>Humanidad, ¿hacia dónde vamos?</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/humanidadhaciadondevamos.jpg" />
+  </programme>
+  <programme start="20261219174500 -0300" stop="20261219182000 -0300" channel="0142">
+    <title>Voto femenino: Nuestra voz cuenta</title>
+    <desc>Senadoras y diputadas abordan temas sobre el liderazgo femenino, la ley de cuotas, desafíos en cuanto a la violencia digital y al equilibrio entre la vida laboral y familiar.</desc>
+    <date>2026</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Talk Show</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/votofemeninonuestravozcuenta.jpg" />
+  </programme>
+  <programme start="20261219182000 -0300" stop="20261219201500 -0300" channel="0142">
+    <title>La historia sumergida</title>
+    <desc>Un programa que aborda la historia de la navegación en el sur de Chile a través de los naufragios.</desc>
+    <credits>
+      <actor>Guillermo Canales</actor>
+    </credits>
+    <date>2022</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lahistoriasumergida.jpg" />
+  </programme>
+  <programme start="20261219201500 -0300" stop="20261219212500 -0300" channel="0142">
+    <title>Futuro Presente</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2000</date>
+    <category>Educativo</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futuropresente.jpg" />
+  </programme>
+  <programme start="20261219212500 -0300" stop="20261219230500 -0300" channel="0142">
+    <title>Película</title>
+    <desc>Arte cinematográfico mundial.</desc>
+    <category>Entretenimiento</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pelicula.jpg" />
+  </programme>
+  <programme start="20261219230500 -0300" stop="20261219234000 -0300" channel="0142">
+    <title>La previa CF 2027</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapreviacf2027.jpg" />
+  </programme>
+  <programme start="20261219234000 -0300" stop="20261220000000 -0300" channel="0142">
+    <title>Resumen legislativo</title>
+    <desc>Resumen legislativo del Senado de Chile.</desc>
+    <date>2024</date>
+    <category>Especial</category>
+    <category>Política</category>
+    <category>Reportaje</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/resumenlegislativo.jpg" />
+  </programme>
+  <programme start="20261220000000 -0300" stop="20261220004000 -0300" channel="0142">
+    <title>Profundidad de campos</title>
+    <desc>Conversaciones con los legisladores enfocadas en abordar la agenda legislativa, actualidad política, desarrollo regional y seguridad con diversos senadores de la República.</desc>
+    <date>2018</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/profundidaddecampos.jpg" />
+  </programme>
+  <programme start="20261220004000 -0300" stop="20261220011500 -0300" channel="0142">
+    <title>Sobre libros</title>
+    <desc>Se abordan diversos períodos de la historia chilena y mundial desde la perspectiva de la literatura, a través de sus exponentes más importantes. De este modo, se analiza la creación de paradigmas culturales relacionados con temas trascendentales.</desc>
+    <date>2018</date>
+    <category>Educativo</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sobrelibros.jpg" />
+  </programme>
+  <programme start="20261220011500 -0300" stop="20261220015500 -0300" channel="0142">
+    <title>Humanidad, ¿hacia dónde vamos?</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/humanidadhaciadondevamos.jpg" />
+  </programme>
+  <programme start="20261220015500 -0300" stop="20261220070000 -0300" channel="0142">
     <title>Cierre de transmisiones</title>
     <desc>El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.</desc>
-    <date>2017</date>
-    <category>Series</category>
+    <date>2009</date>
+    <category>Noticias</category>
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg" />
   </programme>
-  <programme start="20261220070000 -0300" stop="20261220073000 -0300" channel="0142">
+  <programme start="20261220070000 -0300" stop="20261220071000 -0300" channel="0142">
     <title>Apertura de transmisiones</title>
     <desc>Inicio de emisión diaria del canal.</desc>
     <date>2007</date>
@@ -37057,92 +37099,149 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/iniciotx.jpg" />
   </programme>
-  <programme start="20261220073000 -0300" stop="20261220083000 -0300" channel="0142">
+  <programme start="20261220071000 -0300" stop="20261220080000 -0300" channel="0142">
+    <title>Neruda, el hombre y su obra</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Biográfica</category>
+    <category>Documental</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nerudaelhombreysuobra.jpg" />
+  </programme>
+  <programme start="20261220080000 -0300" stop="20261220094500 -0300" channel="0142">
     <title>Congreso futuro</title>
     <desc>Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.</desc>
     <date>2015</date>
     <category>Noticias</category>
-    <rating><value>18</value></rating>
+    <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg" />
   </programme>
-  <programme start="20261220083000 -0300" stop="20261220123500 -0300" channel="0142">
-    <title>Sesión infantil</title>
-    <desc>Un espacio dedicado al entretenimiento y a la educación de los infantes.</desc>
-    <date>2023</date>
-    <category>Niños</category>
-    <category>Entretenimiento</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioninfantil.jpg" />
+  <programme start="20261220094500 -0300" stop="20261220110500 -0300" channel="0142">
+    <title>Profundidad de campos</title>
+    <desc>Conversaciones con los legisladores enfocadas en abordar la agenda legislativa, actualidad política, desarrollo regional y seguridad con diversos senadores de la República.</desc>
+    <date>2018</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/profundidaddecampos.jpg" />
   </programme>
-  <programme start="20261220123500 -0300" stop="20261220130000 -0300" channel="0142">
-    <title>Enfoque social</title>
-    <desc>Un espacio para hablar libremente sobre la realidad social y económica de Chile.</desc>
-    <date>2022</date>
+  <programme start="20261220110500 -0300" stop="20261220113500 -0300" channel="0142">
+    <title>Voto femenino: Nuestra voz cuenta</title>
+    <desc>Senadoras y diputadas abordan temas sobre el liderazgo femenino, la ley de cuotas, desafíos en cuanto a la violencia digital y al equilibrio entre la vida laboral y familiar.</desc>
+    <date>2026</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Talk Show</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/votofemeninonuestravozcuenta.jpg" />
+  </programme>
+  <programme start="20261220113500 -0300" stop="20261220120500 -0300" channel="0142">
+    <title>La previa CF 2027</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapreviacf2027.jpg" />
+  </programme>
+  <programme start="20261220120500 -0300" stop="20261220124500 -0300" channel="0142">
+    <title>Resumen legislativo</title>
+    <desc>Resumen legislativo del Senado de Chile.</desc>
+    <date>2024</date>
+    <category>Especial</category>
+    <category>Política</category>
     <category>Reportaje</category>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoquesocial.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/resumenlegislativo.jpg" />
   </programme>
-  <programme start="20261220130000 -0300" stop="20261220140500 -0300" channel="0142">
-    <title>Especiales del Senado</title>
-    <desc>Asuntos que interpelan al Senado de Chile.</desc>
-    <date>2020</date>
-    <category>Relaciones Públicas</category>
-    <category>Política</category>
-    <category>Social</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg" />
-  </programme>
-  <programme start="20261220140500 -0300" stop="20261220150500 -0300" channel="0142">
-    <title>Aula media</title>
-    <desc>Un espacio para aprender acerca de diversos contenidos relacionados con la música, la historia, el arte y la interpretación.</desc>
+  <programme start="20261220124500 -0300" stop="20261220134500 -0300" channel="0142">
+    <title>Futuro Presente</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2000</date>
     <category>Educativo</category>
-    <category>Musica</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aulamedia.jpg" />
-  </programme>
-  <programme start="20261220150500 -0300" stop="20261220154000 -0300" channel="0142">
-    <title>Entrevistas CF 2023</title>
-    <desc>Un programa para conocer más sobre distintas disciplinas, con especialistas destacados a nivel nacional e internacional.</desc>
-    <category>Entrevista</category>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/entrevistascf2023.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futuropresente.jpg" />
   </programme>
-  <programme start="20261220154000 -0300" stop="20261220184500 -0300" channel="0142">
+  <programme start="20261220134500 -0300" stop="20261220161500 -0300" channel="0142">
     <title>Especiales del Senado</title>
-    <desc>Asuntos que interpelan al Senado de Chile.</desc>
-    <date>2020</date>
-    <category>Relaciones Públicas</category>
+    <desc>Las actividades legislativas del Senado.</desc>
+    <date>2013</date>
     <category>Política</category>
-    <category>Social</category>
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg" />
   </programme>
-  <programme start="20261220184500 -0300" stop="20261220192500 -0300" channel="0142">
-    <title>Alquimistas</title>
-    <desc>Una serie protagonizada por niños, niñas y adolescentes, que nos presentan un nuevo universo de creación, participación y transformación, desde múltiples y diversas expresiones.</desc>
+  <programme start="20261220161500 -0300" stop="20261220164500 -0300" channel="0142">
+    <title>Humanidad, ¿hacia dónde vamos?</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/humanidadhaciadondevamos.jpg" />
+  </programme>
+  <programme start="20261220164500 -0300" stop="20261220190500 -0300" channel="0142">
+    <title>La historia sumergida</title>
+    <desc>Un programa que aborda la historia de la navegación en el sur de Chile a través de los naufragios.</desc>
+    <credits>
+      <actor>Guillermo Canales</actor>
+    </credits>
     <date>2022</date>
     <category>Series</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alquimistas.jpg" />
-  </programme>
-  <programme start="20261220192500 -0300" stop="20261220211000 -0300" channel="0142">
-    <title>Congreso futuro</title>
-    <desc>Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.</desc>
-    <date>2015</date>
-    <category>Noticias</category>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lahistoriasumergida.jpg" />
   </programme>
-  <programme start="20261220211000 -0300" stop="20261220213000 -0300" channel="0142">
-    <title>Despierta conciencia</title>
-    <desc>Análisis de las problemáticas ambientales que afectan la vida de todos los seres vivos del planeta, las energías renovables y la sustentabilidad que están al servicio de la humanidad.</desc>
-    <date>2022</date>
-    <category>Ecología</category>
-    <category>Educativo</category>
+  <programme start="20261220190500 -0300" stop="20261220195500 -0300" channel="0142">
+    <title>Neruda, el hombre y su obra</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Biográfica</category>
+    <category>Documental</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nerudaelhombreysuobra.jpg" />
+  </programme>
+  <programme start="20261220195500 -0300" stop="20261220203000 -0300" channel="0142">
+    <title>La previa CF 2027</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapreviacf2027.jpg" />
+  </programme>
+  <programme start="20261220203000 -0300" stop="20261220220500 -0300" channel="0142">
+    <title>Profundidad de campos</title>
+    <desc>Conversaciones con los legisladores enfocadas en abordar la agenda legislativa, actualidad política, desarrollo regional y seguridad con diversos senadores de la República.</desc>
+    <date>2018</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Social</category>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaconciencia.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/profundidaddecampos.jpg" />
   </programme>
-  <programme start="20261220213000 -0300" stop="20261220223000 -0300" channel="0142">
+  <programme start="20261220220500 -0300" stop="20261220224000 -0300" channel="0142">
+    <title>Voto femenino: Nuestra voz cuenta</title>
+    <desc>Senadoras y diputadas abordan temas sobre el liderazgo femenino, la ley de cuotas, desafíos en cuanto a la violencia digital y al equilibrio entre la vida laboral y familiar.</desc>
+    <date>2026</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Talk Show</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/votofemeninonuestravozcuenta.jpg" />
+  </programme>
+  <programme start="20261220224000 -0300" stop="20261220232000 -0300" channel="0142">
+    <title>Resumen legislativo</title>
+    <desc>Un resumen informativo del trabajo de los legisladores de la provincia.</desc>
+    <category>Política</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/resumenlegislativo.jpg" />
+  </programme>
+  <programme start="20261220232000 -0300" stop="20261221001000 -0300" channel="0142">
+    <title>Humanidad, ¿hacia dónde vamos?</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/humanidadhaciadondevamos.jpg" />
+  </programme>
+  <programme start="20261221001000 -0300" stop="20261221024000 -0300" channel="0142">
     <title>Especiales del Senado</title>
     <desc>Asuntos que interpelan al Senado de Chile.</desc>
     <date>2020</date>
@@ -37152,32 +37251,15 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg" />
   </programme>
-  <programme start="20261220223000 -0300" stop="20261220234000 -0300" channel="0142">
-    <title>Noticiero UESTV</title>
-    <desc>Charlas con investigadores, escritores y académicos sobre temas de interés para la sociedad de Latinoamérica.</desc>
-    <date>2017</date>
-    <category>Entrevista</category>
-    <category>Reportaje</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticierouestv.jpg" />
-  </programme>
-  <programme start="20261220234000 -0300" stop="20261221010500 -0300" channel="0142">
-    <title>Aula media</title>
-    <desc>Un espacio para aprender acerca de diversos contenidos relacionados con la música, la historia, el arte y la interpretación.</desc>
-    <category>Educativo</category>
-    <category>Musica</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aulamedia.jpg" />
-  </programme>
-  <programme start="20261221010500 -0300" stop="20261221070000 -0300" channel="0142">
+  <programme start="20261221024000 -0300" stop="20261221070000 -0300" channel="0142">
     <title>Cierre de transmisiones</title>
     <desc>El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.</desc>
-    <date>2017</date>
-    <category>Series</category>
+    <date>2009</date>
+    <category>Noticias</category>
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg" />
   </programme>
-  <programme start="20261221070000 -0300" stop="20261221072000 -0300" channel="0142">
+  <programme start="20261221070000 -0300" stop="20261221071000 -0300" channel="0142">
     <title>Apertura de transmisiones</title>
     <desc>Inicio de emisión diaria del canal.</desc>
     <date>2007</date>
@@ -37185,348 +37267,157 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/iniciotx.jpg" />
   </programme>
-  <programme start="20261221072000 -0300" stop="20261221090500 -0300" channel="0142">
-    <title>Congreso futuro</title>
-    <desc>Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.</desc>
-    <date>2015</date>
-    <category>Noticias</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg" />
-  </programme>
-  <programme start="20261221090500 -0300" stop="20261221095500 -0300" channel="0142">
-    <title>Noticiero UESTV</title>
-    <desc>Charlas con investigadores, escritores y académicos sobre temas de interés para la sociedad de Latinoamérica.</desc>
-    <date>2017</date>
-    <category>Entrevista</category>
-    <category>Reportaje</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticierouestv.jpg" />
-  </programme>
-  <programme start="20261221095500 -0300" stop="20261221110000 -0300" channel="0142">
-    <title>Aula media</title>
-    <desc>Un espacio para aprender acerca de diversos contenidos relacionados con la música, la historia, el arte y la interpretación.</desc>
-    <category>Educativo</category>
-    <category>Musica</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aulamedia.jpg" />
-  </programme>
-  <programme start="20261221110000 -0300" stop="20261221141500 -0300" channel="0142">
-    <title>Sesión Comisión</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
-  </programme>
-  <programme start="20261221141500 -0300" stop="20261221142500 -0300" channel="0142">
-    <title>Despierta conciencia</title>
-    <desc>Análisis de las problemáticas ambientales que afectan la vida de todos los seres vivos del planeta, las energías renovables y la sustentabilidad que están al servicio de la humanidad.</desc>
-    <date>2022</date>
-    <category>Ecología</category>
-    <category>Educativo</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaconciencia.jpg" />
-  </programme>
-  <programme start="20261221142500 -0300" stop="20261221144500 -0300" channel="0142">
-    <title>Entrevistas CF 2023</title>
-    <desc>Un programa para conocer más sobre distintas disciplinas, con especialistas destacados a nivel nacional e internacional.</desc>
-    <category>Entrevista</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/entrevistascf2023.jpg" />
-  </programme>
-  <programme start="20261221144500 -0300" stop="20261221153000 -0300" channel="0142">
-    <title>Enfoque social</title>
-    <desc>Un espacio para hablar libremente sobre la realidad social y económica de Chile.</desc>
-    <date>2022</date>
-    <category>Reportaje</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoquesocial.jpg" />
-  </programme>
-  <programme start="20261221153000 -0300" stop="20261221184500 -0300" channel="0142">
-    <title>Sesión Comisión</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
-  </programme>
-  <programme start="20261221184500 -0300" stop="20261221192000 -0300" channel="0142">
-    <title>Alquimistas</title>
-    <desc>Una serie protagonizada por niños, niñas y adolescentes, que nos presentan un nuevo universo de creación, participación y transformación, desde múltiples y diversas expresiones.</desc>
-    <date>2022</date>
-    <category>Series</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alquimistas.jpg" />
-  </programme>
-  <programme start="20261221192000 -0300" stop="20261221204500 -0300" channel="0142">
-    <title>Sesión Comisión</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
-  </programme>
-  <programme start="20261221204500 -0300" stop="20261221210000 -0300" channel="0142">
-    <title>Despierta conciencia</title>
-    <desc>Análisis de las problemáticas ambientales que afectan la vida de todos los seres vivos del planeta, las energías renovables y la sustentabilidad que están al servicio de la humanidad.</desc>
-    <date>2022</date>
-    <category>Ecología</category>
-    <category>Educativo</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaconciencia.jpg" />
-  </programme>
-  <programme start="20261221210000 -0300" stop="20261222000000 -0300" channel="0142">
-    <title>Sesión de sala</title>
-    <desc>Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.</desc>
-    <date>2005</date>
+  <programme start="20261221071000 -0300" stop="20261221081500 -0300" channel="0142">
+    <title>Speakers CF 2026</title>
+    <desc>Sigue uno de los eventos más destacados de ciencia, tecnología y pensamiento celebrados en Chile: la edición número 15 del Congreso Futuro (CF) que presenta charlas de expertos internacionales y nacionales sobre desafíos globales.</desc>
+    <date>2026</date>
     <category>Especial</category>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/speakerscf2026.jpg" />
   </programme>
-  <programme start="20261222000000 -0300" stop="20261222014000 -0300" channel="0142">
-    <title>Sesión Comisión</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
-  </programme>
-  <programme start="20261222014000 -0300" stop="20261222070000 -0300" channel="0142">
-    <title>Cierre de transmisiones</title>
-    <desc>El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.</desc>
-    <date>2005</date>
-    <category>Especial</category>
+  <programme start="20261221081500 -0300" stop="20261221091500 -0300" channel="0142">
+    <title>Película</title>
+    <desc>Arte cinematográfico mundial.</desc>
     <category>Entretenimiento</category>
     <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pelicula.jpg" />
   </programme>
-  <programme start="20261222070000 -0300" stop="20261222074000 -0300" channel="0142">
-    <title>Apertura de transmisiones</title>
-    <desc>Inicio de emisión diaria del canal.</desc>
-    <date>2007</date>
-    <category>Noticias</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/iniciotx.jpg" />
-  </programme>
-  <programme start="20261222074000 -0300" stop="20261222084000 -0300" channel="0142">
-    <title>Congreso futuro</title>
-    <desc>Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.</desc>
-    <date>2015</date>
-    <category>Noticias</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg" />
-  </programme>
-  <programme start="20261222084000 -0300" stop="20261222093000 -0300" channel="0142">
-    <title>Aula media</title>
-    <desc>Un espacio para aprender acerca de diversos contenidos relacionados con la música, la historia, el arte y la interpretación.</desc>
-    <category>Educativo</category>
-    <category>Musica</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aulamedia.jpg" />
-  </programme>
-  <programme start="20261222093000 -0300" stop="20261222140500 -0300" channel="0142">
-    <title>Sesión Comisión</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
-  </programme>
-  <programme start="20261222140500 -0300" stop="20261222150000 -0300" channel="0142">
-    <title>Despierta conciencia</title>
-    <desc>Análisis de las problemáticas ambientales que afectan la vida de todos los seres vivos del planeta, las energías renovables y la sustentabilidad que están al servicio de la humanidad.</desc>
-    <date>2022</date>
-    <category>Ecología</category>
-    <category>Educativo</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaconciencia.jpg" />
-  </programme>
-  <programme start="20261222150000 -0300" stop="20261222201000 -0300" channel="0142">
-    <title>Sesión de sala</title>
-    <desc>Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.</desc>
-    <date>2005</date>
-    <category>Especial</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg" />
-  </programme>
-  <programme start="20261222201000 -0300" stop="20261222212000 -0300" channel="0142">
-    <title>Sesión Comisión</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
-  </programme>
-  <programme start="20261222212000 -0300" stop="20261222221500 -0300" channel="0142">
-    <title>Congreso futuro</title>
-    <desc>Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.</desc>
-    <date>2015</date>
-    <category>Noticias</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg" />
-  </programme>
-  <programme start="20261222221500 -0300" stop="20261223003000 -0300" channel="0142">
-    <title>Sesión Comisión</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
-  </programme>
-  <programme start="20261223003000 -0300" stop="20261223015200 -0300" channel="0142">
-    <title>Aula media</title>
-    <desc>Un espacio para aprender acerca de diversos contenidos relacionados con la música, la historia, el arte y la interpretación.</desc>
-    <category>Educativo</category>
-    <category>Musica</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aulamedia.jpg" />
-  </programme>
-  <programme start="20261223015200 -0300" stop="20261223070000 -0300" channel="0142">
-    <title>Cierre de transmisiones</title>
-    <desc>El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.</desc>
-    <date>2005</date>
-    <category>Especial</category>
-    <category>Entretenimiento</category>
-    <rating><value>TE</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg" />
-  </programme>
-  <programme start="20261223070000 -0300" stop="20261223074000 -0300" channel="0142">
-    <title>Apertura de transmisiones</title>
-    <desc>Inicio de emisión diaria del canal.</desc>
-    <date>2007</date>
-    <category>Noticias</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/iniciotx.jpg" />
-  </programme>
-  <programme start="20261223074000 -0300" stop="20261223091000 -0300" channel="0142">
-    <title>Congreso futuro</title>
-    <desc>Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.</desc>
-    <date>2015</date>
-    <category>Noticias</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg" />
-  </programme>
-  <programme start="20261223091000 -0300" stop="20261223095000 -0300" channel="0142">
-    <title>Alquimistas</title>
-    <desc>Una serie protagonizada por niños, niñas y adolescentes, que nos presentan un nuevo universo de creación, participación y transformación, desde múltiples y diversas expresiones.</desc>
-    <date>2022</date>
-    <category>Series</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alquimistas.jpg" />
-  </programme>
-  <programme start="20261223095000 -0300" stop="20261223103000 -0300" channel="0142">
-    <title>Enfoque social</title>
-    <desc>Un espacio para hablar libremente sobre la realidad social y económica de Chile.</desc>
-    <date>2022</date>
-    <category>Reportaje</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoquesocial.jpg" />
-  </programme>
-  <programme start="20261223103000 -0300" stop="20261223120000 -0300" channel="0142">
-    <title>Sesión Comisión</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
-  </programme>
-  <programme start="20261223120000 -0300" stop="20261223141500 -0300" channel="0142">
-    <title>Especiales del Senado</title>
-    <desc>Asuntos que interpelan al Senado de Chile.</desc>
-    <date>2020</date>
+  <programme start="20261221091500 -0300" stop="20261221100000 -0300" channel="0142">
+    <title>Profundidad de campos</title>
+    <desc>Conversaciones con los legisladores enfocadas en abordar la agenda legislativa, actualidad política, desarrollo regional y seguridad con diversos senadores de la República.</desc>
+    <date>2018</date>
     <category>Relaciones Públicas</category>
     <category>Política</category>
     <category>Social</category>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/profundidaddecampos.jpg" />
   </programme>
-  <programme start="20261223141500 -0300" stop="20261223143500 -0300" channel="0142">
-    <title>Despierta conciencia</title>
-    <desc>Análisis de las problemáticas ambientales que afectan la vida de todos los seres vivos del planeta, las energías renovables y la sustentabilidad que están al servicio de la humanidad.</desc>
-    <date>2022</date>
-    <category>Ecología</category>
+  <programme start="20261221100000 -0300" stop="20261221141000 -0300" channel="0142">
+    <title>Sesión Comisión</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2009</date>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+  </programme>
+  <programme start="20261221141000 -0300" stop="20261221181000 -0300" channel="0142">
+    <title>Sesión Comisión</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2009</date>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+  </programme>
+  <programme start="20261221181000 -0300" stop="20261221193500 -0300" channel="0142">
+    <title>Futuro Presente</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2000</date>
     <category>Educativo</category>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaconciencia.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futuropresente.jpg" />
   </programme>
-  <programme start="20261223143500 -0300" stop="20261223150000 -0300" channel="0142">
-    <title>Enfoque social</title>
-    <desc>Un espacio para hablar libremente sobre la realidad social y económica de Chile.</desc>
-    <date>2022</date>
+  <programme start="20261221193500 -0300" stop="20261221200500 -0300" channel="0142">
+    <title>Voto femenino: Nuestra voz cuenta</title>
+    <desc>Senadoras y diputadas abordan temas sobre el liderazgo femenino, la ley de cuotas, desafíos en cuanto a la violencia digital y al equilibrio entre la vida laboral y familiar.</desc>
+    <date>2026</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Talk Show</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/votofemeninonuestravozcuenta.jpg" />
+  </programme>
+  <programme start="20261221200500 -0300" stop="20261221204500 -0300" channel="0142">
+    <title>Humanidad, ¿hacia dónde vamos?</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/humanidadhaciadondevamos.jpg" />
+  </programme>
+  <programme start="20261221204500 -0300" stop="20261221222500 -0300" channel="0142">
+    <title>Sesión Comisión</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2009</date>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+  </programme>
+  <programme start="20261221222500 -0300" stop="20261221224500 -0300" channel="0142">
+    <title>Resumen legislativo</title>
+    <desc>Resumen legislativo del Senado de Chile.</desc>
+    <date>2024</date>
+    <category>Especial</category>
+    <category>Política</category>
     <category>Reportaje</category>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoquesocial.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/resumenlegislativo.jpg" />
   </programme>
-  <programme start="20261223150000 -0300" stop="20261223160000 -0300" channel="0142">
-    <title>Sesión Comisión</title>
+  <programme start="20261221224500 -0300" stop="20261221232000 -0300" channel="0142">
+    <title>La previa CF 2027</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
+    <date>2026</date>
+    <category>Series</category>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapreviacf2027.jpg" />
   </programme>
-  <programme start="20261223160000 -0300" stop="20261223201500 -0300" channel="0142">
-    <title>Sesión de sala</title>
-    <desc>Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.</desc>
-    <date>2005</date>
-    <category>Especial</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg" />
-  </programme>
-  <programme start="20261223201500 -0300" stop="20261223212000 -0300" channel="0142">
-    <title>Sesión Comisión</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
-  </programme>
-  <programme start="20261223212000 -0300" stop="20261223220000 -0300" channel="0142">
-    <title>Congreso futuro</title>
-    <desc>Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.</desc>
-    <date>2015</date>
-    <category>Noticias</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg" />
-  </programme>
-  <programme start="20261223220000 -0300" stop="20261223223000 -0300" channel="0142">
-    <title>Alquimistas</title>
-    <desc>Una serie protagonizada por niños, niñas y adolescentes, que nos presentan un nuevo universo de creación, participación y transformación, desde múltiples y diversas expresiones.</desc>
+  <programme start="20261221232000 -0300" stop="20261222011000 -0300" channel="0142">
+    <title>La historia sumergida</title>
+    <desc>Un programa que aborda la historia de la navegación en el sur de Chile a través de los naufragios.</desc>
+    <credits>
+      <actor>Guillermo Canales</actor>
+    </credits>
     <date>2022</date>
     <category>Series</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alquimistas.jpg" />
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lahistoriasumergida.jpg" />
   </programme>
-  <programme start="20261223223000 -0300" stop="20261224010000 -0300" channel="0142">
-    <title>Especiales del Senado</title>
-    <desc>Asuntos que interpelan al Senado de Chile.</desc>
-    <date>2020</date>
+  <programme start="20261222011000 -0300" stop="20261222020000 -0300" channel="0142">
+    <title>Profundidad de campos</title>
+    <desc>Conversaciones con los legisladores enfocadas en abordar la agenda legislativa, actualidad política, desarrollo regional y seguridad con diversos senadores de la República.</desc>
+    <date>2018</date>
     <category>Relaciones Públicas</category>
     <category>Política</category>
     <category>Social</category>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/especialesdelsenado.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/profundidaddecampos.jpg" />
   </programme>
-  <programme start="20261224010000 -0300" stop="20261224070000 -0300" channel="0142">
-    <title>Cierre de transmisiones</title>
-    <desc>El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.</desc>
-    <date>2005</date>
-    <category>Especial</category>
+  <programme start="20261222020000 -0300" stop="20261222033000 -0300" channel="0142">
+    <title>Sesión Comisión</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2009</date>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+  </programme>
+  <programme start="20261222033000 -0300" stop="20261222041000 -0300" channel="0142">
+    <title>Película</title>
+    <desc>Arte cinematográfico mundial.</desc>
     <category>Entretenimiento</category>
     <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pelicula.jpg" />
+  </programme>
+  <programme start="20261222041000 -0300" stop="20261222044500 -0300" channel="0142">
+    <title>La previa CF 2027</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapreviacf2027.jpg" />
+  </programme>
+  <programme start="20261222044500 -0300" stop="20261222070000 -0300" channel="0142">
+    <title>Cierre de transmisiones</title>
+    <desc>El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.</desc>
+    <date>2009</date>
+    <category>Noticias</category>
+    <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg" />
   </programme>
-  <programme start="20261224070000 -0300" stop="20261224072000 -0300" channel="0142">
+  <programme start="20261222070000 -0300" stop="20261222071000 -0300" channel="0142">
     <title>Apertura de transmisiones</title>
     <desc>Inicio de emisión diaria del canal.</desc>
     <date>2007</date>
@@ -37534,40 +37425,15 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/iniciotx.jpg" />
   </programme>
-  <programme start="20261224072000 -0300" stop="20261224080500 -0300" channel="0142">
-    <title>Aula media</title>
-    <desc>Un espacio para aprender acerca de diversos contenidos relacionados con la música, la historia, el arte y la interpretación.</desc>
-    <category>Educativo</category>
-    <category>Musica</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/aulamedia.jpg" />
-  </programme>
-  <programme start="20261224080500 -0300" stop="20261224084500 -0300" channel="0142">
-    <title>Congreso futuro</title>
-    <desc>Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.</desc>
-    <date>2015</date>
-    <category>Noticias</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg" />
-  </programme>
-  <programme start="20261224084500 -0300" stop="20261224092000 -0300" channel="0142">
-    <title>Enfoque social</title>
-    <desc>Un espacio para hablar libremente sobre la realidad social y económica de Chile.</desc>
-    <date>2022</date>
-    <category>Reportaje</category>
+  <programme start="20261222071000 -0300" stop="20261222073500 -0300" channel="0142">
+    <title>Speakers CF 2026</title>
+    <desc>Sigue uno de los eventos más destacados de ciencia, tecnología y pensamiento celebrados en Chile: la edición número 15 del Congreso Futuro (CF) que presenta charlas de expertos internacionales y nacionales sobre desafíos globales.</desc>
+    <date>2026</date>
+    <category>Especial</category>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enfoquesocial.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/speakerscf2026.jpg" />
   </programme>
-  <programme start="20261224092000 -0300" stop="20261224093500 -0300" channel="0142">
-    <title>Despierta conciencia</title>
-    <desc>Análisis de las problemáticas ambientales que afectan la vida de todos los seres vivos del planeta, las energías renovables y la sustentabilidad que están al servicio de la humanidad.</desc>
-    <date>2022</date>
-    <category>Ecología</category>
-    <category>Educativo</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaconciencia.jpg" />
-  </programme>
-  <programme start="20261224093500 -0300" stop="20261224104500 -0300" channel="0142">
+  <programme start="20261222073500 -0300" stop="20261222093000 -0300" channel="0142">
     <title>Sesión Comisión</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <date>2009</date>
@@ -37576,90 +37442,334 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <rating><value>18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
   </programme>
-  <programme start="20261224104500 -0300" stop="20261224113000 -0300" channel="0142">
-    <title>Alquimistas</title>
-    <desc>Una serie protagonizada por niños, niñas y adolescentes, que nos presentan un nuevo universo de creación, participación y transformación, desde múltiples y diversas expresiones.</desc>
+  <programme start="20261222093000 -0300" stop="20261222160000 -0300" channel="0142">
+    <title>Sesión Comisión</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2009</date>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+  </programme>
+  <programme start="20261222160000 -0300" stop="20261222201000 -0300" channel="0142">
+    <title>Sesión de sala</title>
+    <desc>Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.</desc>
+    <date>2005</date>
+    <category>Especial</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg" />
+  </programme>
+  <programme start="20261222201000 -0300" stop="20261222204000 -0300" channel="0142">
+    <title>La previa CF 2027</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapreviacf2027.jpg" />
+  </programme>
+  <programme start="20261222204000 -0300" stop="20261222220000 -0300" channel="0142">
+    <title>Sesión Comisión</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2009</date>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+  </programme>
+  <programme start="20261222220000 -0300" stop="20261222225000 -0300" channel="0142">
+    <title>Profundidad de campos</title>
+    <desc>Conversaciones con los legisladores enfocadas en abordar la agenda legislativa, actualidad política, desarrollo regional y seguridad con diversos senadores de la República.</desc>
+    <date>2018</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/profundidaddecampos.jpg" />
+  </programme>
+  <programme start="20261222225000 -0300" stop="20261222232000 -0300" channel="0142">
+    <title>Voto femenino: Nuestra voz cuenta</title>
+    <desc>Senadoras y diputadas abordan temas sobre el liderazgo femenino, la ley de cuotas, desafíos en cuanto a la violencia digital y al equilibrio entre la vida laboral y familiar.</desc>
+    <date>2026</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Talk Show</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/votofemeninonuestravozcuenta.jpg" />
+  </programme>
+  <programme start="20261222232000 -0300" stop="20261223004500 -0300" channel="0142">
+    <title>Futuro Presente</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2000</date>
+    <category>Educativo</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futuropresente.jpg" />
+  </programme>
+  <programme start="20261223004500 -0300" stop="20261223013500 -0300" channel="0142">
+    <title>Profundidad de campos</title>
+    <desc>Conversaciones con los legisladores enfocadas en abordar la agenda legislativa, actualidad política, desarrollo regional y seguridad con diversos senadores de la República.</desc>
+    <date>2018</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/profundidaddecampos.jpg" />
+  </programme>
+  <programme start="20261223013500 -0300" stop="20261223034000 -0300" channel="0142">
+    <title>Neruda, el hombre y su obra</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <category>Biográfica</category>
+    <category>Documental</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nerudaelhombreysuobra.jpg" />
+  </programme>
+  <programme start="20261223034000 -0300" stop="20261223043500 -0300" channel="0142">
+    <title>Humanidad, ¿hacia dónde vamos?</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/humanidadhaciadondevamos.jpg" />
+  </programme>
+  <programme start="20261223043500 -0300" stop="20261223070000 -0300" channel="0142">
+    <title>Cierre de transmisiones</title>
+    <desc>El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.</desc>
+    <date>2009</date>
+    <category>Noticias</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg" />
+  </programme>
+  <programme start="20261223070000 -0300" stop="20261223071000 -0300" channel="0142">
+    <title>Apertura de transmisiones</title>
+    <desc>Inicio de emisión diaria del canal.</desc>
+    <date>2007</date>
+    <category>Noticias</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/iniciotx.jpg" />
+  </programme>
+  <programme start="20261223071000 -0300" stop="20261223075500 -0300" channel="0142">
+    <title>Speakers CF 2026</title>
+    <desc>Sigue uno de los eventos más destacados de ciencia, tecnología y pensamiento celebrados en Chile: la edición número 15 del Congreso Futuro (CF) que presenta charlas de expertos internacionales y nacionales sobre desafíos globales.</desc>
+    <date>2026</date>
+    <category>Especial</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/speakerscf2026.jpg" />
+  </programme>
+  <programme start="20261223075500 -0300" stop="20261223093000 -0300" channel="0142">
+    <title>Sesión Comisión</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2009</date>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+  </programme>
+  <programme start="20261223093000 -0300" stop="20261223160500 -0300" channel="0142">
+    <title>Sesión Comisión</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2009</date>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+  </programme>
+  <programme start="20261223160500 -0300" stop="20261223200500 -0300" channel="0142">
+    <title>Sesión de sala</title>
+    <desc>Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.</desc>
+    <date>2005</date>
+    <category>Especial</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg" />
+  </programme>
+  <programme start="20261223200500 -0300" stop="20261223203500 -0300" channel="0142">
+    <title>La previa CF 2027</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapreviacf2027.jpg" />
+  </programme>
+  <programme start="20261223203500 -0300" stop="20261223210500 -0300" channel="0142">
+    <title>Voto femenino 2026</title>
+    <desc>Senadoras y diputadas buscan responder, a 74 años de la histórica conquista del voto femenino, qué desafíos siguen pendientes para alcanzar una representación más equitativa en los espacios de poder.</desc>
+    <date>2026</date>
+    <category>Social</category>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/votofemenino2026.jpg" />
+  </programme>
+  <programme start="20261223210500 -0300" stop="20261223221000 -0300" channel="0142">
+    <title>Profundidad de campos</title>
+    <desc>Conversaciones con los legisladores enfocadas en abordar la agenda legislativa, actualidad política, desarrollo regional y seguridad con diversos senadores de la República.</desc>
+    <date>2018</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/profundidaddecampos.jpg" />
+  </programme>
+  <programme start="20261223221000 -0300" stop="20261223231000 -0300" channel="0142">
+    <title>Futuro Presente</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2000</date>
+    <category>Educativo</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futuropresente.jpg" />
+  </programme>
+  <programme start="20261223231000 -0300" stop="20261223235500 -0300" channel="0142">
+    <title>Humanidad, ¿hacia dónde vamos?</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/humanidadhaciadondevamos.jpg" />
+  </programme>
+  <programme start="20261223235500 -0300" stop="20261224015000 -0300" channel="0142">
+    <title>La historia sumergida</title>
+    <desc>Un programa que aborda la historia de la navegación en el sur de Chile a través de los naufragios.</desc>
+    <credits>
+      <actor>Guillermo Canales</actor>
+    </credits>
     <date>2022</date>
     <category>Series</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alquimistas.jpg" />
-  </programme>
-  <programme start="20261224113000 -0300" stop="20261224130500 -0300" channel="0142">
-    <title>Sesión Comisión</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lahistoriasumergida.jpg" />
   </programme>
-  <programme start="20261224130500 -0300" stop="20261224140000 -0300" channel="0142">
-    <title>Sesión Comisión</title>
+  <programme start="20261224015000 -0300" stop="20261224023000 -0300" channel="0142">
+    <title>La previa CF 2027</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
+    <date>2026</date>
+    <category>Series</category>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapreviacf2027.jpg" />
   </programme>
-  <programme start="20261224140000 -0300" stop="20261224145000 -0300" channel="0142">
-    <title>Sesión de sala</title>
-    <desc>Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.</desc>
-    <date>2005</date>
-    <category>Especial</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg" />
+  <programme start="20261224023000 -0300" stop="20261224045500 -0300" channel="0142">
+    <title>Película</title>
+    <desc>Arte cinematográfico mundial.</desc>
+    <category>Entretenimiento</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pelicula.jpg" />
   </programme>
-  <programme start="20261224145000 -0300" stop="20261224163500 -0300" channel="0142">
-    <title>Sesión Comisión</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261224045500 -0300" stop="20261224070000 -0300" channel="0142">
+    <title>Cierre de transmisiones</title>
+    <desc>El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.</desc>
     <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
-  </programme>
-  <programme start="20261224163500 -0300" stop="20261224182000 -0300" channel="0142">
-    <title>Sesión de sala</title>
-    <desc>Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.</desc>
-    <date>2005</date>
-    <category>Especial</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg" />
-  </programme>
-  <programme start="20261224182000 -0300" stop="20261224183500 -0300" channel="0142">
-    <title>Despierta conciencia</title>
-    <desc>Análisis de las problemáticas ambientales que afectan la vida de todos los seres vivos del planeta, las energías renovables y la sustentabilidad que están al servicio de la humanidad.</desc>
-    <date>2022</date>
-    <category>Ecología</category>
-    <category>Educativo</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaconciencia.jpg" />
-  </programme>
-  <programme start="20261224183500 -0300" stop="20261224202000 -0300" channel="0142">
-    <title>Sesión Comisión</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <date>2009</date>
-    <category>Relaciones Públicas</category>
-    <category>Social</category>
-    <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
-  </programme>
-  <programme start="20261224202000 -0300" stop="20261224233000 -0300" channel="0142">
-    <title>Sesión de sala</title>
-    <desc>Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.</desc>
-    <date>2005</date>
-    <category>Especial</category>
-    <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg" />
-  </programme>
-  <programme start="20261224233000 -0300" stop="20261225003000 -0300" channel="0142">
-    <title>Congreso futuro</title>
-    <desc>Un debate respecto a la urgente necesidad de que en Chile se cuente con más y mejor ciencia y tecnología.</desc>
-    <date>2015</date>
     <category>Noticias</category>
     <rating><value>18</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/congresofuturo.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg" />
+  </programme>
+  <programme start="20261224070000 -0300" stop="20261224071000 -0300" channel="0142">
+    <title>Apertura de transmisiones</title>
+    <desc>Inicio de emisión diaria del canal.</desc>
+    <date>2007</date>
+    <category>Noticias</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/iniciotx.jpg" />
+  </programme>
+  <programme start="20261224071000 -0300" stop="20261224110000 -0300" channel="0142">
+    <title>Sesión Comisión</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2009</date>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+  </programme>
+  <programme start="20261224110000 -0300" stop="20261224115000 -0300" channel="0142">
+    <title>Speakers CF 2026</title>
+    <desc>Sigue uno de los eventos más destacados de ciencia, tecnología y pensamiento celebrados en Chile: la edición número 15 del Congreso Futuro (CF) que presenta charlas de expertos internacionales y nacionales sobre desafíos globales.</desc>
+    <date>2026</date>
+    <category>Especial</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/speakerscf2026.jpg" />
+  </programme>
+  <programme start="20261224115000 -0300" stop="20261224144000 -0300" channel="0142">
+    <title>Sesión de sala</title>
+    <desc>Espacio donde se muestra el debate de los proyectos, diferentes opiniones y posturas de los Diputados. Entrevistas a sus autores y a quienes han participado en la elaboración de la norma.</desc>
+    <date>2005</date>
+    <category>Especial</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesiondesala.jpg" />
+  </programme>
+  <programme start="20261224144000 -0300" stop="20261224153000 -0300" channel="0142">
+    <title>Profundidad de campos</title>
+    <desc>Conversaciones con los legisladores enfocadas en abordar la agenda legislativa, actualidad política, desarrollo regional y seguridad con diversos senadores de la República.</desc>
+    <date>2018</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/profundidaddecampos.jpg" />
+  </programme>
+  <programme start="20261224153000 -0300" stop="20261224160000 -0300" channel="0142">
+    <title>La previa CF 2027</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lapreviacf2027.jpg" />
+  </programme>
+  <programme start="20261224160000 -0300" stop="20261224163000 -0300" channel="0142">
+    <title>Voto femenino: Nuestra voz cuenta</title>
+    <desc>Senadoras y diputadas abordan temas sobre el liderazgo femenino, la ley de cuotas, desafíos en cuanto a la violencia digital y al equilibrio entre la vida laboral y familiar.</desc>
+    <date>2026</date>
+    <category>Relaciones Públicas</category>
+    <category>Política</category>
+    <category>Talk Show</category>
+    <category>Social</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/votofemeninonuestravozcuenta.jpg" />
+  </programme>
+  <programme start="20261224163000 -0300" stop="20261224175000 -0300" channel="0142">
+    <title>Sesión Comisión</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2009</date>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+  </programme>
+  <programme start="20261224175000 -0300" stop="20261224192500 -0300" channel="0142">
+    <title>Película</title>
+    <desc>Arte cinematográfico mundial.</desc>
+    <category>Entretenimiento</category>
+    <rating><value>TE</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pelicula.jpg" />
+  </programme>
+  <programme start="20261224192500 -0300" stop="20261224210000 -0300" channel="0142">
+    <title>Sesión Comisión</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2009</date>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+  </programme>
+  <programme start="20261224210000 -0300" stop="20261224214500 -0300" channel="0142">
+    <title>Humanidad, ¿hacia dónde vamos?</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2026</date>
+    <category>Series</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/humanidadhaciadondevamos.jpg" />
+  </programme>
+  <programme start="20261224214500 -0300" stop="20261224230000 -0300" channel="0142">
+    <title>Sesión Comisión</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2009</date>
+    <category>Relaciones Públicas</category>
+    <category>Social</category>
+    <rating><value>18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/sesioncomision.jpg" />
+  </programme>
+  <programme start="20261224230000 -0300" stop="20261225000000 -0300" channel="0142">
+    <title>Futuro Presente</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <date>2000</date>
+    <category>Educativo</category>
+    <rating><value>14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futuropresente.jpg" />
   </programme>
   <programme start="20261217130000 -0300" stop="20261217200000 -0300" channel="0143">
     <title>CDTV</title>
@@ -340580,109 +340690,111 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <episode-num system="onscreen">Episodio 1</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261220204500 -0300" stop="20261220214500 -0300" channel="0401">
+  <programme start="20261220204500 -0300" stop="20261220233500 -0300" channel="0401">
     <title>Supercopa 2026 • Coquimbo Unido vs Universidad Católica</title>
     <sub-title>Coquimbo Unido vs Universidad Católica</sub-title>
     <desc>Coquimbo Unido vs Universidad Católica | La información de este programa no se encuentra disponible.</desc>
     <episode-num system="onscreen">T2 E1</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261220214500 -0300" stop="20261220220000 -0300" channel="0401">
+  <programme start="20261220233500 -0300" stop="20261221003500 -0300" channel="0401">
+    <title>Liga de básquet Chery by Cecinas Llanquihue • Colegio los Leones vs CD Valdivia / Final 3 / 20-12-2026</title>
+    <sub-title>Colegio los Leones vs CD Valdivia / Final 3 / 20-12-2026</sub-title>
+    <desc>Colegio los Leones vs CD Valdivia / Final 3 / 20-12-2026 | La información de este programa no se encuentra disponible.</desc>
+    <episode-num system="onscreen">T1 E21</episode-num>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ligadebasquetcherybycecinasllanquihue.jpg" />
+  </programme>
+  <programme start="20261221003500 -0300" stop="20261221010000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261220220000 -0300" stop="20261221020000 -0300" channel="0401">
+  <programme start="20261221010000 -0300" stop="20261221050000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261221020000 -0300" stop="20261221060000 -0300" channel="0401">
+  <programme start="20261221050000 -0300" stop="20261221090000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261221060000 -0300" stop="20261221100000 -0300" channel="0401">
+  <programme start="20261221090000 -0300" stop="20261221130000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261221100000 -0300" stop="20261221140000 -0300" channel="0401">
+  <programme start="20261221130000 -0300" stop="20261221170000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261221140000 -0300" stop="20261221180000 -0300" channel="0401">
+  <programme start="20261221170000 -0300" stop="20261221210000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261221180000 -0300" stop="20261221220000 -0300" channel="0401">
+  <programme start="20261221210000 -0300" stop="20261222010000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261221220000 -0300" stop="20261222020000 -0300" channel="0401">
+  <programme start="20261222010000 -0300" stop="20261222050000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261222020000 -0300" stop="20261222060000 -0300" channel="0401">
+  <programme start="20261222050000 -0300" stop="20261222090000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261222060000 -0300" stop="20261222100000 -0300" channel="0401">
+  <programme start="20261222090000 -0300" stop="20261222130000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261222100000 -0300" stop="20261222140000 -0300" channel="0401">
+  <programme start="20261222130000 -0300" stop="20261222170000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261222140000 -0300" stop="20261222180000 -0300" channel="0401">
+  <programme start="20261222170000 -0300" stop="20261222210000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261222180000 -0300" stop="20261222220000 -0300" channel="0401">
+  <programme start="20261222210000 -0300" stop="20261223010000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261222220000 -0300" stop="20261223020000 -0300" channel="0401">
+  <programme start="20261223010000 -0300" stop="20261223050000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261223020000 -0300" stop="20261223060000 -0300" channel="0401">
+  <programme start="20261223050000 -0300" stop="20261223090000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261223060000 -0300" stop="20261223100000 -0300" channel="0401">
+  <programme start="20261223090000 -0300" stop="20261223130000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261223100000 -0300" stop="20261223140000 -0300" channel="0401">
+  <programme start="20261223130000 -0300" stop="20261223170000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261223140000 -0300" stop="20261223180000 -0300" channel="0401">
+  <programme start="20261223170000 -0300" stop="20261223210000 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
-  <programme start="20261223180000 -0300" stop="20261223220000 -0300" channel="0401">
-    <title>TNT Sports Premium Chile</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
-  </programme>
-  <programme start="20261223220000 -0300" stop="20261223235959 -0300" channel="0401">
+  <programme start="20261223210000 -0300" stop="20261223235959 -0300" channel="0401">
     <title>TNT Sports Premium Chile</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
@@ -341682,7 +341794,7 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <episode-num system="onscreen">Episodio 1</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/redbullsoapboxrace.jpg" />
   </programme>
-  <programme start="20261220230000 -0300" stop="20261221000000 -0300" channel="0403">
+  <programme start="20261220230000 -0300" stop="20261220233000 -0300" channel="0403">
     <title>Red Bull Soapbox Race • Iowa</title>
     <sub-title>Iowa</sub-title>
     <desc>Iowa | La carrera sin motor y con muchos obstáculos pondrá a prueba a los participantes durante todo el día. ¿Habrán hecho los equipos lo suficiente para que sus máquinas lleguen a la meta o los obstáculos serán demasiado grandes?</desc>
@@ -341702,92 +341814,103 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <episode-num system="onscreen">Episodio 2</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/redbullsoapboxrace.jpg" />
   </programme>
-  <programme start="20261221000000 -0300" stop="20261221040000 -0300" channel="0403">
+  <programme start="20261220233000 -0300" stop="20261221003000 -0300" channel="0403">
+    <title>Red Bull Valparaíso Cerro Abajo 2026</title>
+    <desc>Repetición ║ Episodio 1 | La información de este programa no se encuentra disponible.</desc>
+    <episode-num system="onscreen">Episodio 1</episode-num>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0403_fallback.jpg" />
+  </programme>
+  <programme start="20261221003000 -0300" stop="20261221010000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261221040000 -0300" stop="20261221080000 -0300" channel="0403">
+  <programme start="20261221010000 -0300" stop="20261221050000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261221080000 -0300" stop="20261221120000 -0300" channel="0403">
+  <programme start="20261221050000 -0300" stop="20261221090000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261221120000 -0300" stop="20261221160000 -0300" channel="0403">
+  <programme start="20261221090000 -0300" stop="20261221130000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261221160000 -0300" stop="20261221200000 -0300" channel="0403">
+  <programme start="20261221130000 -0300" stop="20261221170000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261221200000 -0300" stop="20261222000000 -0300" channel="0403">
+  <programme start="20261221170000 -0300" stop="20261221210000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261222000000 -0300" stop="20261222040000 -0300" channel="0403">
+  <programme start="20261221210000 -0300" stop="20261222010000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261222040000 -0300" stop="20261222080000 -0300" channel="0403">
+  <programme start="20261222010000 -0300" stop="20261222050000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261222080000 -0300" stop="20261222120000 -0300" channel="0403">
+  <programme start="20261222050000 -0300" stop="20261222090000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261222120000 -0300" stop="20261222160000 -0300" channel="0403">
+  <programme start="20261222090000 -0300" stop="20261222130000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261222160000 -0300" stop="20261222200000 -0300" channel="0403">
+  <programme start="20261222130000 -0300" stop="20261222170000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261222200000 -0300" stop="20261223000000 -0300" channel="0403">
+  <programme start="20261222170000 -0300" stop="20261222210000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261223000000 -0300" stop="20261223040000 -0300" channel="0403">
+  <programme start="20261222210000 -0300" stop="20261223010000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261223040000 -0300" stop="20261223080000 -0300" channel="0403">
+  <programme start="20261223010000 -0300" stop="20261223050000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261223080000 -0300" stop="20261223120000 -0300" channel="0403">
+  <programme start="20261223050000 -0300" stop="20261223090000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261223120000 -0300" stop="20261223160000 -0300" channel="0403">
+  <programme start="20261223090000 -0300" stop="20261223130000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261223160000 -0300" stop="20261223200000 -0300" channel="0403">
+  <programme start="20261223130000 -0300" stop="20261223170000 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
   </programme>
-  <programme start="20261223200000 -0300" stop="20261223235959 -0300" channel="0403">
+  <programme start="20261223170000 -0300" stop="20261223210000 -0300" channel="0403">
+    <title>TNT Sports</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
+  </programme>
+  <programme start="20261223210000 -0300" stop="20261223235959 -0300" channel="0403">
     <title>TNT Sports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntsports.jpg" />
@@ -539797,7 +539920,7 @@ Diarios de un nómada es adrenalina, paisajes y experiencias, pero también Hist
   </programme>
   <programme start="20261224170000 -0300" stop="20261224190000 -0300" channel="0642">
     <title>Deck the Halls</title>
-    <desc>Estreno ║ Un investigador novato (Kathy Najimy) ayuda a una detective (Scottie Thompson) investigar el secuestro de su padre (David Selby).</desc>
+    <desc>Estreno ║ Un empresario y su chofer son secuestrados cuando se disponen a salir en su coche. Su hija, una famosa investigadora que colabora con la policía, pone todos los medios a su alcance para encontrarles. Mientras tanto, los secuestradores piden un rescate millonario.</desc>
     <credits>
       <director>Ron Underwood</director>
       <actor>Kathy Najimy</actor>
@@ -539825,8 +539948,9 @@ Diarios de un nómada es adrenalina, paisajes y experiencias, pero también Hist
     <category>Holiday</category>
     <category>Mystery</category>
     <category>Crime drama</category>
+    <country>Canadá</country>
     <rating><value>TVPG</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0642_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/deckthehalls.jpg" />
   </programme>
   <programme start="20261224190000 -0300" stop="20261224210000 -0300" channel="0642">
     <title>12 Dates of Christmas</title>
@@ -729941,7 +730065,7 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
   </programme>
   <programme start="20261223174700 -0300" stop="20261223192600 -0300" channel="1830">
     <title>Ambición sangrienta</title>
-    <desc>Un ladrón se convierte en un ciudadano respetable después de salir de la cárcel.</desc>
+    <desc>Un abogado y dos compinches aclaran una serie de delitos relacionados con los derechos mineros.</desc>
     <credits>
       <director>Jaime Salvador</director>
       <actor>Demetrio González</actor>
@@ -729963,6 +730087,7 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
     <date>1968</date>
     <category>Movie</category>
     <category>Drama</category>
+    <country>México</country>
     <rating><value>A</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0830_fallback.jpg" />
   </programme>
@@ -730123,7 +730248,7 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
   </programme>
   <programme start="20261224090800 -0300" stop="20261224110000 -0300" channel="1830">
     <title>Del otro lado del puente</title>
-    <desc>Mientras un joven cantante intenta sobrevivir en la frontera, otro siempre tiene problemas con la policía.</desc>
+    <desc>Entre chicanos de Los Ángeles, el joven Alberto vive con la familia de Dany, su hermano mayor. Alberto estudia en la UCLA con apoyo del profesor Bob. Otro joven, Jimy Joe, que vive con su hermana Estela, es alentado a dejar la drogadicción en un centro de readaptación juvenil coordinado por Many. Estela ve como Jimy Joe es golpeado por unos pandilleros. Desilusionado de una gringa, Alberto conoce en una discoteca a Estela y se hace su novio. Jimy Joe es sorprendido con sus amigos por una pandilla y sólo él queda vivo al cabo de una feroz pelea, pero con el cráneo fracturado. Operarlo resulta muy caro, por lo que Alberto y Many deciden recaudar fondos con un espectáculo en el Convention Center. Alberto triunfa ahí como compositor y cantante. Ya salvado, Jimy Joe baila en la calle una pieza de Alberto con este mismo, Estela y otros.</desc>
     <credits>
       <director>Gonzalo Martínez Ortega</director>
       <actor>Juan Gabriel</actor>
@@ -730142,6 +730267,7 @@ Cuando Young Joo y Dong Joon descubren corrupción corporativa masiva con Taebae
     <date>1980</date>
     <category>Movie</category>
     <category>Musical</category>
+    <country>México</country>
     <rating><value>A</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0830_fallback.jpg" />
   </programme>
@@ -866750,8 +866876,9 @@ Tras la promoción de cinco profesionales destacadas, Vicente invita a las selec
   </programme>
   <programme start="20261224020000 -0300" stop="20261224033500 -0300" channel="0870">
     <title>R2 y el caso del cadáver sin cabeza</title>
-    <desc>Un inspector de la policía investiga el caso de un rico hombre de negocios cuya joven y hermosa esposa está amenazada de secuestro.</desc>
+    <desc>R2 está atravesando una mala racha: sus últimos fracasos le han valido la bronca del inspector jefe. Se consuela visitando el bar de Didi para animarse escuchando música, sobre todo blues. Además, su jefe está celoso desde que ha descubierto que recibe cartas del Palacio de La Zarzuela. Ayudado por su inseparable y fiel Inspector Cárdenas, R2 trata de resolver todo los casos que se le presentan, recurriendo a métodos más bien heterodoxos, que incluyen el uso de disfraces. Un día, decide resolver un caso muy interesante: el chantaje de que es objeto un rico hombre de negocios a quien amenazan con secuestrar a su joven esposa.</desc>
     <credits>
+      <director>Álvaro Sáenz de Heredia</director>
       <actor>Javier Gurruchaga</actor>
       <actor>Jesús Bonilla</actor>
       <actor>José Carabias</actor>
@@ -866760,6 +866887,7 @@ Tras la promoción de cinco profesionales destacadas, Vicente invita a las selec
     <date>2005</date>
     <category>Movie</category>
     <category>Comedy</category>
+    <country>España</country>
     <rating><value>B</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0870_fallback.jpg" />
   </programme>
