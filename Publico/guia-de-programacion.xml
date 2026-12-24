@@ -24826,9 +24826,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
   </programme>
   <programme start="20261227010000 -0300" stop="20261227020000 -0300" channel="0123">
     <title>Historias De Ultratumba</title>
-    <desc>Entre el mundo que vemos y las cosas que tememos ... hay puertas. Cuando se abren ... Las pesadillas se hacen realidad. Estas son las historias verdaderas de lo inocente y lo inimaginable.
-
-Basado en hechos reales, A Haunting dramatiza algunas de las historias más aterradoras, revelando un mundo en el que la tragedia, el suicidio y el asesinato han dejado impresiones psíquicas tan poderosas que las personas inocentes se ven obligadas a lidiar con ellas décadas después. A través de fascinantes relatos en primera persona, el misterio y el origen de cada inquietud se revela poderosamente y deja una sensación persistente de que la vida y la muerte son mucho más fuertes de lo que cualquiera podría haber imaginado.</desc>
+    <desc>Historias de sucesos paranormales de todas partes de los EE.UU. contadas por los mismos testigos.</desc>
     <credits>
       <actor>Anthony D. Call</actor>
     </credits>
@@ -289189,11 +289187,18 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ligadeprimera.jpg" />
   </programme>
-  <programme start="20261226212500 -0300" stop="20261227004500 -0300" channel="0401">
+  <programme start="20261226212500 -0300" stop="20261226230500 -0300" channel="0401">
     <title>Clásicos Cdf • U. de Chile - U. Española - Aper. 2009 - Final Ida</title>
     <sub-title>U. de Chile - U. Española - Aper. 2009 - Final Ida</sub-title>
     <desc>U. de Chile - U. Española - Aper. 2009 - Final Ida | La información de este programa no se encuentra disponible.</desc>
     <episode-num system="onscreen">Episodio 28</episode-num>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
+  </programme>
+  <programme start="20261226230500 -0300" stop="20261227004500 -0300" channel="0401">
+    <title>Clásicos Cdf • U. Española - U. de Chile - Aper. 2009 - Final Vuelta</title>
+    <sub-title>U. Española - U. de Chile - Aper. 2009 - Final Vuelta</sub-title>
+    <desc>U. Española - U. de Chile - Aper. 2009 - Final Vuelta | La información de este programa no se encuentra disponible.</desc>
+    <episode-num system="onscreen">Episodio 29</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0401_fallback.jpg" />
   </programme>
   <programme start="20261227004500 -0300" stop="20261227025500 -0300" channel="0401">
@@ -290465,7 +290470,7 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <episode-num system="onscreen">Episodio 6</episode-num>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/redbullsoapboxrace.jpg" />
   </programme>
-  <programme start="20261226213000 -0300" stop="20261227003000 -0300" channel="0403">
+  <programme start="20261226213000 -0300" stop="20261226233000 -0300" channel="0403">
     <title>Liga de Primera • Universidad Catolica vs Everton</title>
     <sub-title>Universidad Catolica vs Everton</sub-title>
     <desc>Universidad Catolica vs Everton | Vive los partidos de la 110º edición de la primera categoría del fútbol chileno. Los 16 equipos juegan 30 partidos cada uno a lo largo de 30 fechas bajo el sistema de todos contra todos. Los amantes del deporte podrán disfrutar de los encuentros más emocionantes entre los mejores equipos de Chile.</desc>
@@ -290475,6 +290480,13 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <episode-num system="onscreen">T31 E1</episode-num>
     <rating><value>14</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ligadeprimera.jpg" />
+  </programme>
+  <programme start="20261226233000 -0300" stop="20261227003000 -0300" channel="0403">
+    <title>Copec RallyMobil • Copec Rally Mobil 2026</title>
+    <sub-title>Copec Rally Mobil 2026</sub-title>
+    <desc>Copec Rally Mobil 2026 | La información de este programa no se encuentra disponible.</desc>
+    <episode-num system="onscreen">Episodio 2</episode-num>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/copecrallymobil.jpg" />
   </programme>
   <programme start="20261227003000 -0300" stop="20261227021000 -0300" channel="0403">
     <title>Primera división de Chile • U de Chile vs Unión Española, Final Ida</title>
@@ -325258,7 +325270,92 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Ciclicmo de ruta que combina adrenalina, paisajes y patrimonio cultural de turquia.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
   </programme>
-  <programme start="20261228010000 -0300" stop="20261229020000 -0300" channel="0420">
+  <programme start="20261228010000 -0300" stop="20261228020000 -0300" channel="0420">
+    <title>3 Rounds</title>
+    <desc>Disfruta lo mejor de las luchas, con analisis de cada round solo en 3 rounds</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228020000 -0300" stop="20261228033000 -0300" channel="0420">
+    <title>Tour Turquia</title>
+    <desc>Ciclicmo de ruta que combina adrenalina, paisajes y patrimonio cultural de turquia.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228033000 -0300" stop="20261228053000 -0300" channel="0420">
+    <title>Tour Hungria</title>
+    <desc>Lo mejor del ciclismo profesonal en un maravilloso escenario en los mejores caminos de hungria.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228053000 -0300" stop="20261228060000 -0300" channel="0420">
+    <title>3 Rounds</title>
+    <desc>Disfruta lo mejor de las luchas, con analisis de cada round solo en 3 rounds</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228060000 -0300" stop="20261228070000 -0300" channel="0420">
+    <title>Especial Checo Perez</title>
+    <desc>Espectacular documental que cuenta los momentos mas importantes en la carrera profesional del piloto mexicano de la formula 1 sergio checo perez</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228070000 -0300" stop="20261228090000 -0300" channel="0420">
+    <title>Clásica De San Sebastián</title>
+    <desc>Disfruta de La Clasica de San Sebastian donde se reunen los mejores equipos de ciclistas del mundo.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228090000 -0300" stop="20261228093000 -0300" channel="0420">
+    <title>Mas Grande que el Oro</title>
+    <desc>Mini serie documental que relata los momentos mas importantes en la vida profesional de varias leyendas del deporte</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228093000 -0300" stop="20261228130000 -0300" channel="0420">
+    <title>Liga Profesional Baloncesto Colombiano I Semestre</title>
+    <desc>Revive lo mejor de los partidos del primer semestre de la liga profesional colombiana de basquetbol.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228130000 -0300" stop="20261228133000 -0300" channel="0420">
+    <title>Rally Abu Dhabi</title>
+    <desc>El Abu Dhabi Desert Challenge es una exigente competencia de rallyraid disputada en las dunas del desierto de Rub alJali y reune a los mejores pilotos de autos y motos del mundo en cinco etapas de resistencia extrema para definir los titulos mundiales.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228133000 -0300" stop="20261228151500 -0300" channel="0420">
+    <title>Tour De La Provence</title>
+    <desc>Vive la emocion de esta carrera de tres etapas en los hermosos paisajes de los alpes franceces.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228151500 -0300" stop="20261228173000 -0300" channel="0420">
+    <title>Tour Hungria</title>
+    <desc>Lo mejor del ciclismo profesonal en un maravilloso escenario en los mejores caminos de hungria.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228173000 -0300" stop="20261228200000 -0300" channel="0420">
+    <title>Liga Profesional Baloncesto Colombiano I Semestre</title>
+    <desc>Revive lo mejor de los partidos del primer semestre de la liga profesional colombiana de basquetbol.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228200000 -0300" stop="20261228210000 -0300" channel="0420">
+    <title>Deportes En Claro</title>
+    <desc>Adentrate en este espacio dedicado al futbol mexicano con analisis de partidos, jugadores y opiniones, todo en deportes claro</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228210000 -0300" stop="20261228223000 -0300" channel="0420">
+    <title>Marca Claro</title>
+    <desc>Debates, analisis, destacados de la semana, todo sobre el futbol mexicano y deportes internacionales en claro sports MVS radio</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228223000 -0300" stop="20261228230000 -0300" channel="0420">
+    <title>3 Rounds</title>
+    <desc>Disfruta lo mejor de las luchas, con analisis de cada round solo en 3 rounds</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228230000 -0300" stop="20261228233000 -0300" channel="0420">
+    <title>Rally Abu Dhabi</title>
+    <desc>El Abu Dhabi Desert Challenge es una exigente competencia de rallyraid disputada en las dunas del desierto de Rub alJali y reune a los mejores pilotos de autos y motos del mundo en cinco etapas de resistencia extrema para definir los titulos mundiales.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261228233000 -0300" stop="20261229013000 -0300" channel="0420">
+    <title>Tour Turquia</title>
+    <desc>Ciclicmo de ruta que combina adrenalina, paisajes y patrimonio cultural de turquia.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261229013000 -0300" stop="20261229020000 -0300" channel="0420">
     <title>3 Rounds</title>
     <desc>Disfruta lo mejor de las luchas, con analisis de cada round solo en 3 rounds</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
@@ -325353,24 +325450,94 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Disfruta lo mejor de las luchas, con analisis de cada round solo en 3 rounds</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
   </programme>
-  <programme start="20261230020000 -0300" stop="20261230080000 -0300" channel="0420">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230020000 -0300" stop="20261230033000 -0300" channel="0420">
+    <title>Tour Turquia</title>
+    <desc>Ciclicmo de ruta que combina adrenalina, paisajes y patrimonio cultural de turquia.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
   </programme>
-  <programme start="20261230080000 -0300" stop="20261230140000 -0300" channel="0420">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230033000 -0300" stop="20261230053000 -0300" channel="0420">
+    <title>Tour Hungria</title>
+    <desc>Lo mejor del ciclismo profesonal en un maravilloso escenario en los mejores caminos de hungria.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
   </programme>
-  <programme start="20261230140000 -0300" stop="20261230200000 -0300" channel="0420">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230053000 -0300" stop="20261230060000 -0300" channel="0420">
+    <title>3 Rounds</title>
+    <desc>Disfruta lo mejor de las luchas, con analisis de cada round solo en 3 rounds</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
   </programme>
-  <programme start="20261230200000 -0300" stop="20261231000000 -0300" channel="0420">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230060000 -0300" stop="20261230070000 -0300" channel="0420">
+    <title>Especial Checo Perez</title>
+    <desc>Espectacular documental que cuenta los momentos mas importantes en la carrera profesional del piloto mexicano de la formula 1 sergio checo perez</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230070000 -0300" stop="20261230093000 -0300" channel="0420">
+    <title>Clásica De San Sebastián</title>
+    <desc>Disfruta de La Clasica de San Sebastian donde se reunen los mejores equipos de ciclistas del mundo.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230093000 -0300" stop="20261230103000 -0300" channel="0420">
+    <title>Deportes En Claro</title>
+    <desc>Adentrate en este espacio dedicado al futbol mexicano con analisis de partidos, jugadores y opiniones, todo en deportes claro</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230103000 -0300" stop="20261230113000 -0300" channel="0420">
+    <title>Marca Claro</title>
+    <desc>Debates, analisis, destacados de la semana, todo sobre el futbol mexicano y deportes internacionales en claro sports MVS radio</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230113000 -0300" stop="20261230123000 -0300" channel="0420">
+    <title>Deportes En Claro</title>
+    <desc>Adentrate en este espacio dedicado al futbol mexicano con analisis de partidos, jugadores y opiniones, todo en deportes claro</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230123000 -0300" stop="20261230133000 -0300" channel="0420">
+    <title>Especial Rally Abu Dhabi</title>
+    <desc>El Abu Dhabi Desert Challenge es una exigente competencia de rallyraid disputada en las dunas del desierto de Rub alJali y reune a los mejores pilotos de autos y motos del mundo en cinco etapas de resistencia extrema para definir los titulos mundiales.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230133000 -0300" stop="20261230151500 -0300" channel="0420">
+    <title>Tour De La Provence</title>
+    <desc>Vive la emocion de esta carrera de tres etapas en los hermosos paisajes de los alpes franceces.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230151500 -0300" stop="20261230170000 -0300" channel="0420">
+    <title>Tour Hungria</title>
+    <desc>Lo mejor del ciclismo profesonal en un maravilloso escenario en los mejores caminos de hungria.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230170000 -0300" stop="20261230173000 -0300" channel="0420">
+    <title>Rally Abu Dhabi</title>
+    <desc>El Abu Dhabi Desert Challenge es una exigente competencia de rallyraid disputada en las dunas del desierto de Rub alJali y reune a los mejores pilotos de autos y motos del mundo en cinco etapas de resistencia extrema para definir los titulos mundiales.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230173000 -0300" stop="20261230200000 -0300" channel="0420">
+    <title>Liga Profesional Baloncesto Colombiano I Semestre</title>
+    <desc>Revive lo mejor de los partidos del primer semestre de la liga profesional colombiana de basquetbol.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230200000 -0300" stop="20261230210000 -0300" channel="0420">
+    <title>Deportes En Claro</title>
+    <desc>Adentrate en este espacio dedicado al futbol mexicano con analisis de partidos, jugadores y opiniones, todo en deportes claro</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230210000 -0300" stop="20261230223000 -0300" channel="0420">
+    <title>Marca Claro</title>
+    <desc>Debates, analisis, destacados de la semana, todo sobre el futbol mexicano y deportes internacionales en claro sports MVS radio</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230223000 -0300" stop="20261230230000 -0300" channel="0420">
+    <title>3 Rounds</title>
+    <desc>Disfruta lo mejor de las luchas, con analisis de cada round solo en 3 rounds</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230230000 -0300" stop="20261230233000 -0300" channel="0420">
+    <title>Rally Abu Dhabi</title>
+    <desc>El Abu Dhabi Desert Challenge es una exigente competencia de rallyraid disputada en las dunas del desierto de Rub alJali y reune a los mejores pilotos de autos y motos del mundo en cinco etapas de resistencia extrema para definir los titulos mundiales.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
+  </programme>
+  <programme start="20261230233000 -0300" stop="20261231013000 -0300" channel="0420">
+    <title>Tour Turquia</title>
+    <desc>Ciclicmo de ruta que combina adrenalina, paisajes y patrimonio cultural de turquia.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0420_fallback.jpg" />
   </programme>
   <programme start="20261223123000 -0300" stop="20261223130000 -0300" channel="0421">
@@ -578413,25 +578580,301 @@ La llegada de la pandemia del SARS-COVID2 ha acelerado los cambios que ya estaba
     <rating><value>+16</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/agentesdeldesorden.jpg" />
   </programme>
-  <programme start="20261230001500 -0300" stop="20261230061500 -0300" channel="3801">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230001500 -0300" stop="20261230021100 -0300" channel="3801">
+    <title>Mr. Right</title>
+    <desc>Una mujer se enamora de un hombre aparentemente perfecto... pero resulta ser un asesino profesional, algo que le planteará no pocas dudas éticas y morales.</desc>
+    <credits>
+      <director>Paco Cabezas</director>
+      <actor>Sam Rockwell</actor>
+      <actor>Anna Kendrick</actor>
+      <actor>Tim Roth</actor>
+      <actor>James Ransone</actor>
+      <actor>Anson Mount</actor>
+      <actor>Michael Eklund</actor>
+      <actor>RZA</actor>
+      <actor>Douglas M. Griffin</actor>
+    </credits>
+    <date>2016</date>
+    <category>Comedia</category>
+    <category>Romance</category>
+    <category>Crimen</category>
+    <country>USA</country>
+    <rating><value>+18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mrright.jpg" />
+  </programme>
+  <programme start="20261230021100 -0300" stop="20261230041600 -0300" channel="3801">
+    <title>Prueba de fuego</title>
+    <desc>La historia del improbable vínculo entre un prisionero encarcelado en el corredor de la muerte y una madre de dos hijos en Houston, quien a pesar de las dificultades lucha por conseguir la libertad.</desc>
+    <credits>
+      <director>E.Zwick</director>
+      <actor>Laura Dern</actor>
+      <actor>Jack O&#x27;Connell</actor>
+      <actor>Emily Meade</actor>
+      <actor>Jade Pettyjohn</actor>
+      <actor>Chris Coy</actor>
+      <actor>Wayne Pére</actor>
+      <actor>Jeff Perry</actor>
+      <actor>Darren Pettie</actor>
+      <actor>Joshua Mikel</actor>
+      <actor>Jason Douglas</actor>
+    </credits>
+    <date>2019</date>
+    <category>Drama</category>
+    <country>USA</country>
+    <rating><value>+18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/pruebadefuego.jpg" />
+  </programme>
+  <programme start="20261230041600 -0300" stop="20261230050000 -0300" channel="3801">
+    <title>Castle / Dead Red • Muerte roja</title>
+    <sub-title>Muerte roja</sub-title>
+    <desc>Muerte roja | Cuando un asesino en serie comienza a copiar escenas de las novelas de misterio de Rick Castle, él mismo se une a la detective Kate Beckett para ayudar a resolver los crímenes. Pero pronto surge algo romántico entre ellos.</desc>
+    <date>2009</date>
+    <country>USA</country>
+    <episode-num system="onscreen">T8 E11</episode-num>
+    <rating><value>+16</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0801_fallback.jpg" />
   </programme>
-  <programme start="20261230061500 -0300" stop="20261230121500 -0300" channel="3801">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230050000 -0300" stop="20261230070000 -0300" channel="3801">
+    <title>Castle / The Blame Game • El juego de la culpa</title>
+    <sub-title>El juego de la culpa</sub-title>
+    <desc>El juego de la culpa | Cuando un asesino en serie comienza a copiar escenas de las novelas de misterio de Rick Castle, él mismo se une a la detective Kate Beckett para ayudar a resolver los crímenes. Pero pronto surge algo romántico entre ellos.</desc>
+    <date>2009</date>
+    <country>USA</country>
+    <episode-num system="onscreen">T8 E12</episode-num>
+    <rating><value>+16</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0801_fallback.jpg" />
   </programme>
-  <programme start="20261230121500 -0300" stop="20261230181500 -0300" channel="3801">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230070000 -0300" stop="20261230075100 -0300" channel="3801">
+    <title>Castle / Dead Red • Muerte roja</title>
+    <sub-title>Muerte roja</sub-title>
+    <desc>Muerte roja | Cuando un asesino en serie comienza a copiar escenas de las novelas de misterio de Rick Castle, él mismo se une a la detective Kate Beckett para ayudar a resolver los crímenes. Pero pronto surge algo romántico entre ellos.</desc>
+    <date>2009</date>
+    <country>USA</country>
+    <episode-num system="onscreen">T8 E11</episode-num>
+    <rating><value>+16</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0801_fallback.jpg" />
   </programme>
-  <programme start="20261230181500 -0300" stop="20261231000000 -0300" channel="3801">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230075100 -0300" stop="20261230084300 -0300" channel="3801">
+    <title>Castle / The Blame Game • El juego de la culpa</title>
+    <sub-title>El juego de la culpa</sub-title>
+    <desc>El juego de la culpa | Cuando un asesino en serie comienza a copiar escenas de las novelas de misterio de Rick Castle, él mismo se une a la detective Kate Beckett para ayudar a resolver los crímenes. Pero pronto surge algo romántico entre ellos.</desc>
+    <date>2009</date>
+    <country>USA</country>
+    <episode-num system="onscreen">T8 E12</episode-num>
+    <rating><value>+16</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0801_fallback.jpg" />
+  </programme>
+  <programme start="20261230084300 -0300" stop="20261230103400 -0300" channel="3801">
+    <title>Castle / Witness for the Prosecution • Testigo de la acusación</title>
+    <sub-title>Testigo de la acusación</sub-title>
+    <desc>Testigo de la acusación | Cuando un asesino en serie comienza a copiar escenas de las novelas de misterio de Rick Castle, él mismo se une a la detective Kate Beckett para ayudar a resolver los crímenes. Pero pronto surge algo romántico entre ellos.</desc>
+    <date>2009</date>
+    <country>USA</country>
+    <episode-num system="onscreen">T8 E10</episode-num>
+    <rating><value>+16</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0801_fallback.jpg" />
+  </programme>
+  <programme start="20261230103400 -0300" stop="20261230123400 -0300" channel="3801">
+    <title>Reefa: El artista</title>
+    <desc>Israel &#x27;Reefa&#x27; Hernandez Jr, un inmigrante colombiano de 18 años que tiene bastante talento artístico, está pasando el verano en Miami con amigos, familia y su nueva chica, Frankie, antes de mudarse a Nueva York con una beca de arte. Pero todo cambia cuando después de hacer un grafiti en una pared, Israel se topa con un policía.</desc>
+    <credits>
+      <director>J.Kavana</director>
+      <actor>Cinthya Carmona</actor>
+      <actor>José Zúñiga</actor>
+      <actor>Ricardo Chavira</actor>
+      <actor>George Sear</actor>
+      <actor>Clara McGregor</actor>
+      <actor>Ezana Alem</actor>
+      <actor>Richard Haylor</actor>
+      <actor>Antonella Cassia</actor>
+      <actor>Margarita Rosa De Francisco</actor>
+      <actor>Tyler Dean Flores</actor>
+    </credits>
+    <date>2021</date>
+    <category>Drama</category>
+    <country>USA</country>
+    <rating><value>+18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/reefaelartista.jpg" />
+  </programme>
+  <programme start="20261230123400 -0300" stop="20261230142100 -0300" channel="3801">
+    <title>El Transportador 2</title>
+    <desc>Frank Martin, un antiguo miembro de las Fuerzas Especiales, trabaja transportando mercaderías y nunca hace preguntas. Pero se cansa de esa vida y decide mudarse a Miami, donde comienza a trabajar para una familia acaudalada. Las relaciones con sus jefes no es para nada amistosa, a excepción de una persona, Jack, el hijo de los dueños, que tiene 6 años. Cuando el niño es secuestrado, Frank hará de todo para rescatarlo.</desc>
+    <credits>
+      <director>L.Leterrier</director>
+      <actor>Jason Statham</actor>
+      <actor>Alessandro Gassman</actor>
+      <actor>Amber Valletta</actor>
+      <actor>Kate Nauta</actor>
+      <actor>Jason Flemyng</actor>
+      <actor>Hunter Clary</actor>
+      <actor>Shannon Briggs</actor>
+      <actor>Keith David</actor>
+      <actor>Matthew Modine</actor>
+      <actor>Robert Mark Kamen</actor>
+    </credits>
+    <date>2005</date>
+    <category>Acción</category>
+    <country>USA</country>
+    <rating><value>+18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eltransportador2.jpg" />
+  </programme>
+  <programme start="20261230142100 -0300" stop="20261230163800 -0300" channel="3801">
+    <title>Soy El Número Cuatro</title>
+    <desc>Después de que su mundo haya sido destruido por seres de otro planeta, nueve jóvenes alienígenas se esconden en la Tierra. Uno de ellos, el cuarto del grupo y que se hace llamar John Smith, descubre que no está a salvo: sus enemigos se encuentran en la Tierra, han acabado con los tres anteriores y le siguen los pasos para dar con él. Para intentar no ser descubierto el joven cuenta con la ayuda de un guardián que le protege, Henri. Haciéndose pasar por padre e hijo, su nuevo destino es Paradise, un pequeño pueblo de Ohio, donde John conoce a Sara, por la que pronto comienza a sentir una gran atracción.</desc>
+    <credits>
+      <director>D.J.Caruso</director>
+      <actor>Alex Pettyfer</actor>
+      <actor>Dianna Agron</actor>
+      <actor>Teresa Palmer</actor>
+      <actor>Timothy Olyphant</actor>
+      <actor>Kevin Durand</actor>
+      <actor>Callan McAuliffe</actor>
+      <actor>Jake Abel</actor>
+      <actor>Garrett M. Brown</actor>
+    </credits>
+    <date>2011</date>
+    <category>Acción</category>
+    <category>Suspense</category>
+    <category>Ciencia ficción</category>
+    <country>USA</country>
+    <rating><value>+16</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/soyelnumerocuatro.jpg" />
+  </programme>
+  <programme start="20261230163800 -0300" stop="20261230183800 -0300" channel="3801">
+    <title>Imparable</title>
+    <desc>El destino cruza las vidas de un veterano ingeniero y la de un joven conductor cuando ambos tengan que aunar sus fuerzas para enfrentarse a una peligrosa misión. Un ferrocarril cargado de material altamente toxico ha perdido el control y se encuentra avanzando sin dirección llevándose por delante todo lo que va encontrándose a su paso.Ambos hombres tendrán que hacer que el tren pare antes de descarrilar, evitando así que suceda una tragedia de enormes dimensiones físicas y humanas</desc>
+    <credits>
+      <director>T.Scott</director>
+      <actor>Denzel Washington</actor>
+      <actor>Chris Pine</actor>
+      <actor>Rosario Dawson</actor>
+      <actor>Kevin Dunn</actor>
+      <actor>Ethan Suplee</actor>
+      <actor>Kevin Corrigan</actor>
+      <actor>Jessy Schram</actor>
+      <actor>Jeff Wincott</actor>
+      <actor>Lizzy Mathis</actor>
+      <actor>Lew Temple</actor>
+      <actor>Meagan Tandy</actor>
+      <actor>Kevin Chapman</actor>
+      <actor>T.J. Miller</actor>
+      <actor>David Warshofsky</actor>
+      <actor>Andy Umberger</actor>
+      <actor>Dylan L. Bruce</actor>
+      <actor>Jeff Hochendoner</actor>
+      <actor>Ryan Ahern</actor>
+      <actor>Christopher Lee Philips</actor>
+      <actor>Kevin McClatchy</actor>
+      <actor>Mark Bomback</actor>
+      <actor>Ben Seresin</actor>
+      <actor>Chris Lebenzon</actor>
+      <actor>Robert Duffy</actor>
+      <actor>Harry Gregson-Williams</actor>
+      <actor>Chris Seagers</actor>
+      <actor>Rosemary Brandenburg</actor>
+      <actor>Penny Rose</actor>
+      <actor>Denise Chamian</actor>
+    </credits>
+    <date>2010</date>
+    <category>Movie</category>
+    <category>Action</category>
+    <category>Thriller</category>
+    <category>Drama</category>
+    <country>USA</country>
+    <rating><value>+16</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/imparable.jpg" />
+  </programme>
+  <programme start="20261230183800 -0300" stop="20261230205600 -0300" channel="3801">
+    <title>Día de la Independencia: Contraataque</title>
+    <desc>Dos décadas después de la invasión extraterrestre ocurrida en julio de 1996, sabiendo que existe vida en el universo y es muy posible que otra amenaza llegue a la Tierra en el futuro, la humanidad consiguió rescatar una pequeña cantidad de tecnología extraterrestre, gracias a la cual desarrolló nuevas armas sumamente avanzadas con la ingeniería inversa, como nuevos aviones de combate y naves que pueden viajar por el espacio, para estar precavidos de cara a esta amenaza y defender al mundo. Sin embargo, la amenaza es inminente, ellos estarán de vuelta.</desc>
+    <credits>
+      <director>R.Emmerich</director>
+      <actor>Liam Hemsworth</actor>
+      <actor>Jeff Goldblum</actor>
+      <actor>Bill Pullman</actor>
+      <actor>Sela Ward</actor>
+      <actor>Judd Hirsch</actor>
+      <actor>Brent Spiner</actor>
+      <actor>Patrick St Esprit</actor>
+      <actor>Charlotte Gainsbourg</actor>
+      <actor>Deobia Oparei</actor>
+      <actor>Maika Monroe</actor>
+      <actor>James A Woods</actor>
+      <actor>Jessie T Usher</actor>
+      <actor>Dean Devlin</actor>
+      <actor>William Fichtner</actor>
+      <actor>Vivica A Fox</actor>
+      <actor>Nicolas Wright</actor>
+    </credits>
+    <date>2016</date>
+    <category>Acción</category>
+    <country>USA</country>
+    <rating><value>+16</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/diadelaindependenciacontraataque.jpg" />
+  </programme>
+  <programme start="20261230205600 -0300" stop="20261230212800 -0300" channel="3801">
+    <title>Los Simpson / El color amarillo • El color amarillo</title>
+    <sub-title>El color amarillo</sub-title>
+    <desc>El color amarillo | Narra las vivencias de una peculiar familia norteamericana conformada por Homero, Marge, Bart, Lisa y Maggie Simpson, junto a otros divertidos personajes de la localidad de Springfield.</desc>
+    <date>1989</date>
+    <country>USA</country>
+    <episode-num system="onscreen">T21 E13</episode-num>
+    <rating><value>+12</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0801_fallback.jpg" />
+  </programme>
+  <programme start="20261230212800 -0300" stop="20261230220000 -0300" channel="3801">
+    <title>Los Simpson / Amar es estrangular • Amar es estrangular</title>
+    <sub-title>Amar es estrangular</sub-title>
+    <desc>Amar es estrangular | Narra las vivencias de una peculiar familia norteamericana conformada por Homero, Marge, Bart, Lisa y Maggie Simpson, junto a otros divertidos personajes de la localidad de Springfield.</desc>
+    <date>1989</date>
+    <country>USA</country>
+    <episode-num system="onscreen">T22 E17</episode-num>
+    <rating><value>+12</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0801_fallback.jpg" />
+  </programme>
+  <programme start="20261230220000 -0300" stop="20261230235300 -0300" channel="3801">
+    <title>Búsqueda implacable 2</title>
+    <desc>Siguiendo con la historia de la primera parte, Bryan Mills tendrá que volver a demostrar todas sus habilidades como agente retirado de la CIA, para salvar esta vez tanto la vida de su mujer y su hija, como la suya propia.</desc>
+    <credits>
+      <director>O. Megaton</director>
+      <actor>Liam Neeson</actor>
+      <actor>Maggie Grace</actor>
+      <actor>Leland Orser</actor>
+      <actor>Jon Gries</actor>
+      <actor>DB Sweeney</actor>
+      <actor>Luke Grimes</actor>
+      <actor>Rade Sherbedgia</actor>
+      <actor>Alain Figlarz</actor>
+      <actor>Famke Janssen</actor>
+      <actor>Kevork Malikyan</actor>
+      <actor>Robert Mark Kamen</actor>
+    </credits>
+    <date>2012</date>
+    <category>Acción</category>
+    <country>USA</country>
+    <rating><value>+16</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/busquedaimplacable2.jpg" />
+  </programme>
+  <programme start="20261230235300 -0300" stop="20261231023100 -0300" channel="3801">
+    <title>El valet</title>
+    <desc>Olivia, una estrella de cine mundialmente famosa, se enfrenta a un desastre de relaciones públicas cuando un paparazzi toma una foto de ella con su amante casado, Vincent. El valet Antonio aparece accidentalmente en la misma foto y es reclutado para hacerse pasar por el nuevo novio de Olivia para encubrirlo todo. Esta artimaña con Olivia empuja a Antonio al centro de atención y a un caos inesperado.</desc>
+    <credits>
+      <director>R.Wong</director>
+      <actor>Eugenio Derbez</actor>
+      <actor>Samara Weaving</actor>
+      <actor>Max Greenfield</actor>
+      <actor>Betsy Brandt</actor>
+      <actor>Marisol Nichols</actor>
+      <actor>Amaury Nolasco</actor>
+      <actor>Carmen Salinas</actor>
+      <actor>Noemi Gonzalez</actor>
+    </credits>
+    <date>2022</date>
+    <category>Comedia</category>
+    <category>Romance</category>
+    <country>USA</country>
+    <rating><value>+12</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elvalet.jpg" />
   </programme>
   <programme start="20261223132500 -0300" stop="20261223150000 -0300" channel="0802">
     <title>OVNI</title>
@@ -753110,9 +753553,10 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hollywoodoneonone.jpg" />
   </programme>
   <programme start="20261226063800 -0300" stop="20261226065500 -0300" channel="0840">
-    <title>TNT Buzz / Hollywood One on One</title>
-    <desc>Tit. Original: TNT Buzz / Hollywood One on One. Variedades</desc>
+    <title>Hollywood One on One / TNT Buzz</title>
+    <desc>Tit. Original: Hollywood One on One / TNT Buzz. Interés general</desc>
     <country>ARG</country>
+    <rating><value>+7</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0840_fallback.jpg" />
   </programme>
   <programme start="20261226065500 -0300" stop="20261226082700 -0300" channel="0840">
@@ -753948,7 +754392,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>+18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/llamanalapuerta.jpg" />
   </programme>
-  <programme start="20261229031200 -0300" stop="20261229034900 -0300" channel="0840">
+  <programme start="20261229031200 -0300" stop="20261229034500 -0300" channel="0840">
     <title>Hollywood One on One</title>
     <desc>Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
     <date>1987</date>
@@ -753956,7 +754400,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>+12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hollywoodoneonone.jpg" />
   </programme>
-  <programme start="20261229034900 -0300" stop="20261229055000 -0300" channel="0840">
+  <programme start="20261229034500 -0300" stop="20261229055000 -0300" channel="0840">
     <title>El gran golpe</title>
     <desc>Un grupo especializado de policía intenta desarticular una banda internacional dedicada a las estafas telefónicas. Para ello infiltran a una agente entre los delincuentes.</desc>
     <credits>
@@ -753977,7 +754421,13 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>+16</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgrangolpe.jpg" />
   </programme>
-  <programme start="20261229055000 -0300" stop="20261229055700 -0300" channel="0840">
+  <programme start="20261229055000 -0300" stop="20261229060000 -0300" channel="0840">
+    <title>TNT Buzz / Hollywood One on One</title>
+    <desc>Tit. Original: TNT Buzz / Hollywood One on One. Variedades</desc>
+    <country>ARG</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0840_fallback.jpg" />
+  </programme>
+  <programme start="20261229060000 -0300" stop="20261229072600 -0300" channel="0840">
     <title>Hollywood One on One</title>
     <desc>Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
     <date>1987</date>
@@ -753985,37 +754435,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>+12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hollywoodoneonone.jpg" />
   </programme>
-  <programme start="20261229055700 -0300" stop="20261229060000 -0300" channel="0840">
-    <title>TNT Buzz</title>
-    <desc>Programa de entrevista, reportaje y noticias del mundo del entretenimiento que lo ponen al corriente del acontecer actual.</desc>
-    <date>2012</date>
-    <country>USA</country>
-    <rating><value>+7</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tntbuzz.jpg" />
-  </programme>
-  <programme start="20261229060000 -0300" stop="20261229065600 -0300" channel="0840">
-    <title>La gran muralla</title>
-    <desc>China, siglo XV. Un mercenario inglés y otro español son testigos del misterio que rodea a la construcción de la Gran Muralla China; ambos descubrirán que no se construyó para mantener alejados a los mongoles, sino para algo más peligroso: la mítica muralla ha sido edificada para detener la llegada de monstruos devoradores de carne humana.</desc>
-    <credits>
-      <director>Y.Zhang</director>
-      <actor>Matt Damon</actor>
-      <actor>景甜</actor>
-      <actor>Willem Dafoe</actor>
-      <actor>劉德華</actor>
-      <actor>Pedro Pascal</actor>
-      <actor>張涵予</actor>
-      <actor>Lu Han</actor>
-      <actor>林更新</actor>
-    </credits>
-    <date>2016</date>
-    <category>Acción</category>
-    <category>Aventura</category>
-    <category>Fantasía</category>
-    <country>USA</country>
-    <rating><value>+7</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lagranmuralla.jpg" />
-  </programme>
-  <programme start="20261229065600 -0300" stop="20261229092300 -0300" channel="0840">
+  <programme start="20261229072600 -0300" stop="20261229095500 -0300" channel="0840">
     <title>El Primer Hombre En La Luna</title>
     <desc>Cuenta la historia de la misión de la NASA que llevó al primer hombre a la luna, centrada en Neil Armstrong y el periodo comprendido entre los años 1961 y 1969. Un relato en primera persona, basado en la novela de James R. Hansen, que explora el sacrificio y el precio que representó, tanto para Armstrong como para Estados Unidos, una de las misiones más peligrosas de la historia.</desc>
     <credits>
@@ -754036,7 +754456,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>+12</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elprimerhombreenlaluna.jpg" />
   </programme>
-  <programme start="20261229092300 -0300" stop="20261229110600 -0300" channel="0840">
+  <programme start="20261229095500 -0300" stop="20261229114000 -0300" channel="0840">
     <title>Rascacielos: Rescate en las alturas</title>
     <desc>Will, un ex rescatista de rehenes, se dedica a evaluar la seguridad de los rascacielos. Su osadía se verá puesta a prueba cuando deba infiltrarse en un edificio en llamas para salvar a su familia, retenida por un grupo de criminales.</desc>
     <credits>
@@ -754063,7 +754483,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>+16</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rascacielosrescateenlasalturas.jpg" />
   </programme>
-  <programme start="20261229110600 -0300" stop="20261229132800 -0300" channel="0840">
+  <programme start="20261229114000 -0300" stop="20261229135300 -0300" channel="0840">
     <title>Mad Max: Furia en el camino</title>
     <desc>Agobiado por su turbulento pasado, Max cree que la mejor manera de sobrevivir es andar solo. Sin embargo, es capturado y queda atrapado en medio de una persecución en la que un grupo de mujeres huyen a toda velocidad del tirano Inmortan Joe y sus War Boyz a través del desierto australiano. Dentro de ese grupo se encuentra Furiosa, una mujer de acción que cree que su camino a la supervivencia se puede lograr si puede cruzar el desierto de vuelta a la tierra de su infancia.</desc>
     <credits>
@@ -754090,7 +754510,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>+18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/madmaxfuriaenelcamino.jpg" />
   </programme>
-  <programme start="20261229132800 -0300" stop="20261229154200 -0300" channel="0840">
+  <programme start="20261229135300 -0300" stop="20261229155800 -0300" channel="0840">
     <title>Megalodón 2: El gran abismo</title>
     <desc>Un equipo de investigación inicia una misión que va a explorar las profundidades más abismales del mar. Pero su viaje se convierte en caos cuando un malévolo operativo minero amenaza su misión y los obliga a librar una batalla de alto riesgo por la supervivencia. Enfrentados a colosales Megalodones y a implacables saqueadores medioambientales, el equipo correr más rápido, ser más astuto y nadar a mayor velocidad que sus despiadados depredadores en una trepidante carrera contra el tiempo.</desc>
     <credits>
@@ -754114,7 +754534,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>+16</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megalodon2elgranabismo.jpg" />
   </programme>
-  <programme start="20261229154200 -0300" stop="20261229175100 -0300" channel="0840">
+  <programme start="20261229155800 -0300" stop="20261229175400 -0300" channel="0840">
     <title>Hanna</title>
     <desc>Hanna ha sido educada por su padre, un ex-agente de la CIA, en un remoto lugar de Finlandia. La joven reúne todas las cualidades de un buen soldado, por lo que su padre la envía a cumplir una misión clandestina en Europa y en África.</desc>
     <credits>
@@ -754143,7 +754563,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>+16</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hanna.jpg" />
   </programme>
-  <programme start="20261229175100 -0300" stop="20261229193700 -0300" channel="0840">
+  <programme start="20261229175400 -0300" stop="20261229194400 -0300" channel="0840">
     <title>Rascacielos: Rescate en las alturas</title>
     <desc>Will, un ex rescatista de rehenes, se dedica a evaluar la seguridad de los rascacielos. Su osadía se verá puesta a prueba cuando deba infiltrarse en un edificio en llamas para salvar a su familia, retenida por un grupo de criminales.</desc>
     <credits>
@@ -754170,7 +754590,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>+16</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rascacielosrescateenlasalturas.jpg" />
   </programme>
-  <programme start="20261229193700 -0300" stop="20261229220000 -0300" channel="0840">
+  <programme start="20261229194400 -0300" stop="20261229220000 -0300" channel="0840">
     <title>Mad Max: Furia en el camino</title>
     <desc>Agobiado por su turbulento pasado, Max cree que la mejor manera de sobrevivir es andar solo. Sin embargo, es capturado y queda atrapado en medio de una persecución en la que un grupo de mujeres huyen a toda velocidad del tirano Inmortan Joe y sus War Boyz a través del desierto australiano. Dentro de ese grupo se encuentra Furiosa, una mujer de acción que cree que su camino a la supervivencia se puede lograr si puede cruzar el desierto de vuelta a la tierra de su infancia.</desc>
     <credits>
@@ -754197,7 +754617,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>+18</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/madmaxfuriaenelcamino.jpg" />
   </programme>
-  <programme start="20261229220000 -0300" stop="20261230000500 -0300" channel="0840">
+  <programme start="20261229220000 -0300" stop="20261230000400 -0300" channel="0840">
     <title>Megalodón 2: El gran abismo</title>
     <desc>Un equipo de investigación inicia una misión que va a explorar las profundidades más abismales del mar. Pero su viaje se convierte en caos cuando un malévolo operativo minero amenaza su misión y los obliga a librar una batalla de alto riesgo por la supervivencia. Enfrentados a colosales Megalodones y a implacables saqueadores medioambientales, el equipo correr más rápido, ser más astuto y nadar a mayor velocidad que sus despiadados depredadores en una trepidante carrera contra el tiempo.</desc>
     <credits>
@@ -754221,25 +754641,332 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <rating><value>+16</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/megalodon2elgranabismo.jpg" />
   </programme>
-  <programme start="20261230000500 -0300" stop="20261230060500 -0300" channel="0840">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0840_fallback.jpg" />
+  <programme start="20261230000400 -0300" stop="20261230015800 -0300" channel="0840">
+    <title>Hanna</title>
+    <desc>Hanna ha sido educada por su padre, un ex-agente de la CIA, en un remoto lugar de Finlandia. La joven reúne todas las cualidades de un buen soldado, por lo que su padre la envía a cumplir una misión clandestina en Europa y en África.</desc>
+    <credits>
+      <director>J.Wright</director>
+      <actor>Cate Blanchett</actor>
+      <actor>Eric Bana</actor>
+      <actor>Saoirse Ronan</actor>
+      <actor>Marc Soto</actor>
+      <actor>Álvaro Cervantes</actor>
+      <actor>Jason Flemyng</actor>
+      <actor>Olivia Williams</actor>
+      <actor>Tom Hollander</actor>
+      <actor>John Macmillan</actor>
+      <actor>Jamie Beamish</actor>
+      <actor>David Farr</actor>
+      <actor>Michelle Dockery</actor>
+      <actor>Joe Wright</actor>
+      <actor>Marty Adelstein</actor>
+      <actor>Seth Lochhead</actor>
+      <actor>Leslie Holleran</actor>
+    </credits>
+    <date>2011</date>
+    <category>Cine</category>
+    <category>Drama</category>
+    <country>USA</country>
+    <rating><value>+16</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hanna.jpg" />
   </programme>
-  <programme start="20261230060500 -0300" stop="20261230120500 -0300" channel="0840">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0840_fallback.jpg" />
+  <programme start="20261230015800 -0300" stop="20261230035300 -0300" channel="0840">
+    <title>Atómica</title>
+    <desc>La joya de la corona del Servicio Secreto de Inteligencia de Su Majestad, la agente Lorraine Broughton, es en partes iguales espía, sensual y salvaje, dispuesta a desplegar cualquiera de sus habilidades para mantenerse con vida en su misión imposible. Enviada sola a Berlín para entregar un dossier invaluable de la ciudad desestabilizada, se asocia con el jefe de estación integrado David Percival para navegar a través del juego de espías más mortífero.</desc>
+    <credits>
+      <director>D.Leitch</director>
+      <actor>James McAvoy</actor>
+      <actor>Eddie Marsan</actor>
+      <actor>John Goodman</actor>
+      <actor>James Faulkner</actor>
+      <actor>Sofia Boutella</actor>
+      <actor>Bill Skarsgård</actor>
+      <actor>Roland Møller</actor>
+      <actor>Sam Hargrave</actor>
+      <actor>Til Schweiger</actor>
+      <actor>Barbara Sukowa</actor>
+      <actor>Toby Jones</actor>
+      <actor>Jóhannes Haukur Jóhannesson</actor>
+    </credits>
+    <date>2017</date>
+    <category>Thriller</category>
+    <country>USA</country>
+    <rating><value>+18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/atomica.jpg" />
   </programme>
-  <programme start="20261230120500 -0300" stop="20261230180500 -0300" channel="0840">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0840_fallback.jpg" />
+  <programme start="20261230035300 -0300" stop="20261230053100 -0300" channel="0840">
+    <title>La gran muralla</title>
+    <desc>China, siglo XV. Un mercenario inglés y otro español son testigos del misterio que rodea a la construcción de la Gran Muralla China; ambos descubrirán que no se construyó para mantener alejados a los mongoles, sino para algo más peligroso: la mítica muralla ha sido edificada para detener la llegada de monstruos devoradores de carne humana.</desc>
+    <credits>
+      <director>Y.Zhang</director>
+      <actor>Matt Damon</actor>
+      <actor>景甜</actor>
+      <actor>Willem Dafoe</actor>
+      <actor>劉德華</actor>
+      <actor>Pedro Pascal</actor>
+      <actor>張涵予</actor>
+      <actor>Lu Han</actor>
+      <actor>林更新</actor>
+    </credits>
+    <date>2016</date>
+    <category>Acción</category>
+    <category>Aventura</category>
+    <category>Fantasía</category>
+    <country>USA</country>
+    <rating><value>+7</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lagranmuralla.jpg" />
   </programme>
-  <programme start="20261230180500 -0300" stop="20261231000000 -0300" channel="0840">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0840_fallback.jpg" />
+  <programme start="20261230053100 -0300" stop="20261230060000 -0300" channel="0840">
+    <title>Hollywood One on One</title>
+    <desc>Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
+    <date>1987</date>
+    <country>USA</country>
+    <rating><value>+12</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/hollywoodoneonone.jpg" />
+  </programme>
+  <programme start="20261230060000 -0300" stop="20261230064700 -0300" channel="0840">
+    <title>El ataque de los zombies en la nieve</title>
+    <desc>Al quedar varados en los Alpes austríacos, un aficionado al snowboard y su novia pasan la noche en un refugio de montaña. Pero un experimento científico ha desatado en la nieve una plaga de zombies y animales mutantes.</desc>
+    <credits>
+      <director>D.Hartl</director>
+    </credits>
+    <date>2016</date>
+    <country>AUT</country>
+    <rating><value>+16</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elataquedeloszombiesenlanieve.jpg" />
+  </programme>
+  <programme start="20261230064700 -0300" stop="20261230082600 -0300" channel="0840">
+    <title>Los indestructibles 2</title>
+    <desc>El equipo se vuelve a reunir cuando el señor Church les encarga un trabajo aparentemente sencillo y muy lucrativo. Sin embargo, el plan cambia cuando un peligroso terrorista llamado Villain les tiende una emboscada. Entonces, su único deseo será vengarse. Así es como van sembrando a su paso la destrucción y el caos entre sus enemigos, hasta que se encuentran con una amenaza inesperada: cinco toneladas de plutonio apto para uso militar, una cantidad más que suficiente para cambiar el equilibrio de poder en el mundo.</desc>
+    <credits>
+      <director>S.West</director>
+      <actor>Jason Statham</actor>
+      <actor>Bruce Willis</actor>
+      <actor>Arnold Schwarzenegger</actor>
+      <actor>Terry Crews</actor>
+      <actor>Liam Hemsworth</actor>
+      <actor>Scott Adkins</actor>
+      <actor>Nan Yu</actor>
+      <actor>Sylvestre Stallone</actor>
+      <actor>Jean Claude Van Damme</actor>
+      <actor>Chuck Norris</actor>
+      <actor>Dolph Lundgren</actor>
+      <actor>Jet Li</actor>
+      <actor>Randy Couture</actor>
+    </credits>
+    <date>2012</date>
+    <category>Acción</category>
+    <country>USA</country>
+    <rating><value>+18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/losindestructibles2.jpg" />
+  </programme>
+  <programme start="20261230082600 -0300" stop="20261230102400 -0300" channel="0840">
+    <title>Agente Salt</title>
+    <desc>La lealtad de Evelyn Salt, una agente de la CIA, es puesta a prueba cuando un desertor la acusa de ser una espía rusa. Entonces, se ve obligada a huir y a servirse de todos sus conocimientos y experiencia para evitar que la capturen, aunque sus esfuerzos para demostrar su inocencia son inútiles. Mientras tanto, continúa la caza para descubrir su verdadera identidad.</desc>
+    <credits>
+      <director>P.Noyce</director>
+      <actor>Chiwetel Ejiofor</actor>
+      <actor>Daniel Olbrychski</actor>
+      <actor>August Diehl</actor>
+      <actor>Daniel Pearce</actor>
+      <actor>Hunt Block</actor>
+      <actor>Olek Krupa</actor>
+      <actor>Cassidy Hinkle</actor>
+      <actor>Corey Stoll</actor>
+      <actor>Vladislav Koulikov</actor>
+      <actor>Olya Zueva</actor>
+      <actor>Kevin O&#x27;Donnell</actor>
+      <actor>Gaius Charles</actor>
+      <actor>Frank Harts</actor>
+      <actor>David Agranov</actor>
+      <actor>Frank Anello</actor>
+      <actor>Solima Arnold</actor>
+      <actor>Angel David</actor>
+      <actor>Elizabeth Kaledin</actor>
+      <actor>Greg Kelly</actor>
+      <actor>Mike Conneen</actor>
+      <actor>Angelina Jolie</actor>
+      <actor>Andre Braugher</actor>
+      <actor>Liev Schreiber</actor>
+    </credits>
+    <date>2010</date>
+    <category>Acción</category>
+    <country>USA</country>
+    <rating><value>+16</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/agentesalt.jpg" />
+  </programme>
+  <programme start="20261230102400 -0300" stop="20261230121800 -0300" channel="0840">
+    <title>Fahrenheit 451</title>
+    <desc>En el futuro, el gobierno mantiene el control de la opinión pública proscribiendo la literatura y manteniendo un grupo de ejecutores, conocidos como «bomberos», para realizar las necesarias quemas de libros. El bombero Montag comienza a cuestionar la moralidad de su vocación…</desc>
+    <credits>
+      <director>R.Bahrani</director>
+      <actor>Michael B. Jordan</actor>
+      <actor>Michael Shannon</actor>
+      <actor>Sofia Boutella</actor>
+      <actor>Laura Harrier</actor>
+      <actor>Martin Donovan</actor>
+      <actor>Keir Dullea</actor>
+      <actor>Lilly Singh</actor>
+      <actor>Grace Lynn Kung</actor>
+      <actor>Ramin Bahrani</actor>
+      <actor>Amir Naderi</actor>
+    </credits>
+    <date>2018</date>
+    <category>Drama</category>
+    <country>USA</country>
+    <rating><value>+16</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fahrenheit451.jpg" />
+  </programme>
+  <programme start="20261230121800 -0300" stop="20261230140300 -0300" channel="0840">
+    <title>Volver al futuro</title>
+    <desc>El adolescente de los ochenta Marty McFly es enviado accidentalmente al pasado, a 1955, interrumpiendo sin darse cuenta el primer encuentro de sus padres y atrayendo el interés romántico de su madre. Marty debe reparar el daño a la historia reavivando el romance de sus padres y, con la ayuda de su excéntrico amigo inventor Doc Brown, regresar a 1985.</desc>
+    <credits>
+      <director>R.Zemeckis</director>
+      <actor>Michael J. Fox</actor>
+      <actor>Christopher Lloyd</actor>
+      <actor>Crispin Glover</actor>
+      <actor>Lea Thompson</actor>
+      <actor>Claudia Wells</actor>
+      <actor>Thomas F. Wilson</actor>
+      <actor>Marc McClure</actor>
+      <actor>Wendie Jo Sperber</actor>
+    </credits>
+    <date>1985</date>
+    <category>Aventura</category>
+    <category>Comedia</category>
+    <category>Ciencia ficción</category>
+    <country>USA</country>
+    <rating><value>+12</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/volveralfuturo.jpg" />
+  </programme>
+  <programme start="20261230140300 -0300" stop="20261230155300 -0300" channel="0840">
+    <title>Los indestructibles 2</title>
+    <desc>El equipo se vuelve a reunir cuando el señor Church les encarga un trabajo aparentemente sencillo y muy lucrativo. Sin embargo, el plan cambia cuando un peligroso terrorista llamado Villain les tiende una emboscada. Entonces, su único deseo será vengarse. Así es como van sembrando a su paso la destrucción y el caos entre sus enemigos, hasta que se encuentran con una amenaza inesperada: cinco toneladas de plutonio apto para uso militar, una cantidad más que suficiente para cambiar el equilibrio de poder en el mundo.</desc>
+    <credits>
+      <director>S.West</director>
+      <actor>Jason Statham</actor>
+      <actor>Bruce Willis</actor>
+      <actor>Arnold Schwarzenegger</actor>
+      <actor>Terry Crews</actor>
+      <actor>Liam Hemsworth</actor>
+      <actor>Scott Adkins</actor>
+      <actor>Nan Yu</actor>
+      <actor>Sylvestre Stallone</actor>
+      <actor>Jean Claude Van Damme</actor>
+      <actor>Chuck Norris</actor>
+      <actor>Dolph Lundgren</actor>
+      <actor>Jet Li</actor>
+      <actor>Randy Couture</actor>
+    </credits>
+    <date>2012</date>
+    <category>Acción</category>
+    <country>USA</country>
+    <rating><value>+18</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/losindestructibles2.jpg" />
+  </programme>
+  <programme start="20261230155300 -0300" stop="20261230175400 -0300" channel="0840">
+    <title>Agente Salt</title>
+    <desc>La lealtad de Evelyn Salt, una agente de la CIA, es puesta a prueba cuando un desertor la acusa de ser una espía rusa. Entonces, se ve obligada a huir y a servirse de todos sus conocimientos y experiencia para evitar que la capturen, aunque sus esfuerzos para demostrar su inocencia son inútiles. Mientras tanto, continúa la caza para descubrir su verdadera identidad.</desc>
+    <credits>
+      <director>P.Noyce</director>
+      <actor>Chiwetel Ejiofor</actor>
+      <actor>Daniel Olbrychski</actor>
+      <actor>August Diehl</actor>
+      <actor>Daniel Pearce</actor>
+      <actor>Hunt Block</actor>
+      <actor>Olek Krupa</actor>
+      <actor>Cassidy Hinkle</actor>
+      <actor>Corey Stoll</actor>
+      <actor>Vladislav Koulikov</actor>
+      <actor>Olya Zueva</actor>
+      <actor>Kevin O&#x27;Donnell</actor>
+      <actor>Gaius Charles</actor>
+      <actor>Frank Harts</actor>
+      <actor>David Agranov</actor>
+      <actor>Frank Anello</actor>
+      <actor>Solima Arnold</actor>
+      <actor>Angel David</actor>
+      <actor>Elizabeth Kaledin</actor>
+      <actor>Greg Kelly</actor>
+      <actor>Mike Conneen</actor>
+      <actor>Angelina Jolie</actor>
+      <actor>Andre Braugher</actor>
+      <actor>Liev Schreiber</actor>
+    </credits>
+    <date>2010</date>
+    <category>Acción</category>
+    <country>USA</country>
+    <rating><value>+16</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/agentesalt.jpg" />
+  </programme>
+  <programme start="20261230175400 -0300" stop="20261230194900 -0300" channel="0840">
+    <title>Fahrenheit 451</title>
+    <desc>En el futuro, el gobierno mantiene el control de la opinión pública proscribiendo la literatura y manteniendo un grupo de ejecutores, conocidos como «bomberos», para realizar las necesarias quemas de libros. El bombero Montag comienza a cuestionar la moralidad de su vocación…</desc>
+    <credits>
+      <director>R.Bahrani</director>
+      <actor>Michael B. Jordan</actor>
+      <actor>Michael Shannon</actor>
+      <actor>Sofia Boutella</actor>
+      <actor>Laura Harrier</actor>
+      <actor>Martin Donovan</actor>
+      <actor>Keir Dullea</actor>
+      <actor>Lilly Singh</actor>
+      <actor>Grace Lynn Kung</actor>
+      <actor>Ramin Bahrani</actor>
+      <actor>Amir Naderi</actor>
+    </credits>
+    <date>2018</date>
+    <category>Drama</category>
+    <country>USA</country>
+    <rating><value>+16</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fahrenheit451.jpg" />
+  </programme>
+  <programme start="20261230194900 -0300" stop="20261230220000 -0300" channel="0840">
+    <title>Volver al futuro</title>
+    <desc>El adolescente de los ochenta Marty McFly es enviado accidentalmente al pasado, a 1955, interrumpiendo sin darse cuenta el primer encuentro de sus padres y atrayendo el interés romántico de su madre. Marty debe reparar el daño a la historia reavivando el romance de sus padres y, con la ayuda de su excéntrico amigo inventor Doc Brown, regresar a 1985.</desc>
+    <credits>
+      <director>R.Zemeckis</director>
+      <actor>Michael J. Fox</actor>
+      <actor>Christopher Lloyd</actor>
+      <actor>Crispin Glover</actor>
+      <actor>Lea Thompson</actor>
+      <actor>Claudia Wells</actor>
+      <actor>Thomas F. Wilson</actor>
+      <actor>Marc McClure</actor>
+      <actor>Wendie Jo Sperber</actor>
+    </credits>
+    <date>1985</date>
+    <category>Aventura</category>
+    <category>Comedia</category>
+    <category>Ciencia ficción</category>
+    <country>USA</country>
+    <rating><value>+12</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/volveralfuturo.jpg" />
+  </programme>
+  <programme start="20261230220000 -0300" stop="20261231002700 -0300" channel="0840">
+    <title>El justiciero</title>
+    <desc>McCall está convencido de haber dejado atrás su misterioso pasado y ahora se dedica a construir una vida nueva y tranquila. Pero cuando conoce a una joven que está en manos de gánsteres rusos ultra violentos, se sentirá obligado a ayudarla. Él cuenta con habilidades ocultas que le permiten vengarse de cualquiera que se atreva a maltratar a los desamparados. Es así como McCall sale de su retiro autoimpuesto y redescubre su deseo por hacer justicia. Si alguien está en problemas, si hay alguna circunstancia en contra de un inocente, y si no tiene cómo escapar, McCall estará allí para ayudar.</desc>
+    <credits>
+      <director>A.Fuqua</director>
+      <actor>Denzel Washington</actor>
+      <actor>Marton Csokas</actor>
+      <actor>David Harbour</actor>
+      <actor>Haley Bennett</actor>
+      <actor>Bill Pullman</actor>
+      <actor>Melissa Leo</actor>
+      <actor>David Meunier</actor>
+      <actor>Alex Veadov</actor>
+      <actor>Vladimir Kulich</actor>
+      <actor>James Wilcox</actor>
+      <actor>Mike O&#x27;Dea</actor>
+      <actor>Anastasia Sanidopoulos Mousis</actor>
+      <actor>Chloë Grace Moretz</actor>
+    </credits>
+    <date>2014</date>
+    <category>Acción</category>
+    <country>USA</country>
+    <rating><value>+16</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eljusticiero.jpg" />
   </programme>
   <programme start="20261223121300 -0300" stop="20261223140400 -0300" channel="1840">
     <title>La leyenda de Tarzán</title>
@@ -853903,7 +854630,7 @@ de Billy y Mandy • La llamada de broma de Cthulu</title>
   </programme>
   <programme start="20261230101700 -0300" stop="20261230120800 -0300" channel="0855">
     <title>La cuidadora de la Mansión Garret</title>
-    <desc>&quot;Raging Grace&quot; sigue a Joy, una inmigrante filipina sin papeles que sobrevive junto a su hija en Inglaterra, durmiendo en viviendas vacías donde trabaja como limpiadora. Un día, es contratada como cuidadora de un anciano moribundo en una casona, pero lo que parece un buen trabajo se convierte en una pesadilla al descubrir los oscuros secretos de la casa y sus habitantes. Dirigida por Paris Zarcilla, esta película mezcla terror y thriller sociopolítico para contar una historia inspirada en la experiencia de su propia familia sobre la condescendencia y explotación que enfrentan los inmigrantes sin papeles.</desc>
+    <desc>«Raging Grace» sigue a Joy, una inmigrante filipina sin papeles que sobrevive junto a su hija en Inglaterra, durmiendo en viviendas vacías donde trabaja como limpiadora. Un día, es contratada como cuidadora de un anciano moribundo en una casona, pero lo que parece un buen trabajo se convierte en una pesadilla al descubrir los oscuros secretos de la casa y sus habitantes. Dirigida por Paris Zarcilla, esta película mezcla terror y thriller sociopolítico para contar una historia inspirada en la experiencia de su propia familia sobre la condescendencia y explotación que enfrentan los inmigrantes sin papeles.</desc>
     <credits>
       <director>Paris Zarcilla</director>
       <actor>Max Eigenmann</actor>
@@ -1089227,114 +1089954,94 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <desc>Oye País</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230020000 -0300" stop="20261230030000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230020000 -0300" stop="20261230023000 -0300" channel="do0002">
+    <title>Problemas y soluciones</title>
+    <desc>Espacio de contenido religioso.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/problemasysoluciones.jpg" />
+  </programme>
+  <programme start="20261230023000 -0300" stop="20261230033000 -0300" channel="do0002">
+    <title>Con Jatnna</title>
+    <desc>Con Jatnna</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230030000 -0300" stop="20261230040000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230033000 -0300" stop="20261230043000 -0300" channel="do0002">
+    <title>Noticias Sin</title>
+    <desc>Noticias Sin</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230040000 -0300" stop="20261230050000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230043000 -0300" stop="20261230060000 -0300" channel="do0002">
+    <title>El Show Del Medio Día Rep</title>
+    <desc>El Show Del Medio Día Rep</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230050000 -0300" stop="20261230060000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230060000 -0300" stop="20261230090000 -0300" channel="do0002">
+    <title>Hoy Mismo</title>
+    <desc>Hoy Mismo</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230060000 -0300" stop="20261230070000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
-  </programme>
-  <programme start="20261230070000 -0300" stop="20261230080000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
-  </programme>
-  <programme start="20261230080000 -0300" stop="20261230090000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
-  </programme>
-  <programme start="20261230090000 -0300" stop="20261230100000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
-  </programme>
-  <programme start="20261230100000 -0300" stop="20261230110000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  <programme start="20261230090000 -0300" stop="20261230110000 -0300" channel="do0002">
+    <title>El Despertador</title>
+    <desc>Toda la información que necesitas para comenzar la jornada con energía de la mano de Maritxu Sangroniz.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/eldespertador.jpg" />
   </programme>
   <programme start="20261230110000 -0300" stop="20261230120000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Dulce Venganza</title>
+    <desc>Dulce Venganza</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230120000 -0300" stop="20261230130000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Trampa Del Destino</title>
+    <desc>Trampa Del Destino</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230130000 -0300" stop="20261230140000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
-  </programme>
-  <programme start="20261230140000 -0300" stop="20261230150000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230130000 -0300" stop="20261230150000 -0300" channel="do0002">
+    <title>El Show Del Medio Día</title>
+    <desc>El Show Del Medio Día</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230150000 -0300" stop="20261230160000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Noticias Sin</title>
+    <desc>Noticias Sin</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230160000 -0300" stop="20261230170000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+    <title>Golden Boy</title>
+    <desc>Golden Boy</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/goldenboy.jpg" />
   </programme>
   <programme start="20261230170000 -0300" stop="20261230180000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Lilet Matias Abogada</title>
+    <desc>Lilet Matias Abogada</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230180000 -0300" stop="20261230190000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+    <title>Yo Soy Betty La Fea</title>
+    <desc>Yo Soy Betty La Fea</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/yosoybettylafea.jpg" />
   </programme>
   <programme start="20261230190000 -0300" stop="20261230200000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Entre El Amor Y La Venganza</title>
+    <desc>Entre El Amor Y La Venganza</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230200000 -0300" stop="20261230210000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Noticias Y Mucho Mas</title>
+    <desc>Noticias Y Mucho Mas</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230210000 -0300" stop="20261230220000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Bembere</title>
+    <desc>Bembere</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230220000 -0300" stop="20261230230000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Dominicanos A Simple Vista</title>
+    <desc>Dominicanos A Simple Vista</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230230000 -0300" stop="20261231010000 -0300" channel="do0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230230000 -0300" stop="20261231000000 -0300" channel="do0002">
+    <title>Noticias Sin Emision Estelar</title>
+    <desc>Noticias Sin Emision Estelar</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261223120000 -0300" stop="20261223130000 -0300" channel="do0003">
@@ -1090041,109 +1090748,94 @@ El cambio climático y la pérdida de biodiversidad exigen una nueva forma de ec
     <desc>Bloque De Repeticiones</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
   </programme>
-  <programme start="20261230030000 -0300" stop="20261230040000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
-  </programme>
-  <programme start="20261230040000 -0300" stop="20261230050000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
-  </programme>
-  <programme start="20261230050000 -0300" stop="20261230060000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230030000 -0300" stop="20261230060000 -0300" channel="do0003">
+    <title>Bloque De Repetición</title>
+    <desc>Bloque De Repetición</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
   </programme>
   <programme start="20261230060000 -0300" stop="20261230070000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>La Opción De La Mañana</title>
+    <desc>La Opción De La Mañana</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
   </programme>
-  <programme start="20261230070000 -0300" stop="20261230080000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230070000 -0300" stop="20261230090000 -0300" channel="do0003">
+    <title>Matinal</title>
+    <desc>Matinal</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
   </programme>
-  <programme start="20261230080000 -0300" stop="20261230090000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
-  </programme>
-  <programme start="20261230090000 -0300" stop="20261230100000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
-  </programme>
-  <programme start="20261230100000 -0300" stop="20261230110000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
-  </programme>
-  <programme start="20261230110000 -0300" stop="20261230120000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
+  <programme start="20261230090000 -0300" stop="20261230120000 -0300" channel="do0003">
+    <title>Despierta América</title>
+    <desc>Despierta América</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/despiertaamerica.jpg" />
   </programme>
   <programme start="20261230120000 -0300" stop="20261230130000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
+    <title>La Rosa De Guadalupe</title>
+    <desc>La Rosa De Guadalupe</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larosadeguadalupe.jpg" />
   </programme>
   <programme start="20261230130000 -0300" stop="20261230140000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
+    <title>Rosalinda</title>
+    <desc>Rosalinda</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rosalinda.jpg" />
   </programme>
   <programme start="20261230140000 -0300" stop="20261230150000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
+    <title>Tan Cerca De Ti, Nace El Amor</title>
+    <desc>Tan Cerca De Ti, Nace El Amor</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/tancercadetinaceelamor.jpg" />
   </programme>
   <programme start="20261230150000 -0300" stop="20261230160000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Noticias Telemicro</title>
+    <desc>Noticias Telemicro</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
   </programme>
   <programme start="20261230160000 -0300" stop="20261230170000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Amor Bravio</title>
+    <desc>Amor Bravio</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
   </programme>
   <programme start="20261230170000 -0300" stop="20261230180000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
+    <title>Desiguales</title>
+    <desc>Desiguales</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/desiguales.jpg" />
   </programme>
   <programme start="20261230180000 -0300" stop="20261230190000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
+    <title>El gordo y la flaca</title>
+    <desc>Un programa dedicado a los chismes, noticias y entrevistas con estrellas del mundo del show.</desc>
+    <credits>
+      <director>Emilio Estefan Jr.</director>
+      <actor>Lili Estefan</actor>
+      <actor>Clarissa Molina</actor>
+      <actor>Alejandra Espinoza</actor>
+      <actor>Jan</actor>
+    </credits>
+    <category>Comedia</category>
+    <category>Talk</category>
+    <country>México</country>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elgordoylaflaca.jpg" />
   </programme>
   <programme start="20261230190000 -0300" stop="20261230200000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
+    <title>Primer Impacto</title>
+    <desc>Primer Impacto</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/primerimpacto.jpg" />
   </programme>
   <programme start="20261230200000 -0300" stop="20261230210000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Sabor A Ti</title>
+    <desc>Sabor A Ti</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
   </programme>
   <programme start="20261230210000 -0300" stop="20261230220000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
+    <title>Guardian De Mi Vida</title>
+    <desc>Guardian De Mi Vida</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/guardiandemivida.jpg" />
   </programme>
   <programme start="20261230220000 -0300" stop="20261230230000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Karsu</title>
+    <desc>Karsu</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
   </programme>
-  <programme start="20261230230000 -0300" stop="20261231010000 -0300" channel="do0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230230000 -0300" stop="20261231000000 -0300" channel="do0003">
+    <title>Noticias Telemicro</title>
+    <desc>Noticias Telemicro</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/do0003_fallback.jpg" />
   </programme>
   <programme start="20261223120000 -0300" stop="20261223123000 -0300" channel="do0004">
@@ -1091098,113 +1091790,124 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230020000 -0300" stop="20261230030000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Tu Opinas: Resumen Final</title>
+    <desc>Tu Opinas: Resumen Final Rep</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230030000 -0300" stop="20261230040000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Enfoque Final</title>
+    <desc>Enfoque Final Rep</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230040000 -0300" stop="20261230050000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Tu Opinas: Resumen Final</title>
+    <desc>Tu Opinas: Resumen Final Rep</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230050000 -0300" stop="20261230060000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Más Que Noticias</title>
+    <desc>Más Que Noticias</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230060000 -0300" stop="20261230070000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Enfoque Final</title>
+    <desc>Enfoque Final</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230070000 -0300" stop="20261230080000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Noticias 6am</title>
+    <desc>Noticias 6Am</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230080000 -0300" stop="20261230090000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
-  </programme>
-  <programme start="20261230090000 -0300" stop="20261230100000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230080000 -0300" stop="20261230100000 -0300" channel="do0004">
+    <title>Despierta Con Cdn</title>
+    <desc>Despierta Con Cdn</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230100000 -0300" stop="20261230110000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Conversando Con Ana Simó</title>
+    <desc>Conversando Con Ana Simó</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230110000 -0300" stop="20261230120000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230110000 -0300" stop="20261230113000 -0300" channel="do0004">
+    <title>En Forma Dw</title>
+    <desc>En Forma Dw</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230120000 -0300" stop="20261230130000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230113000 -0300" stop="20261230120000 -0300" channel="do0004">
+    <title>Bienestar Al Día</title>
+    <desc>Bienestar Al Día Rep</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261230120000 -0300" stop="20261230123000 -0300" channel="do0004">
+    <title>Visión Futuro Dw</title>
+    <desc>Visión Futuro Dw</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261230123000 -0300" stop="20261230130000 -0300" channel="do0004">
+    <title>¿Cómo te afecta?</title>
+    <desc>El programa para los jóvenes de América Latina
+
+Las nuevas generaciones consumen noticias, sobre todo, en redes sociales. ¿Cómo te afecta? quiere llegar a jóvenes y adolescentes de América Latina con temas de actualidad que les preocupan y afectan.
+
+El lenguaje visual de ¿Cómo te afecta? es fresco, dinámico, basado en el estilo que impera en YouTube y al que están acostumbrados los jóvenes de hoy en día, alejados de los programas tradicionales de televisión.
+
+Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de  jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comoteafecta.jpg" />
   </programme>
   <programme start="20261230130000 -0300" stop="20261230140000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Noticias Ahora</title>
+    <desc>Noticias Ahora</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230140000 -0300" stop="20261230150000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230140000 -0300" stop="20261230153000 -0300" channel="do0004">
+    <title>Jose Gutierrez En Cdn</title>
+    <desc>José Gutiérrez En Cdn</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230150000 -0300" stop="20261230160000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230153000 -0300" stop="20261230160000 -0300" channel="do0004">
+    <title>Previa Mundial 2026</title>
+    <desc>Previa Mundial 2026</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230160000 -0300" stop="20261230170000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230160000 -0300" stop="20261230180000 -0300" channel="do0004">
+    <title>🔴 Mundial 2026: Suiza vs Canada En Vivo</title>
+    <desc>En vivo ║ Mundial 2026: Suiza Vs Canada En Vivo</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230170000 -0300" stop="20261230180000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230180000 -0300" stop="20261230183000 -0300" channel="do0004">
+    <title>Post Fútbol</title>
+    <desc>Post Fútbol</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbol.jpg" />
+  </programme>
+  <programme start="20261230183000 -0300" stop="20261230190000 -0300" channel="do0004">
+    <title>Previa Mundial 2026</title>
+    <desc>Previa Mundial 2026</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230180000 -0300" stop="20261230190000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230190000 -0300" stop="20261230210000 -0300" channel="do0004">
+    <title>🔴 Mundial 2026: Escocia vs Brasil En Vivo</title>
+    <desc>En vivo ║ Mundial 2026: Escocia Vs Brasil En Vivo</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230190000 -0300" stop="20261230200000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230210000 -0300" stop="20261230213000 -0300" channel="do0004">
+    <title>Post Fútbol</title>
+    <desc>Post Fútbol</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/futbol.jpg" />
+  </programme>
+  <programme start="20261230213000 -0300" stop="20261230215500 -0300" channel="do0004">
+    <title>Previa Mundial 2026</title>
+    <desc>Previa Mundial 2026</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230200000 -0300" stop="20261230210000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230215500 -0300" stop="20261230220000 -0300" channel="do0004">
+    <title>Loto De Leidsa</title>
+    <desc>Loto De Leidsa</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230210000 -0300" stop="20261230220000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
-  </programme>
-  <programme start="20261230220000 -0300" stop="20261230230000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
-  </programme>
-  <programme start="20261230230000 -0300" stop="20261231010000 -0300" channel="do0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230220000 -0300" stop="20261231000000 -0300" channel="do0004">
+    <title>Mundial 2026: South Africa vs Corea Del Sur En Vivo</title>
+    <desc>Mundial 2026: South Africa Vs Corea Del Sur En Vivo</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261223120000 -0300" stop="20261223130000 -0300" channel="do0005">
@@ -1091917,109 +1092620,99 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <desc>Himno Nacional</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230010300 -0300" stop="20261230040000 -0300" channel="do0005">
+  <programme start="20261230010300 -0300" stop="20261230070000 -0300" channel="do0005">
     <title>Espacio Canal Rtvd 4</title>
     <desc>Espacio Canal Rtvd 4</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230040000 -0300" stop="20261230050000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230070000 -0300" stop="20261230070200 -0300" channel="do0005">
+    <title>Himno Nacional</title>
+    <desc>Himno Nacional</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230050000 -0300" stop="20261230060000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230070200 -0300" stop="20261230070300 -0300" channel="do0005">
+    <title>Levántate Con Dios</title>
+    <desc>Levántate Con Dios</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230060000 -0300" stop="20261230070000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230070300 -0300" stop="20261230073000 -0300" channel="do0005">
+    <title>Informativo Agropecuario</title>
+    <desc>Informativo Agropecuario</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230070000 -0300" stop="20261230080000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230073000 -0300" stop="20261230100000 -0300" channel="do0005">
+    <title>Expreso Matutino</title>
+    <desc>Expreso Matutino</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230080000 -0300" stop="20261230090000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
-  </programme>
-  <programme start="20261230090000 -0300" stop="20261230100000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
-  </programme>
-  <programme start="20261230100000 -0300" stop="20261230110000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
-  </programme>
-  <programme start="20261230110000 -0300" stop="20261230120000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230100000 -0300" stop="20261230120000 -0300" channel="do0005">
+    <title>El Mangú De La Mañana</title>
+    <desc>El Mangú De La Mañana</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230120000 -0300" stop="20261230130000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>La Cocina De Wandy</title>
+    <desc>La Cocina De Wandy</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230130000 -0300" stop="20261230140000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Central Noticias</title>
+    <desc>Central Noticias</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230140000 -0300" stop="20261230150000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230140000 -0300" stop="20261230152500 -0300" channel="do0005">
+    <title>Tv Revista</title>
+    <desc>Tv Revista</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230150000 -0300" stop="20261230160000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230152500 -0300" stop="20261230160000 -0300" channel="do0005">
+    <title>Lotería Nacional</title>
+    <desc>Lotería Nacional</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230160000 -0300" stop="20261230170000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  <programme start="20261230160000 -0300" stop="20261230173000 -0300" channel="do0005">
+    <title>El mediodía</title>
+    <desc>Una propuesta cargada de entretenimiento, juegos y una conexión directa con la calle. Este programa está conducido por el animador Daniel Fuenzalida en un espacio dinámico y cercano, donde el animador interactuará directamente con el público a través de concursos y actividades que invitarán a la audiencia a sentirse parte del programa.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elmediodia.jpg" />
   </programme>
-  <programme start="20261230170000 -0300" stop="20261230180000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230173000 -0300" stop="20261230180000 -0300" channel="do0005">
+    <title>Bloque Infatil</title>
+    <desc>Bloque Infatil</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230180000 -0300" stop="20261230190000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Topitok</title>
+    <desc>Topitok</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230190000 -0300" stop="20261230200000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Central Deportes</title>
+    <desc>Central Deportes</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261230200000 -0300" stop="20261230210000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Central Noticias</title>
+    <desc>Central Noticias</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230210000 -0300" stop="20261230220000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230210000 -0300" stop="20261230215000 -0300" channel="do0005">
+    <title>La Mirada</title>
+    <desc>La Mirada</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lamirada.jpg" />
+  </programme>
+  <programme start="20261230215000 -0300" stop="20261230220000 -0300" channel="do0005">
+    <title>Lotería Nacional</title>
+    <desc>Lotería Nacional</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230220000 -0300" stop="20261230230000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230220000 -0300" stop="20261230233000 -0300" channel="do0005">
+    <title>Luna Llena</title>
+    <desc>Luna Llena</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230230000 -0300" stop="20261231010000 -0300" channel="do0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230233000 -0300" stop="20261231010000 -0300" channel="do0005">
+    <title>Central Noticias Rep</title>
+    <desc>Central Noticias Rep</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261223120000 -0300" stop="20261223160000 -0300" channel="do0006">
@@ -1093471,24 +1094164,68 @@ Mercedes, tía de Juliana, siempre la ha querido y apoyado tal como es, y siempr
     <date>2017</date>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
   </programme>
-  <programme start="20261230020000 -0300" stop="20261230080000 -0300" channel="ec0001">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230020000 -0300" stop="20261230075000 -0300" channel="ec0001">
+    <title>Telenovela</title>
+    <desc>Telenovela</desc>
+    <date>2000</date>
+    <category>Series</category>
+    <category>Telenovela</category>
+    <rating><value>NR</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
   </programme>
-  <programme start="20261230080000 -0300" stop="20261230140000 -0300" channel="ec0001">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230075000 -0300" stop="20261230085500 -0300" channel="ec0001">
+    <title>Televistazo En La Comunidad</title>
+    <desc>El análisis más completo de la semana con los temas que marcan la agenda nacional e internacional</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
   </programme>
-  <programme start="20261230140000 -0300" stop="20261230200000 -0300" channel="ec0001">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230085500 -0300" stop="20261230093000 -0300" channel="ec0001">
+    <title>Contacto Directo En Televistazo</title>
+    <desc>Todas las Noticias y entrevistas sobre política, economía, seguridad, sociedad de Guayaquil, Quito y otras provincias</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
   </programme>
-  <programme start="20261230200000 -0300" stop="20261231000000 -0300" channel="ec0001">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230093000 -0300" stop="20261230113000 -0300" channel="ec0001">
+    <title>Televistazo En La Comunidad</title>
+    <desc>El análisis más completo de la semana con los temas que marcan la agenda nacional e internacional</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
+  </programme>
+  <programme start="20261230113000 -0300" stop="20261230150000 -0300" channel="ec0001">
+    <title>En Contacto</title>
+    <desc>Programa matinal donde podrás enterarte sobre contenido de entretenimiento y espectáculo nacional e internacional, alfombra roja, realitys shows</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/encontacto.jpg" />
+  </programme>
+  <programme start="20261230150000 -0300" stop="20261230160000 -0300" channel="ec0001">
+    <title>Televistazo II</title>
+    <desc>Objetividad, credibilidad y experiencia, mas que relatar sucesos o informar sobre los acontecimientos que preocupan al país se presenta un compromiso con la sociedad, conjugando la ética con la comunicación de la verdad pensando en el público.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
+  </programme>
+  <programme start="20261230160000 -0300" stop="20261230173000 -0300" channel="ec0001">
+    <title>Háckers Del Espectáculo</title>
+    <desc>Aura Arce, Lazito, Gabriela Gusmán, Dieter Hoffman y Lissette Cedeño en una imagen Los Hackers del Espectáculo</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
+  </programme>
+  <programme start="20261230173000 -0300" stop="20261230183000 -0300" channel="ec0001">
+    <title>Tnv. Pasión De Gavilanes</title>
+    <desc>La vida de los Reyes-Elizondo transcurre con tranquilidad, hasta que una muerte desencadena una serie de hechos que cambia sus destinos para siempre. La lealtad y el amor son puestos a prueba, mientras el odio da paso a algo inesperado.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
+  </programme>
+  <programme start="20261230183000 -0300" stop="20261230193000 -0300" channel="ec0001">
+    <title>Tnv. Mujer En El Espejo</title>
+    <desc>Juliana Soler, una joven con baja autoestima, obtiene un espejo mágico de su tía Mercedes, el cual le permite vivir una doble vida: de día se convierte en Maritza Ferrer, una mujer bella y segura de sí misma, mientras que al caer la noche regresa a su apariencia normal.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
+  </programme>
+  <programme start="20261230193000 -0300" stop="20261230210000 -0300" channel="ec0001">
+    <title>Tnv. La Madrastra</title>
+    <desc>Convicta de un asesinato, una mujer regresa a su país después de ser libre.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
+  </programme>
+  <programme start="20261230210000 -0300" stop="20261230230000 -0300" channel="ec0001">
+    <title>Televistazo Estelar</title>
+    <desc>Objetividad, credibilidad y experiencia, mas que relatar sucesos o informar sobre los acontecimientos que preocupan al país se presenta un compromiso con la sociedad, conjugando la ética con la comunicación de la verdad pensando en el público.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
+  </programme>
+  <programme start="20261230230000 -0300" stop="20261231000000 -0300" channel="ec0001">
+    <title>Tnv. Vale Todo</title>
+    <desc>Raquel, que trabaja como guía turística en Foz do Iguaçu, Paraná, cree que es posible triunfar en la vida con dignidad. Su hija, María de Fátima, sueña con convertirse en influencer digital y hacerse rica a cualquier precio.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
   </programme>
   <programme start="20261223120000 -0300" stop="20261223130000 -0300" channel="ec0002">
@@ -1095169,113 +1095906,145 @@ La serie refleja también la compleja situación de la ciudad de Miami, combinan
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
   </programme>
   <programme start="20261230020000 -0300" stop="20261230030000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Tnv. Pasión Y Poder</title>
+    <desc>Los dramas familiares y poderes corporativos de la rivalidad de dos familias, que se originó hace muchos años cuando Arturo Montenegro y Eladio Gómez Luna se enamoraron de la hermosa Julia Vallado.</desc>
+    <date>2015</date>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
   </programme>
-  <programme start="20261230030000 -0300" stop="20261230040000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230030000 -0300" stop="20261230041500 -0300" channel="ec0002">
+    <title>Masterchef Ecuador 5ta. Temporada Rp</title>
+    <desc>Masterchef ecuador 5ta. temporada</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
   </programme>
-  <programme start="20261230040000 -0300" stop="20261230050000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230041500 -0300" stop="20261230050000 -0300" channel="ec0002">
+    <title>CSI: Miami</title>
+    <desc>CSI: Miami es una serie de televisión estadounidense creada en 2002 sobre el trabajo del Laboratorio de Criminalística de la Policía de Miami Dade. Es el primer spin off de la serie original CSI: Las Vegas (2000), como posteriormente se haría con CSI: Nueva York (2004).
+
+El Laboratorio del CSI de la Policía de Miami afronta cada investigación desde el análisis forense de la escena del crimen, combinando el uso de métodos científicos con el trabajo policial. Integrado por un equipo altamente calificado dirigido por el Teniente Horatio Caine,(David Caruso) conocido como &quot;H&quot; o &quot;con H de Honesty&quot; como Supervisor del turno de día, tiene entre sus principales componentes a Calleigh Duquesne, una experta en balística, Eric Delko, investigador experto en el análisis de fibras, Ryan Wolfe, Natalia Boa Vista y Walter Simmons. Junto a ellos, también trabaja el detective de homicidios de la Policía, Frank Tripp.
+
+La serie refleja también la compleja situación de la ciudad de Miami, combinando los casos de investigación policial con los derivados de la presencia de diversas bandas de procedencia extranjera.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/csimiami.jpg" />
+  </programme>
+  <programme start="20261230050000 -0300" stop="20261230054500 -0300" channel="ec0002">
+    <title>Tnv. Juana La Virgen</title>
+    <desc>Juana no tiene relaciones con hombres, pero sale embarazada, y se pregunta qué pudo haber pasado.</desc>
+    <date>2002</date>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
   </programme>
-  <programme start="20261230050000 -0300" stop="20261230060000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230054500 -0300" stop="20261230061500 -0300" channel="ec0002">
+    <title>El Chapulín Colorado Rp</title>
+    <desc>El Chapulín Colorado regresó oficialmente a la televisión ecuatoriana a través de la señal de Teleamazonas</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
   </programme>
-  <programme start="20261230060000 -0300" stop="20261230070000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230061500 -0300" stop="20261230070000 -0300" channel="ec0002">
+    <title>El Chavo Del 8 Rp</title>
+    <desc>Chavo, un niño de 8 años, huérfano que vive en una vecindad</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
   </programme>
-  <programme start="20261230070000 -0300" stop="20261230080000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230070000 -0300" stop="20261230074500 -0300" channel="ec0002">
+    <title>Teleamazonas Noticias Estelar Rp</title>
+    <desc>Ofrece la información más destacada de Ecuador al mediodía, con cobertura local y nacional desde Quito y Guayaquil</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
   </programme>
-  <programme start="20261230080000 -0300" stop="20261230090000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230074500 -0300" stop="20261230113000 -0300" channel="ec0002">
+    <title>Teleamazonas Noticias Matinal</title>
+    <desc>Ofrece la información más destacada de Ecuador al mediodía, con cobertura local y nacional desde Quito y Guayaquil</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
   </programme>
-  <programme start="20261230090000 -0300" stop="20261230100000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
-  </programme>
-  <programme start="20261230100000 -0300" stop="20261230110000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
-  </programme>
-  <programme start="20261230110000 -0300" stop="20261230120000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
-  </programme>
-  <programme start="20261230120000 -0300" stop="20261230130000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
-  </programme>
-  <programme start="20261230130000 -0300" stop="20261230140000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230113000 -0300" stop="20261230140000 -0300" channel="ec0002">
+    <title>Esta Mañana</title>
+    <desc>Si buscas empezar el día con entretenimiento, buena compañía, información, recetas accesibles y consejos útiles para el día a día, esTAmañana es tu matinal.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
   </programme>
   <programme start="20261230140000 -0300" stop="20261230150000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Como dice el dicho</title>
+    <desc>Se recrean historias y situaciones que se asemejan a los dichos comunes de la cultura popular. Se dramatiza una historia interesante y cautivadora que represente a un dicho específico, elegido para cada episodio.</desc>
+    <credits>
+      <director>Hildebrando Carballido</director>
+      <director>Carlos Omar Guerra</director>
+      <director>Xavier Romero</director>
+      <director>Carlos Gracia</director>
+      <director>Emmanuel Duprez</director>
+      <actor>Sergio Corona</actor>
+      <actor>Wendy González</actor>
+      <actor>Brisa Carrillo</actor>
+      <actor>Benny Emmanuel</actor>
+      <actor>Fernanda Sasse</actor>
+      <actor>Rafael Serdán</actor>
+      <actor>Héctor Sandarti</actor>
+      <actor>Alan Slim</actor>
+      <actor>Emmanuel Duprez</actor>
+      <actor>Genoveva Martínez</actor>
+      <actor>Michael Ronda</actor>
+      <actor>Carlos Guerra Villareal</actor>
+      <actor>Xavier Romero</actor>
+      <actor>Germán Marcelo Nieto</actor>
+      <actor>Gabriel Briceño</actor>
+      <actor>Alfredo Ballesteros</actor>
+      <actor>Vittoria Zarattini</actor>
+    </credits>
+    <date>2011</date>
+    <category>Series</category>
+    <category>Drama</category>
+    <country>México</country>
+    <rating><value>TV-14</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comodiceeldicho.jpg" />
+  </programme>
+  <programme start="20261230150000 -0300" stop="20261230170000 -0300" channel="ec0002">
+    <title>Teleamazonas Noticias Central</title>
+    <desc>Ofrece la información más destacada de Ecuador al mediodía, con cobertura local y nacional desde Quito y Guayaquil</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
   </programme>
-  <programme start="20261230150000 -0300" stop="20261230160000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
+  <programme start="20261230170000 -0300" stop="20261230183000 -0300" channel="ec0002">
+    <title>Victoria</title>
+    <desc>Victoria Santiesteban cumple 50 años y está a punto de celebrar su 25 aniversario de casada con Enrique Mendoza, cuando descubre que su marido le esté siendo infiel desde hace dos años con una mujer veinte años más joven que ella, llamada Tatiana. Esta noticia significa un duro golpe para Victoria, y decide anular cualquier celebración. Poco después debe enfrentarse al hecho de ser abandonada por su esposo, ya que Enrique decide irse a vivir con su amante.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/victoria.jpg" />
   </programme>
-  <programme start="20261230160000 -0300" stop="20261230170000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
+  <programme start="20261230183000 -0300" stop="20261230193000 -0300" channel="ec0002">
+    <title>Los Simpson, La Película</title>
+    <desc>La combinación de Homero, su nuevo puerco mascota, y un silo lleno de excremento podrían provocar un desastre que amenace no solo a Springfield, sino al mundo entero. Una muchedumbre enojada llega a la casa de los Simpson y divide a la familia</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lossimpsonlapelicula.jpg" />
   </programme>
-  <programme start="20261230170000 -0300" stop="20261230180000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
-  </programme>
-  <programme start="20261230180000 -0300" stop="20261230190000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
-  </programme>
-  <programme start="20261230190000 -0300" stop="20261230200000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
+  <programme start="20261230193000 -0300" stop="20261230200000 -0300" channel="ec0002">
+    <title>El chapulín colorado</title>
+    <desc>El Chapulín Colorado regresó oficialmente a la televisión ecuatoriana a través de la señal de Teleamazonas</desc>
+    <credits>
+      <director>Roberto Gómez Bolaños</director>
+      <director>Enrique Segoviano</director>
+      <actor>Roberto Gómez Bolaños</actor>
+      <actor>Florinda Meza</actor>
+      <actor>María Antonieta de las Nieves</actor>
+      <actor>Ramón Valdés</actor>
+      <actor>Carlos Villagrán</actor>
+      <actor>Rubén Aguirre</actor>
+      <actor>Edgar Vivar</actor>
+      <actor>Ramiro Orci</actor>
+      <actor>Ricardo De Pascual</actor>
+    </credits>
+    <date>1973</date>
+    <category>Comedia</category>
+    <country>México</country>
+    <rating><value>TVPG</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchapulincolorado.jpg" />
   </programme>
   <programme start="20261230200000 -0300" stop="20261230210000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
+    <title>El Chavo del ocho</title>
+    <desc>Las vivencias de un grupo de personas que habitan en una vecindad mexicana, donde el Chavo junto con sus amigos, llevan a cabo travesuras que ocasionan malentendidos y discusiones entre los mismos vecinos.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elchavodelocho.jpg" />
   </programme>
   <programme start="20261230210000 -0300" stop="20261230220000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>100 Ecuatorianos Dicen</title>
+    <desc>Programa de preguntas y entretenimiento</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
   </programme>
   <programme start="20261230220000 -0300" stop="20261230230000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+    <title>Teleamazonas Noticias Estelar</title>
+    <desc>Ofrece la información más destacada de Ecuador al mediodía, con cobertura local y nacional desde Quito y Guayaquil</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
   </programme>
-  <programme start="20261230230000 -0300" stop="20261231000000 -0300" channel="ec0002">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230230000 -0300" stop="20261231003000 -0300" channel="ec0002">
+    <title>Masterchef Ecuador 5ta. Temporada</title>
+    <desc>Masterchef ecuador 5ta. temporada</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0002_fallback.jpg" />
   </programme>
   <programme start="20261223120000 -0300" stop="20261223120000 -0300" channel="ec0003">
@@ -1096903,24 +1097672,99 @@ La serie refleja también la compleja situación de la ciudad de Miami, combinan
     <desc>Un café con JJ</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
   </programme>
-  <programme start="20261230020000 -0300" stop="20261230080000 -0300" channel="ec0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230020000 -0300" stop="20261230040000 -0300" channel="ec0003">
+    <title>El Noticiero</title>
+    <desc>Al mediodía las noticias llegan de manera oportuna, con un equipo de reporteros desplegados por todo el país desde dónde se genera la noticia.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
   </programme>
-  <programme start="20261230080000 -0300" stop="20261230140000 -0300" channel="ec0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230040000 -0300" stop="20261230050000 -0300" channel="ec0003">
+    <title>Dr 7</title>
+    <desc>Doctor 7 es un programa que combina consejos de salud para las personas y el cuidado de las mascotas, brindando orientación sobre alimentación, accesorios etxc.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
   </programme>
-  <programme start="20261230140000 -0300" stop="20261230200000 -0300" channel="ec0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230050000 -0300" stop="20261230060000 -0300" channel="ec0003">
+    <title>De Casa En Casa</title>
+    <desc>La revista familiar que acompaña al público todas las mañanas con diferentes temas de interés general, diversión y contenido de valor.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
   </programme>
-  <programme start="20261230200000 -0300" stop="20261231000000 -0300" channel="ec0003">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230060000 -0300" stop="20261230063000 -0300" channel="ec0003">
+    <title>Espacio</title>
+    <desc>Espacio</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230063000 -0300" stop="20261230074000 -0300" channel="ec0003">
+    <title>Alerta Roja</title>
+    <desc>A cada segundo, a cada minuto, a cada hora José Delgado irá a cualquier lugar donde se presenten situaciones que pocos conocen y no se atreven a revelar.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/alertaroja.jpg" />
+  </programme>
+  <programme start="20261230074000 -0300" stop="20261230090000 -0300" channel="ec0003">
+    <title>Despiertc</title>
+    <desc>Porque la noticia nunca duerme, todos los hechos acontecidos en horas de la madrugada.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230090000 -0300" stop="20261230110000 -0300" channel="ec0003">
+    <title>El Noticiero</title>
+    <desc>Al mediodía las noticias llegan de manera oportuna, con un equipo de reporteros desplegados por todo el país desde dónde se genera la noticia.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230110000 -0300" stop="20261230120000 -0300" channel="ec0003">
+    <title>Entre Ellas</title>
+    <desc>Las noticias se presentan de forma diferente con una perspectiva ágil, fresca y entretenida donde compartirán sus opiniones y serán la voz de la comunidad en tiempo real.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230120000 -0300" stop="20261230140000 -0300" channel="ec0003">
+    <title>De Casa En Casa</title>
+    <desc>La revista familiar que acompaña al público todas las mañanas con diferentes temas de interés general, diversión y contenido de valor.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230140000 -0300" stop="20261230160000 -0300" channel="ec0003">
+    <title>El Noticiero</title>
+    <desc>Al mediodía las noticias llegan de manera oportuna, con un equipo de reporteros desplegados por todo el país desde dónde se genera la noticia.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230160000 -0300" stop="20261230170000 -0300" channel="ec0003">
+    <title>Despues De El Noticiero</title>
+    <desc>Después De El Noticiero</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230170000 -0300" stop="20261230180000 -0300" channel="ec0003">
+    <title>Ellipse</title>
+    <desc>Ellipse</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230180000 -0300" stop="20261230183000 -0300" channel="ec0003">
+    <title>Espacio</title>
+    <desc>Espacio</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230183000 -0300" stop="20261230190000 -0300" channel="ec0003">
+    <title>Cocina Del Chef Bigote</title>
+    <desc>Cocina como todo un profesional con los tips del maestro</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230190000 -0300" stop="20261230193000 -0300" channel="ec0003">
+    <title>Calle Amores</title>
+    <desc>Serie de producción nacional donde el amor, traición, sueños por cumplir, miedos, deseos y venganzas se viven en un solo lugar: la Calle Amores. Aunque a veces todo aparenta ser paz y felicidad, puertas adentro cada vecino vive su propio conflicto familiar.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230193000 -0300" stop="20261230210000 -0300" channel="ec0003">
+    <title>Soy El Mejor</title>
+    <desc>Un jurado evalúa las aptitudes para el canto, el baile y la actuación de los concursantes, quienes se organizan en cuadrillas que compiten las unas contra las otras.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230210000 -0300" stop="20261230230000 -0300" channel="ec0003">
+    <title>El Noticiero</title>
+    <desc>Al mediodía las noticias llegan de manera oportuna, con un equipo de reporteros desplegados por todo el país desde dónde se genera la noticia.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230230000 -0300" stop="20261230234500 -0300" channel="ec0003">
+    <title>Cuatro Cuartos</title>
+    <desc>Narra la historia de cuatro mujeres Angelina Carmen Angulo, Ana María Ruth Coello, Britany y Mayiyo ellas por cosas del destino, llegan a vivir a las habitaciones de una villa ubicada en un sector popular de Guayaquil.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
+  </programme>
+  <programme start="20261230234500 -0300" stop="20261231003000 -0300" channel="ec0003">
+    <title>Noticias 7</title>
+    <desc>Desde los acontecimientos que dominan la agenda nacional e internacional hasta los últimos sucesos deportivos.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0003_fallback.jpg" />
   </programme>
   <programme start="20261223120000 -0300" stop="20261223123000 -0300" channel="ec0004">
@@ -1097738,25 +1098582,135 @@ La serie refleja también la compleja situación de la ciudad de Miami, combinan
     <desc>Los protagonistas.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/losprotagonistas.jpg" />
   </programme>
-  <programme start="20261230020000 -0300" stop="20261230080000 -0300" channel="ec0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230020000 -0300" stop="20261230073000 -0300" channel="ec0004">
+    <title>Encanto De Japon</title>
+    <desc>Encanto de Japón.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
   </programme>
-  <programme start="20261230080000 -0300" stop="20261230140000 -0300" channel="ec0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230073000 -0300" stop="20261230080000 -0300" channel="ec0004">
+    <title>Programacion Reprise</title>
+    <desc>Programacion reprise.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
   </programme>
-  <programme start="20261230140000 -0300" stop="20261230200000 -0300" channel="ec0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230080000 -0300" stop="20261230083000 -0300" channel="ec0004">
+    <title>Ojo Clinico</title>
+    <desc>Ojo Clínico.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
   </programme>
-  <programme start="20261230200000 -0300" stop="20261231000000 -0300" channel="ec0004">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230083000 -0300" stop="20261230090000 -0300" channel="ec0004">
+    <title>Encanto De Japon</title>
+    <desc>Encanto de Japón.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230090000 -0300" stop="20261230093000 -0300" channel="ec0004">
+    <title>Ncc Climatico</title>
+    <desc>Presenta las noticias más relevantes de ciencia, tecnología y cultura en NCC Iberoamérica</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nccclimatico.jpg" />
+  </programme>
+  <programme start="20261230093000 -0300" stop="20261230103000 -0300" channel="ec0004">
+    <title>A Fondo</title>
+    <desc>A fondo fue un programa de entrevistas?</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/afondo.jpg" />
+  </programme>
+  <programme start="20261230103000 -0300" stop="20261230110000 -0300" channel="ec0004">
+    <title>Rpm Revoluciones Por Minuto</title>
+    <desc>Rpm revoluciones por minuto</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230110000 -0300" stop="20261230113000 -0300" channel="ec0004">
+    <title>Con Olor A Region</title>
+    <desc>Visibiliza el impacto social solidario generado a partir de experiencias investigativas</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230113000 -0300" stop="20261230120000 -0300" channel="ec0004">
+    <title>Colombiar</title>
+    <desc>Programa</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230120000 -0300" stop="20261230123000 -0300" channel="ec0004">
+    <title>La cocina de mi abuela</title>
+    <desc>Un deleite al paladar con los mejores platos de los 40 municipios de Norte de Santander</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/lacocinademiabuela.jpg" />
+  </programme>
+  <programme start="20261230123000 -0300" stop="20261230130000 -0300" channel="ec0004">
+    <title>Sabroso Y Saludable</title>
+    <desc>Programa</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230130000 -0300" stop="20261230133000 -0300" channel="ec0004">
+    <title>Vidas Y Bebidas</title>
+    <desc>Retrata cómo se elabora y produce el aguardiente y las bebidas espirituosas y quienes intervienen en cada parte del proceso.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230133000 -0300" stop="20261230143000 -0300" channel="ec0004">
+    <title>Complejamente</title>
+    <desc>Complejamente</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230143000 -0300" stop="20261230150000 -0300" channel="ec0004">
+    <title>Todo Lo Que Se</title>
+    <desc>Programa</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/todoloquese.jpg" />
+  </programme>
+  <programme start="20261230150000 -0300" stop="20261230153000 -0300" channel="ec0004">
+    <title>Gamanoticias Edicion Central</title>
+    <desc>Legado que trasciende generaciones, nuestro regreso marca un hito en la historia de la televisión ecuatoriana. Uniendo al país con la mayor cobertura.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230153000 -0300" stop="20261230160000 -0300" channel="ec0004">
+    <title>Los Protagonistas</title>
+    <desc>Los protagonistas.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/losprotagonistas.jpg" />
+  </programme>
+  <programme start="20261230160000 -0300" stop="20261230163000 -0300" channel="ec0004">
+    <title>Espejo Retrovisor</title>
+    <desc>Programa</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230163000 -0300" stop="20261230173000 -0300" channel="ec0004">
+    <title>Tv Medica</title>
+    <desc>Nunca antes fue tan sencillo entenderle al doctor. TV Médica es tú médico en casa. Un programa que, en la voz de especialistas, permite conocer los distintos padecimientos, las enfermedades más complejas, y también las más comunes, desde un punto de vista más claro y coloquial, para saber sus causas, síntomas y qué debemos hacer para prevenirlas.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230173000 -0300" stop="20261230183000 -0300" channel="ec0004">
+    <title>Educa</title>
+    <desc>EDUCA, Televisión para aprender es un sistema de comunicación multimedios que produce y difunde mensajes educativos innovadores, ingeniosos, entretenidos</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230183000 -0300" stop="20261230190000 -0300" channel="ec0004">
+    <title>Bisturi</title>
+    <desc>Programa</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230190000 -0300" stop="20261230200000 -0300" channel="ec0004">
+    <title>A La Conquista Del Sabor</title>
+    <desc>Se exploran las rutas de la comida mexicana en los últimos 500 años de mestizaje para conocer la historia, la adaptación, el maridaje y la evolución de sus ingredientes.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230200000 -0300" stop="20261230210000 -0300" channel="ec0004">
+    <title>Puro Teatro</title>
+    <desc>Este es un programa en el que la risa es el principal ingrediente. Las parodias, los chistes y las caracterizaciones hacen que Puro Teatro sea el espacio más exitoso de la televisión ecuatoriana.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230210000 -0300" stop="20261230213000 -0300" channel="ec0004">
+    <title>Guardianes De La Salud</title>
+    <desc>Programa</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230213000 -0300" stop="20261230223000 -0300" channel="ec0004">
+    <title>Gamanoticias Estelar</title>
+    <desc>Gamanoticias estelar.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230223000 -0300" stop="20261230233000 -0300" channel="ec0004">
+    <title>Virgencitas Ecuador</title>
+    <desc>Virgencitas ecuador</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0004_fallback.jpg" />
+  </programme>
+  <programme start="20261230233000 -0300" stop="20261231003000 -0300" channel="ec0004">
+    <title>Emprendedores</title>
+    <desc>Entretenimiento</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/emprendedores.jpg" />
   </programme>
   <programme start="20261223130000 -0300" stop="20261223140000 -0300" channel="ec0005">
     <title>Mujer, casos de la vida real</title>
@@ -1098629,24 +1099583,123 @@ La serie refleja también la compleja situación de la ciudad de Miami, combinan
     <desc>Bella se casa con el hombre de sus sueños, Hazar, y decide darle un giro a su destino con tal de estar a su lado.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230023000 -0300" stop="20261230083000 -0300" channel="ec0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230023000 -0300" stop="20261230030000 -0300" channel="ec0005">
+    <title>Fear The Walking Dead</title>
+    <desc>Un apocalipsis zombi se produce en Los Ángeles, donde sus habitantes deben lidiar con los brutales cambios que experimentan sus vidas.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fearthewalkingdead.jpg" />
+  </programme>
+  <programme start="20261230030000 -0300" stop="20261230050000 -0300" channel="ec0005">
+    <title>Lucha Libre</title>
+    <desc>Lo mejor de lucha libre.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230083000 -0300" stop="20261230143000 -0300" channel="ec0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230050000 -0300" stop="20261230060000 -0300" channel="ec0005">
+    <title>Ecuador Multicolor</title>
+    <desc>Es un programa de entrevistas y reportajes que trata sobre los temas interculturales: Ubicación geográfica, vestimenta, gastronomía y manifestaciones culturales.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230143000 -0300" stop="20261230203000 -0300" channel="ec0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230060000 -0300" stop="20261230070000 -0300" channel="ec0005">
+    <title>Educa</title>
+    <desc>EDUCA, Televisión para aprender es un sistema de comunicación multimedios que produce y difunde mensajes educativos innovadores, ingeniosos, entretenidos</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230203000 -0300" stop="20261231003000 -0300" channel="ec0005">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230070000 -0300" stop="20261230080000 -0300" channel="ec0005">
+    <title>La Noticia</title>
+    <desc>Las mejores noticias e información del país y del mundo.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261230080000 -0300" stop="20261230090000 -0300" channel="ec0005">
+    <title>El Despertar De La Noticia</title>
+    <desc>Denuncias en vivo con reportajes de los diversos problemas que suceden a diario en Ecuador.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261230090000 -0300" stop="20261230100000 -0300" channel="ec0005">
+    <title>La Noticia</title>
+    <desc>Las mejores noticias e información del país y del mundo.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261230100000 -0300" stop="20261230113000 -0300" channel="ec0005">
+    <title>La Noticia En La Comunidad</title>
+    <desc>Las mejores noticias e información del país y del mundo.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261230113000 -0300" stop="20261230130000 -0300" channel="ec0005">
+    <title>Noticias de la mañana</title>
+    <desc>Noticias de la Mañana es el noticieso matutino de RTS que te acompaña en el inicio de cada jornada con la información más oportuna, reportajes de la comunidad, entrevistas de actualidad y los hechos más destacados del ámbito nacional e internacional.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/noticiasdelamanana.jpg" />
+  </programme>
+  <programme start="20261230130000 -0300" stop="20261230140000 -0300" channel="ec0005">
+    <title>Mujer, casos de la vida real</title>
+    <desc>Esta serie conmovedora, que en el comienzo fue titulada solamente Casos de la Vida Real, ahora tiene añadido el sustantivo Mujer y como su título lo indica, realiza dos dramatizaciones por episodio de dos casos reales que le han sucedido a mujeres comunes. Estos casos son elegidos a través de miles de cartas enviadas por las televidentes a la programadora mexicana Televisa, la cual produce esta serie. Un equipo especializado selecciona los casos junto a la presentadora del programa, la gran actriz Silvia Pinal, los temas que se representan en el programa son temas de interés general que son censurados por la sociedad como: el incesto, la infidelidad, el aborto, la bigamia, entre otros. Al final se aconseja a las mujeres que viven situaciones similares el que pidan ayuda. Este programa de una hora también ha colaborado reuniendo hijos con sus madres o familiares que han estado alejados por muchos años.</desc>
+    <credits>
+      <director>Rubén Barajas</director>
+      <director>Adriana Barraza</director>
+      <director>Benjamín Cann</director>
+      <actor>Rafael Banquells</actor>
+      <actor>Mache Barba</actor>
+      <actor>Victoria Ruffo</actor>
+      <actor>Carlos Espejel</actor>
+      <actor>Dina de Marco</actor>
+      <actor>Gustavo Rojo</actor>
+      <actor>Miguel Garza</actor>
+      <actor>Rocío Banquells</actor>
+      <presenter>Silvia Pinal</presenter>
+    </credits>
+    <date>1985</date>
+    <category>Drama</category>
+    <category>Reality</category>
+    <category>Soap</category>
+    <country>México</country>
+    <rating><value>B15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/mujercasosdelavidareal.jpg" />
+  </programme>
+  <programme start="20261230140000 -0300" stop="20261230150000 -0300" channel="ec0005">
+    <title>Elif</title>
+    <desc>Melek se enamora de Kenan, el hijo favorito de la familia para la que trabajaba. Pero la madre de Kenan la rechaza y la envía lejos a pesar de estar embarazada. La hija de ambos, Elif, nace mientras su padre se casa con otra mujer.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/elif.jpg" />
+  </programme>
+  <programme start="20261230150000 -0300" stop="20261230170000 -0300" channel="ec0005">
+    <title>La Rosa De Guadalupe</title>
+    <desc>Cada capítulo es auto conclusivo al presentar una historia en el que el protagonista tiene que enfrentar obstáculos que les hacen pensar que no hay solución, pero en medio de esta tormenta, logran tener fe en la Virgen de Guadalupe, quien les otorga el milagro.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/larosadeguadalupe.jpg" />
+  </programme>
+  <programme start="20261230170000 -0300" stop="20261230180000 -0300" channel="ec0005">
+    <title>Legado De Amor</title>
+    <desc>Narra la historia de Seher, una joven que debe cuidar a su sobrino Yusuf, tras la muerte de su hermana.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261230180000 -0300" stop="20261230190000 -0300" channel="ec0005">
+    <title>Cuando Los Ángeles Caen</title>
+    <desc>Historias de ángeles terrenales que impactan la vida de las personas.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cuandolosangelescaen.jpg" />
+  </programme>
+  <programme start="20261230190000 -0300" stop="20261230200000 -0300" channel="ec0005">
+    <title>Caso cerrado</title>
+    <desc>La abogada Ana María Polo está lista para enfrentarse a cualquier situación y resolver de una vez por todas cualquier polémica. Con mediación sensata busca mantener la armonía y la paz en las relaciones personales. Resuelve en poco más de quince minutos casos que pueden tomar meses en una corte y lo hace de manera bastante equilibrada. Antes de la transmisión del espacio, ambas partes firman un acuerdo legal, jurando que se regirán por las decisiones que ella tome.</desc>
+    <credits>
+      <director>Steven Feldman</director>
+      <actor>Ana María Polo</actor>
+      <presenter>Ana María Polo</presenter>
+    </credits>
+    <date>2002</date>
+    <category>Talk Show</category>
+    <country>EE. UU</country>
+    <rating><value>B15</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/casocerrado.jpg" />
+  </programme>
+  <programme start="20261230200000 -0300" stop="20261230210000 -0300" channel="ec0005">
+    <title>Esposa Por Obligación</title>
+    <desc>Un matrimonio por conveniencia enfrenta la oposición de la familia mientras los personajes navegan sus sentimientos y lealtades.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261230210000 -0300" stop="20261230230000 -0300" channel="ec0005">
+    <title>Combate</title>
+    <desc>Dos equipos compiten en distintas pruebas de habilidad física y mental. Un concurso donde la mente y los sentimientos entrarán en juego.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/combate.jpg" />
+  </programme>
+  <programme start="20261230230000 -0300" stop="20261231000000 -0300" channel="ec0005">
+    <title>Corazon Abandonado</title>
+    <desc>Telenovela turca que gira en torno a la poderosa familia Sayar en Ankara, centrada en los amores prohibidos y conflictos de sus hijos: Tarik, el heredero, que se enamora de la estudiante de derecho Sila desafiando un matrimonio arreglado, y Emre, el hijo menor, cuya relación con Zeynep desata el rechazo materno, explorando secretos, lealtades rotas y el peso de las tradiciones familiares frente al amor.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261223123000 -0300" stop="20261223133000 -0300" channel="ec0006">
@@ -1114769,24 +1115822,44 @@ El personaje de El Pantera fue creado en los años 70 por el escritor Daniel Mu�
     <desc>Un completo resumen de las noticias más importantes del día combinado con los hechos de último momento a nivel nacional e internacional.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230030000 -0300" stop="20261230090000 -0300" channel="hn0006">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230030000 -0300" stop="20261230083000 -0300" channel="hn0006">
+    <title>Cierre de transmisiones</title>
+    <desc>El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg" />
+  </programme>
+  <programme start="20261230083000 -0300" stop="20261230130000 -0300" channel="hn0006">
+    <title>Hch Matutino</title>
+    <desc>Eduardo Maldonado junto a Cesia Mejía y Carolina Lanza, lideran el noticiero referente de Honduras con audiencia total a nivel nacional en todas las plataformas.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230090000 -0300" stop="20261230150000 -0300" channel="hn0006">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230130000 -0300" stop="20261230140000 -0300" channel="hn0006">
+    <title>Denuncias Hch</title>
+    <desc>Un espacio único que le da voz al pueblo para dar a conocer sus vivencias, expectativas y reclamos, pero, sobre todo, para ayudar a buscar y gestionar soluciones inmediatas.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230150000 -0300" stop="20261230210000 -0300" channel="hn0006">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230140000 -0300" stop="20261230160000 -0300" channel="hn0006">
+    <title>Hch Meridiano</title>
+    <desc>Un informativo que pone en contexto el acontecer noticioso en desarrollo a nivel nacional e internacional con periodismo responsable, equilibrado e inmediato.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
-  <programme start="20261230210000 -0300" stop="20261231000000 -0300" channel="hn0006">
-    <title>NA</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261230160000 -0300" stop="20261230193000 -0300" channel="hn0006">
+    <title>Hch Vespertino</title>
+    <desc>La información del momento, la opinión, la crítica y el debate se combinan en un noticiero interactivo, único en Honduras, donde la audiencia es protagonista, opinando y participando de forma libre y espontánea.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261230193000 -0300" stop="20261230220000 -0300" channel="hn0006">
+    <title>Revista Qmv</title>
+    <desc>La mejor revista de entretenimiento de Honduras que combina información, diversión, actualidad y espectáculos. Además, ofrece entrevistas especiales y consejos útiles con el apoyo permanente a los emprendedores.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261230220000 -0300" stop="20261230233000 -0300" channel="hn0006">
+    <title>Hch Nocturno</title>
+    <desc>El liderazgo informativo condensado en periodismo de profundidad, investigativo y explicativo que permite a las audiencias entender y comprender las noticias más importantes del día.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+  </programme>
+  <programme start="20261230233000 -0300" stop="20261231000000 -0300" channel="hn0006">
+    <title>Hch Deportes</title>
+    <desc>Toda la pasión que implica el mundo del deporte reflejada en un programa con variedad de secciones que logran atraer desde el aficionado hasta el profesional.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
   </programme>
   <programme start="20261223130000 -0300" stop="20261223140000 -0300" channel="mx0002">
@@ -1147212,7 +1148285,7 @@ Melek comienza una relación con Veysel, hombre ruin, un violento apostador que 
   </programme>
   <programme start="20261228170000 -0300" stop="20261228180000 -0300" channel="pe0006">
     <title>Starsky y Hutch</title>
-    <desc>El avispado de la calle, el detective David Starsky hace equipo con su compañero, quien es más intelectual, Kenneth &#x27;Hutch&#x27; Hutchinson, con el fin de proteger a los ciudadanos de Bay City y vigilar sus calles.</desc>
+    <desc>Starsky y Hutch, una pareja de policías particularmente expeditivos, trabajan a las órdenes del singular capitán Harold Dobey, un tipo que además regenta un club nocturno. Patrullando las calles en su &quot;Zebra Three&quot; un llamativo Ford Gran Torino rojo, la pareja combate el crimen sin descanso.</desc>
     <credits>
       <director>George McCowan</director>
       <actor>Paul Michael Glaser</actor>
@@ -1147226,8 +1148299,9 @@ Melek comienza una relación con Veysel, hombre ruin, un violento apostador que 
     <date>1975</date>
     <category>Drama</category>
     <category>Crimen</category>
+    <country>Estados Unidos</country>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/starskyyhutch.jpg" />
   </programme>
   <programme start="20261228180000 -0300" stop="20261228190000 -0300" channel="pe0006">
     <title>La mujer biónica</title>
