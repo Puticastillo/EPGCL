@@ -39339,13 +39339,13 @@ Escápate los lleva por rutas desconocidas y les muestra la otra cara de los lug
     <desc>Un noticiero nacional accesible, hecho para todas las regiones.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/portavoznoticias.jpg" />
   </programme>
-  <programme start="20261224220000 -0300" stop="20261224230000 -0300" channel="0139">
+  <programme start="20261224220000 -0300" stop="20261224230100 -0300" channel="0139">
     <title>Hablemos</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261224230000 -0300" stop="20261225000000 -0300" channel="0139">
-    <title>Cine Prime</title>
+  <programme start="20261224230100 -0300" stop="20261225000000 -0300" channel="0139">
+    <title>Coro Navidad</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
@@ -39374,37 +39374,27 @@ Escápate los lleva por rutas desconocidas y les muestra la otra cara de los lug
     <rating><value>TVG</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/escapate.jpg" />
   </programme>
-  <programme start="20261225010000 -0300" stop="20261225064500 -0300" channel="0139">
+  <programme start="20261225010000 -0300" stop="20261225090000 -0300" channel="0139">
     <title>Rt</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
-  </programme>
-  <programme start="20261225064500 -0300" stop="20261225083000 -0300" channel="0139">
-    <title>Cine</title>
-    <desc>Selección de las mejores películas del mundo.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cine.jpg" />
-  </programme>
-  <programme start="20261225083000 -0300" stop="20261225090000 -0300" channel="0139">
-    <title>Portavoz noticias</title>
-    <desc>Un noticiero nacional accesible, hecho para todas las regiones.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/portavoznoticias.jpg" />
   </programme>
   <programme start="20261225090000 -0300" stop="20261225092500 -0300" channel="0139">
     <title>Noticias Primera</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261225092500 -0300" stop="20261225105000 -0300" channel="0139">
+  <programme start="20261225092500 -0300" stop="20261225105800 -0300" channel="0139">
     <title>Cine Infantil</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261225105000 -0300" stop="20261225120800 -0300" channel="0139">
+  <programme start="20261225105800 -0300" stop="20261225120500 -0300" channel="0139">
     <title>Documentales DW</title>
     <desc>Ciclo de documentales de la cadena de televisión alemana Deutsche Welle, en los que podrás conocer sobre los más diversos temas, incluyendo históricos y de interés actual.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/documentalesdw.jpg" />
   </programme>
-  <programme start="20261225120800 -0300" stop="20261225123400 -0300" channel="0139">
+  <programme start="20261225120500 -0300" stop="20261225123100 -0300" channel="0139">
     <title>¿Cómo te afecta?</title>
     <desc>El programa para los jóvenes de América Latina
 
@@ -39415,225 +39405,180 @@ El lenguaje visual de ¿Cómo te afecta? es fresco, dinámico, basado en el esti
 Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de  jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/comoteafecta.jpg" />
   </programme>
-  <programme start="20261225123400 -0300" stop="20261225130000 -0300" channel="0139">
+  <programme start="20261225123100 -0300" stop="20261225125800 -0300" channel="0139">
     <title>Euromaxx</title>
     <desc>Espacio que nos muestra las nuevas facetas del viejo continente. Conozca la impresionante diversidad de la vida y cultura en Europa: moda, gastronomía, arquitectura, arte y espectáculos en un solo formato.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/euromaxx.jpg" />
   </programme>
-  <programme start="20261225130000 -0300" stop="20261225133000 -0300" channel="0139">
+  <programme start="20261225125800 -0300" stop="20261225132700 -0300" channel="0139">
     <title>Portavoz noticias</title>
     <desc>Un noticiero nacional accesible, hecho para todas las regiones.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/portavoznoticias.jpg" />
   </programme>
-  <programme start="20261225133000 -0300" stop="20261225170000 -0300" channel="0139">
+  <programme start="20261225132700 -0300" stop="20261225150700 -0300" channel="0139">
     <title>Cine familiar</title>
     <desc>Disfruta del mejor cine para toda la familia.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261225170000 -0300" stop="20261225183400 -0300" channel="0139">
+  <programme start="20261225150700 -0300" stop="20261225160000 -0300" channel="0139">
     <title>Documentales DW</title>
     <desc>Ciclo de documentales de la cadena de televisión alemana Deutsche Welle, en los que podrás conocer sobre los más diversos temas, incluyendo históricos y de interés actual.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/documentalesdw.jpg" />
   </programme>
-  <programme start="20261225183400 -0300" stop="20261225190000 -0300" channel="0139">
+  <programme start="20261225160000 -0300" stop="20261225180000 -0300" channel="0139">
+    <title>Rt</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
+  </programme>
+  <programme start="20261225180000 -0300" stop="20261225185700 -0300" channel="0139">
+    <title>Documentales DW</title>
+    <desc>Ciclo de documentales de la cadena de televisión alemana Deutsche Welle, en los que podrás conocer sobre los más diversos temas, incluyendo históricos y de interés actual.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/documentalesdw.jpg" />
+  </programme>
+  <programme start="20261225185700 -0300" stop="20261225192300 -0300" channel="0139">
     <title>Ecolatinoamérica</title>
     <desc>Un magacín con todas las noticias sobre el medio ambiente.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ecolatinoamerica.jpg" />
   </programme>
-  <programme start="20261225190000 -0300" stop="20261225210000 -0300" channel="0139">
+  <programme start="20261225192300 -0300" stop="20261225210000 -0300" channel="0139">
     <title>Cine familiar</title>
     <desc>Disfruta del mejor cine para toda la familia.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261225210000 -0300" stop="20261225212500 -0300" channel="0139">
-    <title>Noticias Central</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
-  </programme>
-  <programme start="20261225212500 -0300" stop="20261225220000 -0300" channel="0139">
+  <programme start="20261225210000 -0300" stop="20261225213300 -0300" channel="0139">
     <title>Portavoz noticias</title>
     <desc>Un noticiero nacional accesible, hecho para todas las regiones.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/portavoznoticias.jpg" />
   </programme>
-  <programme start="20261225220000 -0300" stop="20261225222000 -0300" channel="0139">
+  <programme start="20261225213300 -0300" stop="20261225220300 -0300" channel="0139">
     <title>En Palco</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/enpalco.jpg" />
   </programme>
-  <programme start="20261225222000 -0300" stop="20261226000000 -0300" channel="0139">
+  <programme start="20261225220300 -0300" stop="20261226000000 -0300" channel="0139">
     <title>Cine Prime</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261226000000 -0300" stop="20261226020000 -0300" channel="0139">
+  <programme start="20261226000000 -0300" stop="20261226001200 -0300" channel="0139">
     <title>Cine Prime</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261226020000 -0300" stop="20261226023000 -0300" channel="0139">
+  <programme start="20261226001200 -0300" stop="20261226003400 -0300" channel="0139">
     <title>Noticias Cierre</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261226023000 -0300" stop="20261226040000 -0300" channel="0139">
-    <title>Cine Trasnoche</title>
-    <desc>El mejor contenido audiovisual del cine trasnoche.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cinetrasnoche.jpg" />
+  <programme start="20261226003400 -0300" stop="20261226010000 -0300" channel="0139">
+    <title>Patrimonio Mundi</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261226040000 -0300" stop="20261226064500 -0300" channel="0139">
-    <title>Cierre de transmisiones</title>
-    <desc>El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg" />
+  <programme start="20261226010000 -0300" stop="20261226090000 -0300" channel="0139">
+    <title>Rt</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261226064500 -0300" stop="20261226083000 -0300" channel="0139">
-    <title>Cine</title>
-    <desc>Selección de las mejores películas del mundo.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cine.jpg" />
-  </programme>
-  <programme start="20261226083000 -0300" stop="20261226090000 -0300" channel="0139">
+  <programme start="20261226090000 -0300" stop="20261226093000 -0300" channel="0139">
     <title>Portavoz noticias</title>
     <desc>Un noticiero nacional accesible, hecho para todas las regiones.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/portavoznoticias.jpg" />
   </programme>
-  <programme start="20261226090000 -0300" stop="20261226092500 -0300" channel="0139">
-    <title>Noticias Primera</title>
+  <programme start="20261226093000 -0300" stop="20261226133000 -0300" channel="0139">
+    <title>Rt</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261226092500 -0300" stop="20261226105000 -0300" channel="0139">
-    <title>Cine Infantil</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
-  </programme>
-  <programme start="20261226105000 -0300" stop="20261226123000 -0300" channel="0139">
-    <title>Cine Infantil</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
-  </programme>
-  <programme start="20261226123000 -0300" stop="20261226130000 -0300" channel="0139">
-    <title>Documentales DW</title>
-    <desc>Ciclo de documentales de la cadena de televisión alemana Deutsche Welle, en los que podrás conocer sobre los más diversos temas, incluyendo históricos y de interés actual.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/documentalesdw.jpg" />
-  </programme>
-  <programme start="20261226130000 -0300" stop="20261226133000 -0300" channel="0139">
-    <title>Portavoz noticias</title>
-    <desc>Un noticiero nacional accesible, hecho para todas las regiones.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/portavoznoticias.jpg" />
-  </programme>
-  <programme start="20261226133000 -0300" stop="20261226143000 -0300" channel="0139">
+  <programme start="20261226133000 -0300" stop="20261226143300 -0300" channel="0139">
     <title>Adiós Al 7° De L</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261226143000 -0300" stop="20261226153000 -0300" channel="0139">
+  <programme start="20261226143300 -0300" stop="20261226153000 -0300" channel="0139">
     <title>Vida En El Arte</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vidaenelarte.jpg" />
   </programme>
-  <programme start="20261226153000 -0300" stop="20261226160000 -0300" channel="0139">
+  <programme start="20261226153000 -0300" stop="20261226155800 -0300" channel="0139">
     <title>Documentales DW</title>
     <desc>Ciclo de documentales de la cadena de televisión alemana Deutsche Welle, en los que podrás conocer sobre los más diversos temas, incluyendo históricos y de interés actual.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/documentalesdw.jpg" />
   </programme>
-  <programme start="20261226160000 -0300" stop="20261226173000 -0300" channel="0139">
+  <programme start="20261226155800 -0300" stop="20261226173500 -0300" channel="0139">
     <title>Cine familiar</title>
     <desc>Disfruta del mejor cine para toda la familia.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261226173000 -0300" stop="20261226190000 -0300" channel="0139">
+  <programme start="20261226173500 -0300" stop="20261226185700 -0300" channel="0139">
     <title>Ritmo &amp; Sabor</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261226190000 -0300" stop="20261226210000 -0300" channel="0139">
+  <programme start="20261226185700 -0300" stop="20261226192400 -0300" channel="0139">
+    <title>Euromaxx</title>
+    <desc>Espacio que nos muestra las nuevas facetas del viejo continente. Conozca la impresionante diversidad de la vida y cultura en Europa: moda, gastronomía, arquitectura, arte y espectáculos en un solo formato.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/euromaxx.jpg" />
+  </programme>
+  <programme start="20261226192400 -0300" stop="20261226210000 -0300" channel="0139">
     <title>Cine familiar</title>
     <desc>Disfruta del mejor cine para toda la familia.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261226210000 -0300" stop="20261226212500 -0300" channel="0139">
-    <title>Entrevista D.L.S</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
+  <programme start="20261226210000 -0300" stop="20261226213300 -0300" channel="0139">
+    <title>Portavoz noticias</title>
+    <desc>Un noticiero nacional accesible, hecho para todas las regiones.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/portavoznoticias.jpg" />
   </programme>
-  <programme start="20261226212500 -0300" stop="20261226215000 -0300" channel="0139">
+  <programme start="20261226213300 -0300" stop="20261226215100 -0300" channel="0139">
     <title>Agenda Comunal</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261226215000 -0300" stop="20261226222000 -0300" channel="0139">
-    <title>Portavoz noticias</title>
-    <desc>Un noticiero nacional accesible, hecho para todas las regiones.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/portavoznoticias.jpg" />
-  </programme>
-  <programme start="20261226222000 -0300" stop="20261226234000 -0300" channel="0139">
+  <programme start="20261226215100 -0300" stop="20261226234000 -0300" channel="0139">
     <title>Only Classics</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261226234000 -0300" stop="20261227020000 -0300" channel="0139">
+  <programme start="20261226234000 -0300" stop="20261227000000 -0300" channel="0139">
     <title>Cine Prime</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261227020000 -0300" stop="20261227023000 -0300" channel="0139">
-    <title>Noticias Cierre</title>
+  <programme start="20261227000000 -0300" stop="20261227090000 -0300" channel="0139">
+    <title>Rt</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261227023000 -0300" stop="20261227040000 -0300" channel="0139">
-    <title>Cine Trasnoche</title>
-    <desc>El mejor contenido audiovisual del cine trasnoche.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cinetrasnoche.jpg" />
-  </programme>
-  <programme start="20261227040000 -0300" stop="20261227064500 -0300" channel="0139">
-    <title>Cierre de transmisiones</title>
-    <desc>El canal concluye su programación diaria. Su transmisión regresarán al día siguiente con nuevos contenidos.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cierredetransmisiones.jpg" />
-  </programme>
-  <programme start="20261227064500 -0300" stop="20261227083000 -0300" channel="0139">
-    <title>Cine</title>
-    <desc>Selección de las mejores películas del mundo.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/cine.jpg" />
-  </programme>
-  <programme start="20261227083000 -0300" stop="20261227090000 -0300" channel="0139">
+  <programme start="20261227090000 -0300" stop="20261227093000 -0300" channel="0139">
     <title>Portavoz noticias</title>
     <desc>Un noticiero nacional accesible, hecho para todas las regiones.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/portavoznoticias.jpg" />
   </programme>
-  <programme start="20261227090000 -0300" stop="20261227103000 -0300" channel="0139">
-    <title>Cine Infantil</title>
+  <programme start="20261227093000 -0300" stop="20261227110000 -0300" channel="0139">
+    <title>Rt</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
-  </programme>
-  <programme start="20261227103000 -0300" stop="20261227110000 -0300" channel="0139">
-    <title>Documentales DW</title>
-    <desc>Ciclo de documentales de la cadena de televisión alemana Deutsche Welle, en los que podrás conocer sobre los más diversos temas, incluyendo históricos y de interés actual.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/documentalesdw.jpg" />
   </programme>
   <programme start="20261227110000 -0300" stop="20261227120000 -0300" channel="0139">
     <title>Culto Evangélico</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261227120000 -0300" stop="20261227131500 -0300" channel="0139">
+  <programme start="20261227120000 -0300" stop="20261227133000 -0300" channel="0139">
     <title>Misa Católica</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261227131500 -0300" stop="20261227134500 -0300" channel="0139">
-    <title>Portavoz noticias</title>
-    <desc>Un noticiero nacional accesible, hecho para todas las regiones.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/portavoznoticias.jpg" />
-  </programme>
-  <programme start="20261227134500 -0300" stop="20261227150000 -0300" channel="0139">
-    <title>Only Classics</title>
+  <programme start="20261227133000 -0300" stop="20261227160000 -0300" channel="0139">
+    <title>Rt</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261227150000 -0300" stop="20261227173000 -0300" channel="0139">
-    <title>Documentales DW</title>
-    <desc>Ciclo de documentales de la cadena de televisión alemana Deutsche Welle, en los que podrás conocer sobre los más diversos temas, incluyendo históricos y de interés actual.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/documentalesdw.jpg" />
+  <programme start="20261227160000 -0300" stop="20261227173000 -0300" channel="0139">
+    <title>Only Classics</title>
+    <desc>La información de este programa no se encuentra disponible.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
   <programme start="20261227173000 -0300" stop="20261227190000 -0300" channel="0139">
     <title>Ritmo &amp; Sabor</title>
@@ -40075,13 +40020,13 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <desc>Un noticiero nacional accesible, hecho para todas las regiones.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/portavoznoticias.jpg" />
   </programme>
-  <programme start="20261231220000 -0300" stop="20261231230000 -0300" channel="0139">
+  <programme start="20261231220000 -0300" stop="20261231230100 -0300" channel="0139">
     <title>Hablemos</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
-  <programme start="20261231230000 -0300" stop="20270101000000 -0300" channel="0139">
-    <title>Cine Prime</title>
+  <programme start="20261231230100 -0300" stop="20270101000100 -0300" channel="0139">
+    <title>Coro Navidad</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0139_fallback.jpg" />
   </programme>
@@ -404714,68 +404659,10 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Programación pendiente de confirmación.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
-  <programme start="20261225000000 -0300" stop="20261225013000 -0300" channel="2431">
-    <title>Fifa: The Story Of The World Cup 2026</title>
-    <desc>Magacín que narra el camino hacia la Copa del Mundo 2026.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
-  </programme>
-  <programme start="20261225013000 -0300" stop="20261225020000 -0300" channel="2431">
-    <title>Messi vs Cristiano - Temporada 5: Liga Y Copas 2013/14 Parte 1</title>
-    <desc>Programa documental que repasa las grandes hazañas del deporte.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
-  </programme>
-  <programme start="20261225020000 -0300" stop="20261225023000 -0300" channel="2431">
-    <title>Messi vs Cristiano - Temporada 5: Liga Y Copas 2013/14 Parte 2</title>
-    <desc>Programa documental que repasa las grandes hazañas del deporte.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
-  </programme>
-  <programme start="20261225023000 -0300" stop="20261225030000 -0300" channel="2431">
-    <title>Cristiano vs Messi - Temporada 6 Liga Y Copas</title>
-    <desc>Programa documental que repasa las grandes hazañas del deporte.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
-  </programme>
-  <programme start="20261225030000 -0300" stop="20261225033000 -0300" channel="2431">
-    <title>Cristiano vs Messi, Temporada 7</title>
-    <desc>Programa documental que repasa las grandes hazañas del deporte.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
-  </programme>
-  <programme start="20261225033000 -0300" stop="20261225040000 -0300" channel="2431">
-    <title>Cristiano vs Messi, Temporada 8</title>
-    <desc>Programa documental que repasa las grandes hazañas del deporte.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
-  </programme>
-  <programme start="20261225040000 -0300" stop="20261225043000 -0300" channel="2431">
-    <title>Cristiano vs Messi Temporada 9</title>
-    <desc>Programa documental que repasa las grandes hazañas del deporte.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
-  </programme>
-  <programme start="20261225043000 -0300" stop="20261225050000 -0300" channel="2431">
-    <title>Messi Last Dance - Barcelona 20/21</title>
-    <desc>Programa documental que repasa las grandes hazañas del deporte.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
-  </programme>
-  <programme start="20261225050000 -0300" stop="20261225080000 -0300" channel="2431">
-    <title>Especial Mundial</title>
-    <desc>Noticiero con toda la actualidad deportiva y las novedades más importantes.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
+  <programme start="20261225000000 -0300" stop="20261225080000 -0300" channel="2431">
+    <title>Por confirmar</title>
+    <desc>Programación pendiente de confirmación.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
   <programme start="20261225080000 -0300" stop="20261225100000 -0300" channel="2431">
     <title>LaLiga: Barcelona vs Real Sociedad</title>
@@ -404784,17 +404671,66 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <rating><value>ALL</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
   </programme>
-  <programme start="20261225100000 -0300" stop="20261225110000 -0300" channel="2431">
+  <programme start="20261225100000 -0300" stop="20261225103000 -0300" channel="2431">
+    <title>Rodolfo Arruabarrena</title>
+    <desc>Programa documental que repasa las grandes hazañas del deporte.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
+  </programme>
+  <programme start="20261225103000 -0300" stop="20261225110000 -0300" channel="2431">
+    <title>Agostina Hein</title>
+    <desc>Resumen en 30 minutos de los mejores partidos emitidos en DSPORTS.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
+  </programme>
+  <programme start="20261225110000 -0300" stop="20261225130000 -0300" channel="2431">
+    <title>Copa Sudamericana: Atlético Mineiro vs Boca Juniors</title>
+    <desc>Atletico MG se enfrenta a Boca Juniors en Copa Sudamericana. Final.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
+  </programme>
+  <programme start="20261225130000 -0300" stop="20261225133000 -0300" channel="2431">
     <title>Por confirmar</title>
     <desc>Programación pendiente de confirmación.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
-  <programme start="20261225110000 -0300" stop="20261225150000 -0300" channel="2431">
-    <title>DSports</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261225133000 -0300" stop="20261225140000 -0300" channel="2431">
+    <title>Supercopa De Italia - Inter vs Lazio</title>
+    <desc>Resumen en 30 minutos de los mejores partidos emitidos en DSPORTS.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
   </programme>
-  <programme start="20261225150000 -0300" stop="20261225190000 -0300" channel="2431">
+  <programme start="20261225140000 -0300" stop="20261225150000 -0300" channel="2431">
+    <title>Especial Polideportivo</title>
+    <desc>Noticiero con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
+  </programme>
+  <programme start="20261225150000 -0300" stop="20261225153000 -0300" channel="2431">
+    <title>Todo En 30 Wc Fifa 26™: Argentina vs Suiza</title>
+    <desc>Resumen en 30 minutos de los partidos de la Copa Mundial de la FIFA 2026.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
+  </programme>
+  <programme start="20261225153000 -0300" stop="20261225173000 -0300" channel="2431">
+    <title>Copa Mundial de la FIFA 2026: España vs Argentina</title>
+    <desc>ESPAÑA recibe a ARGENTINA FINAL</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
+  </programme>
+  <programme start="20261225173000 -0300" stop="20261225183000 -0300" channel="2431">
+    <title>Por confirmar</title>
+    <desc>Programación pendiente de confirmación.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
+  </programme>
+  <programme start="20261225183000 -0300" stop="20261225190000 -0300" channel="2431">
     <title>DSports</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0431_fallback.jpg" />
@@ -407183,230 +407119,239 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Programación pendiente de confirmación.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
-  <programme start="20261225000000 -0300" stop="20261225021500 -0300" channel="2432">
+  <programme start="20261225000000 -0300" stop="20261225080000 -0300" channel="2432">
     <title>Por confirmar</title>
     <desc>Programación pendiente de confirmación.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
-  <programme start="20261225021500 -0300" stop="20261225023000 -0300" channel="2432">
-    <title>Laliga Rookies: Javier Hernández - (Filler)</title>
-    <desc>Los debutantes en LaLiga EA Sports se presentan ante el gran público.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
-  </programme>
-  <programme start="20261225023000 -0300" stop="20261225033000 -0300" channel="2432">
-    <title>Copa de Brasil: Especial Copa Brasil 2026</title>
-    <desc>Acción de la Copa de Brasil.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
-  </programme>
-  <programme start="20261225033000 -0300" stop="20261225040000 -0300" channel="2432">
-    <title>Final Conmebol Sudamericana - Atlético Mineiro vs Boca Juniors</title>
-    <desc>Resumen en 30 minutos de los mejores partidos emitidos en DSPORTS.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
-  </programme>
-  <programme start="20261225040000 -0300" stop="20261225043000 -0300" channel="2432">
-    <title>Especial Goles 2026</title>
-    <desc>Deportes</desc>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
-  </programme>
-  <programme start="20261225043000 -0300" stop="20261225060000 -0300" channel="2432">
-    <title>Fútbol Total: Especial Despedidas</title>
-    <desc>El show futbolero número uno de Latinoamérica. El gran plantel de profesionales informa y debate sobre todo lo que ocurre en las ligas más relevantes del mundo.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
-  </programme>
-  <programme start="20261225060000 -0300" stop="20261225080000 -0300" channel="2432">
-    <title>LaLiga: Barcelona vs Atl. De Madrid</title>
-    <desc>Barcelona se enfrenta a Atlético de Madrid en LaLiga EA Sports. Barcelona juega de local en el Spotify Camp Nou. Ronda 23.</desc>
-    <date>2026</date>
-    <rating><value>ALL</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
-  </programme>
-  <programme start="20261225080000 -0300" stop="20261225100000 -0300" channel="2432">
+  <programme start="20261225080000 -0300" stop="20261225090000 -0300" channel="2432">
     <title>Especial Mundial</title>
     <desc>Noticiero con toda la actualidad deportiva y las novedades más importantes.</desc>
     <date>2026</date>
     <rating><value>NR</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261225100000 -0300" stop="20261225110000 -0300" channel="2432">
+  <programme start="20261225090000 -0300" stop="20261225110000 -0300" channel="2432">
+    <title>Copa de Brasil: Gremio vs Palmeiras</title>
+    <desc>Gremio se enfrenta a Palmeiras en Copa do Brasil. Final.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
+  </programme>
+  <programme start="20261225110000 -0300" stop="20261225113000 -0300" channel="2432">
     <title>Por confirmar</title>
     <desc>Programación pendiente de confirmación.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
-  <programme start="20261225110000 -0300" stop="20261225150000 -0300" channel="2432">
+  <programme start="20261225113000 -0300" stop="20261225120000 -0300" channel="2432">
+    <title>Agostina Hein</title>
+    <desc>Resumen en 30 minutos de los mejores partidos emitidos en DSPORTS.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
+  </programme>
+  <programme start="20261225120000 -0300" stop="20261225140000 -0300" channel="2432">
+    <title>Copa Mundial de la FIFA 2026: España vs Bélgica</title>
+    <desc>El principal torneo internacional de fútbol reúne a 48 equipos que compiten en Estados Unidos, México y Canadá en busca del campeonato.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
+  </programme>
+  <programme start="20261225140000 -0300" stop="20261225143000 -0300" channel="2432">
+    <title>Especial Goles 2026</title>
+    <desc>Deportes</desc>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
+  </programme>
+  <programme start="20261225143000 -0300" stop="20261225150000 -0300" channel="2432">
+    <title>Supercopa De Italia - Inter vs Lazio</title>
+    <desc>Resumen en 30 minutos de los mejores partidos emitidos en DSPORTS.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
+  </programme>
+  <programme start="20261225150000 -0300" stop="20261225160000 -0300" channel="2432">
+    <title>Especial Polideportivo</title>
+    <desc>Noticiero con toda la actualidad deportiva y las novedades más importantes.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
+  </programme>
+  <programme start="20261225160000 -0300" stop="20261225163000 -0300" channel="2432">
+    <title>Copa Davis: Final 8</title>
+    <desc>Acción de la Copa Davis.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
+  </programme>
+  <programme start="20261225163000 -0300" stop="20261225183000 -0300" channel="2432">
+    <title>Conmebol Sudamericana - Boca Juniors vs Vasco Da Gama</title>
+    <desc>Resumen en 30 minutos de los mejores partidos emitidos en DSPORTS.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
+  </programme>
+  <programme start="20261225183000 -0300" stop="20261225193000 -0300" channel="2432">
+    <title>Por confirmar</title>
+    <desc>Programación pendiente de confirmación.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
+  </programme>
+  <programme start="20261225193000 -0300" stop="20261225200000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261225150000 -0300" stop="20261225190000 -0300" channel="2432">
+  <programme start="20261225200000 -0300" stop="20261226000000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261225190000 -0300" stop="20261225230000 -0300" channel="2432">
+  <programme start="20261226000000 -0300" stop="20261226040000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261225230000 -0300" stop="20261226030000 -0300" channel="2432">
+  <programme start="20261226040000 -0300" stop="20261226080000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261226030000 -0300" stop="20261226070000 -0300" channel="2432">
+  <programme start="20261226080000 -0300" stop="20261226120000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261226070000 -0300" stop="20261226110000 -0300" channel="2432">
+  <programme start="20261226120000 -0300" stop="20261226160000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261226110000 -0300" stop="20261226150000 -0300" channel="2432">
+  <programme start="20261226160000 -0300" stop="20261226200000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261226150000 -0300" stop="20261226190000 -0300" channel="2432">
+  <programme start="20261226200000 -0300" stop="20261227000000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261226190000 -0300" stop="20261226230000 -0300" channel="2432">
+  <programme start="20261227000000 -0300" stop="20261227040000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261226230000 -0300" stop="20261227030000 -0300" channel="2432">
+  <programme start="20261227040000 -0300" stop="20261227080000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261227030000 -0300" stop="20261227070000 -0300" channel="2432">
+  <programme start="20261227080000 -0300" stop="20261227120000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261227070000 -0300" stop="20261227110000 -0300" channel="2432">
+  <programme start="20261227120000 -0300" stop="20261227160000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261227110000 -0300" stop="20261227150000 -0300" channel="2432">
+  <programme start="20261227160000 -0300" stop="20261227200000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261227150000 -0300" stop="20261227190000 -0300" channel="2432">
+  <programme start="20261227200000 -0300" stop="20261228000000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261227190000 -0300" stop="20261227230000 -0300" channel="2432">
+  <programme start="20261228000000 -0300" stop="20261228040000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261227230000 -0300" stop="20261228030000 -0300" channel="2432">
+  <programme start="20261228040000 -0300" stop="20261228080000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261228030000 -0300" stop="20261228070000 -0300" channel="2432">
+  <programme start="20261228080000 -0300" stop="20261228120000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261228070000 -0300" stop="20261228110000 -0300" channel="2432">
+  <programme start="20261228120000 -0300" stop="20261228160000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261228110000 -0300" stop="20261228150000 -0300" channel="2432">
+  <programme start="20261228160000 -0300" stop="20261228200000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261228150000 -0300" stop="20261228190000 -0300" channel="2432">
+  <programme start="20261228200000 -0300" stop="20261229000000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261228190000 -0300" stop="20261228230000 -0300" channel="2432">
+  <programme start="20261229000000 -0300" stop="20261229040000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261228230000 -0300" stop="20261229030000 -0300" channel="2432">
+  <programme start="20261229040000 -0300" stop="20261229080000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261229030000 -0300" stop="20261229070000 -0300" channel="2432">
+  <programme start="20261229080000 -0300" stop="20261229120000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261229070000 -0300" stop="20261229110000 -0300" channel="2432">
+  <programme start="20261229120000 -0300" stop="20261229160000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261229110000 -0300" stop="20261229150000 -0300" channel="2432">
+  <programme start="20261229160000 -0300" stop="20261229200000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261229150000 -0300" stop="20261229190000 -0300" channel="2432">
+  <programme start="20261229200000 -0300" stop="20261230000000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261229190000 -0300" stop="20261229230000 -0300" channel="2432">
+  <programme start="20261230000000 -0300" stop="20261230040000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261229230000 -0300" stop="20261230030000 -0300" channel="2432">
+  <programme start="20261230040000 -0300" stop="20261230080000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261230030000 -0300" stop="20261230070000 -0300" channel="2432">
+  <programme start="20261230080000 -0300" stop="20261230120000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261230070000 -0300" stop="20261230110000 -0300" channel="2432">
+  <programme start="20261230120000 -0300" stop="20261230160000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261230110000 -0300" stop="20261230150000 -0300" channel="2432">
+  <programme start="20261230160000 -0300" stop="20261230200000 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
   </programme>
-  <programme start="20261230150000 -0300" stop="20261230190000 -0300" channel="2432">
-    <title>DSports 2</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
-  </programme>
-  <programme start="20261230190000 -0300" stop="20261230230000 -0300" channel="2432">
-    <title>DSports 2</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
-  </programme>
-  <programme start="20261230230000 -0300" stop="20261230235959 -0300" channel="2432">
+  <programme start="20261230200000 -0300" stop="20261230235959 -0300" channel="2432">
     <title>DSports 2</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0432_fallback.jpg" />
@@ -408072,58 +408017,10 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <desc>Programación pendiente de confirmación.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
-  <programme start="20261225000000 -0300" stop="20261225003000 -0300" channel="1433">
-    <title>Agostina Hein</title>
-    <desc>Resumen en 30 minutos de los mejores partidos emitidos en DSPORTS.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0433_fallback.jpg" />
-  </programme>
-  <programme start="20261225003000 -0300" stop="20261225013000 -0300" channel="1433">
-    <title>Macaya, El Documental</title>
-    <desc>Un recorrido por la gran trayectoria de Enrique Macaya Márquez, repasando sus experiencias, anécdotas y coberturas de las 18 Copas del Mundo a lo largo de su carrera en el periodismo deportivo.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0433_fallback.jpg" />
-  </programme>
-  <programme start="20261225013000 -0300" stop="20261225023000 -0300" channel="1433">
-    <title>Especial Mundial</title>
-    <desc>Noticiero con toda la actualidad deportiva y las novedades más importantes.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0433_fallback.jpg" />
-  </programme>
-  <programme start="20261225023000 -0300" stop="20261225033000 -0300" channel="1433">
-    <title>Lo Mejor De Dsports Fight: Anuario</title>
-    <desc>Repaso de los mejores contenidos semanales de DSPORTS Fight, de la mano de Emiliano Cándido y Pedro Bozo.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0433_fallback.jpg" />
-  </programme>
-  <programme start="20261225033000 -0300" stop="20261225053000 -0300" channel="1433">
-    <title>Pfl: Khobar</title>
-    <desc>Acción de la Professional Fighters League.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0433_fallback.jpg" />
-  </programme>
-  <programme start="20261225053000 -0300" stop="20261225060000 -0300" channel="1433">
+  <programme start="20261225000000 -0300" stop="20261225073000 -0300" channel="1433">
     <title>Por confirmar</title>
     <desc>Programación pendiente de confirmación.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
-  </programme>
-  <programme start="20261225060000 -0300" stop="20261225063000 -0300" channel="1433">
-    <title>Sebastián Montoya</title>
-    <desc>Deportes</desc>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0433_fallback.jpg" />
-  </programme>
-  <programme start="20261225063000 -0300" stop="20261225073000 -0300" channel="1433">
-    <title>Giro D&#x27;Abruzzo: Giro D&#x27;Abruzzo 2026</title>
-    <desc>Emisión de cada una de las etapas del Giro de Abruzzo.</desc>
-    <date>2026</date>
-    <rating><value>NR</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0433_fallback.jpg" />
   </programme>
   <programme start="20261225073000 -0300" stop="20261225093000 -0300" channel="1433">
     <title>Uci Gravel World Championships - Nannup: Day 1 &amp; 2</title>
@@ -408133,24 +408030,53 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0433_fallback.jpg" />
   </programme>
   <programme start="20261225093000 -0300" stop="20261225103000 -0300" channel="1433">
+    <title>Lo Mejor De Dsports Fight: Anuario</title>
+    <desc>Repaso de los mejores contenidos semanales de DSPORTS Fight, de la mano de Emiliano Cándido y Pedro Bozo.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0433_fallback.jpg" />
+  </programme>
+  <programme start="20261225103000 -0300" stop="20261225123000 -0300" channel="1433">
+    <title>Volleyball Nations League Women&#x27;S 2026 - Final: Estados Unidos vs Polonia</title>
+    <desc>Cobertura del programa de la Liga de Naciones de Voleibol Femenino.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0433_fallback.jpg" />
+  </programme>
+  <programme start="20261225123000 -0300" stop="20261225130000 -0300" channel="1433">
     <title>Por confirmar</title>
     <desc>Programación pendiente de confirmación.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
-  <programme start="20261225103000 -0300" stop="20261225110000 -0300" channel="1433">
-    <title>DSports Plus</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261225130000 -0300" stop="20261225133000 -0300" channel="1433">
+    <title>Sebastián Montoya</title>
+    <desc>Deportes</desc>
+    <rating><value>NR</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0433_fallback.jpg" />
   </programme>
-  <programme start="20261225110000 -0300" stop="20261225150000 -0300" channel="1433">
-    <title>DSports Plus</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261225133000 -0300" stop="20261225153000 -0300" channel="1433">
+    <title>Italian Men´S Volleyball League 26/27: Perugia vs Verona</title>
+    <desc>Acción de la Serie A, la máxima categoría profesional masculina del voleibol en Italia.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0433_fallback.jpg" />
   </programme>
-  <programme start="20261225150000 -0300" stop="20261225190000 -0300" channel="1433">
-    <title>DSports Plus</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
+  <programme start="20261225153000 -0300" stop="20261225160000 -0300" channel="1433">
+    <title>Por confirmar</title>
+    <desc>Programación pendiente de confirmación.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
+  </programme>
+  <programme start="20261225160000 -0300" stop="20261225180000 -0300" channel="1433">
+    <title>Volleyball Nations League Women&#x27;S 2026 - Final: Turquía vs Brasil</title>
+    <desc>Cobertura del programa de la Liga de Naciones de Voleibol Femenino.</desc>
+    <date>2026</date>
+    <rating><value>NR</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0433_fallback.jpg" />
+  </programme>
+  <programme start="20261225180000 -0300" stop="20261225190000 -0300" channel="1433">
+    <title>Por confirmar</title>
+    <desc>Programación pendiente de confirmación.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
   <programme start="20261225190000 -0300" stop="20261225230000 -0300" channel="1433">
     <title>DSports Plus</title>
@@ -732114,19 +732040,17 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
   </programme>
   <programme start="20261231020400 -0300" stop="20261231040400 -0300" channel="0817">
     <title>Bessie</title>
-    <desc>La película cuenta la transformación de la legendaria cantante de blues Bessie Smith de aspirante a cantante a ‘la emperatriz del blues’, que se convirtió en una de las artistas con más éxito de los años 20 y en un icono hoy en día</desc>
+    <desc>La historia del legendario intérprete de blues, Bessie Smith, quien saltó a la fama durante los años 20 y 30.</desc>
     <credits>
       <director>Dee Rees</director>
-      <actor>Queen Latifah</actor>
-      <actor>Michael Kenneth Williams</actor>
-      <actor>Khandi Alexander</actor>
+      <actor>Dana Owens</actor>
+      <actor>Mo&#x27;Nique</actor>
       <actor>Mike Epps</actor>
       <actor>Tika Sumpter</actor>
-      <actor>Tory Kittles</actor>
-      <actor>Oliver Platt</actor>
-      <actor>Bryan Greenberg</actor>
+      <actor>Michael Kenneth Williams</actor>
       <actor>Charles S. Dutton</actor>
-      <actor>Mo&#x27;Nique</actor>
+      <actor>Bryan Greenberg</actor>
+      <actor>Oliver Platt</actor>
     </credits>
     <date>2015</date>
     <category>Biográfico</category>
@@ -751894,10 +751818,23 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
   </programme>
   <programme start="20261231013600 -0300" stop="20261231030000 -0300" channel="1824">
     <title>Rastro mortal</title>
-    <desc>Un misterioso desconocido viaja hasta un pueblo remoto donde, quince años atrás, su mujer e hija fueron secuestradas.</desc>
+    <desc>Un antiguo vaquero de rodeo (Brandon Sklenar) toma cartas en el asunto cuando su hija es secuestrada para pedir un rescate. Acompañado por su fiel perro, se propone traerla de vuelta a casa y no se detendrá ante nada para encontrarla.</desc>
+    <credits>
+      <director>Potsy Ponciroli</director>
+      <actor>Brandon Sklenar</actor>
+      <actor>Hassie Harrison</actor>
+      <actor>Josh Lucas</actor>
+      <actor>Tim Blake Nelson</actor>
+      <actor>Josh Duhamel</actor>
+      <actor>Jeremy Childs</actor>
+      <actor>Martin Chavez</actor>
+      <actor>Sterlin English</actor>
+    </credits>
+    <date>2027</date>
     <category>Acción</category>
+    <country>Estados Unidos</country>
     <rating><value>12</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0824_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rastromortal.jpg" />
   </programme>
   <programme start="20261231030000 -0300" stop="20261231042800 -0300" channel="1824">
     <title>Después de la muerte</title>
@@ -752019,10 +751956,23 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
   </programme>
   <programme start="20261231130500 -0300" stop="20261231142900 -0300" channel="1824">
     <title>Rastro mortal</title>
-    <desc>Un misterioso desconocido viaja hasta un pueblo remoto donde, quince años atrás, su mujer e hija fueron secuestradas.</desc>
+    <desc>Un antiguo vaquero de rodeo (Brandon Sklenar) toma cartas en el asunto cuando su hija es secuestrada para pedir un rescate. Acompañado por su fiel perro, se propone traerla de vuelta a casa y no se detendrá ante nada para encontrarla.</desc>
+    <credits>
+      <director>Potsy Ponciroli</director>
+      <actor>Brandon Sklenar</actor>
+      <actor>Hassie Harrison</actor>
+      <actor>Josh Lucas</actor>
+      <actor>Tim Blake Nelson</actor>
+      <actor>Josh Duhamel</actor>
+      <actor>Jeremy Childs</actor>
+      <actor>Martin Chavez</actor>
+      <actor>Sterlin English</actor>
+    </credits>
+    <date>2027</date>
     <category>Acción</category>
+    <country>Estados Unidos</country>
     <rating><value>12</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0824_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/rastromortal.jpg" />
   </programme>
   <programme start="20261231142900 -0300" stop="20261231163900 -0300" channel="1824">
     <title>Jobs</title>
@@ -910172,212 +910122,241 @@ Serie italiana protagonizada por el inolvidable compañero de aventuras de Bud S
     <desc>Programación pendiente de confirmación.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
-  <programme start="20261225000000 -0300" stop="20261225020000 -0300" channel="0858">
-    <title>Cuando se quiere se quiere</title>
-    <desc>Comedia</desc>
-    <date>1959</date>
+  <programme start="20261225000000 -0300" stop="20261225083000 -0300" channel="0858">
+    <title>Por confirmar</title>
+    <desc>Programación pendiente de confirmación.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
+  </programme>
+  <programme start="20261225083000 -0300" stop="20261225090000 -0300" channel="0858">
+    <title>Las Aventuras De Las Hermanas X</title>
+    <desc>Dos hermanas que hábiles en el manejo del látigo y de las armas deciden vengar la muerte de sus padres.</desc>
+    <date>1963</date>
     <rating><value>NR</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261225020000 -0300" stop="20261225040000 -0300" channel="0858">
-    <title>Los siete niños de Écija</title>
-    <desc>La historia de los siete niños de Écija que en Andalucía, España, pasaron de ser guerrilleros a astutos bandoleros destacados por su generosidad.</desc>
-    <date>1947</date>
-    <rating><value>13+</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
-  </programme>
-  <programme start="20261225040000 -0300" stop="20261225060000 -0300" channel="0858">
-    <title>Y todo sucedió en día de muertos</title>
-    <desc>Y todo sucedió en día de muertos</desc>
-    <date>2015</date>
+  <programme start="20261225090000 -0300" stop="20261225110000 -0300" channel="0858">
+    <title>Píntame angelitos blancos</title>
+    <desc>Un hombre recibe a la familia de su hijo, pero oculta a la esposa de éste y a su hijo porque son de color y se avergüenza de ello.</desc>
+    <date>1954</date>
     <rating><value>NR</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261225060000 -0300" stop="20261225080000 -0300" channel="0858">
+  <programme start="20261225110000 -0300" stop="20261225113000 -0300" channel="0858">
+    <title>Por confirmar</title>
+    <desc>Programación pendiente de confirmación.</desc>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
+  </programme>
+  <programme start="20261225113000 -0300" stop="20261225133000 -0300" channel="0858">
+    <title>Santo vs las mujeres vampiro</title>
+    <desc>Un profesor recluta a un luchador profesional para proteger a su hija de unos vampiros que han intentado secuestrarla y convertirla en objeto de una terrible ceremonia.</desc>
+    <credits>
+      <director>Alfonso Corona Blake</director>
+      <actor>El Santo</actor>
+      <actor>Lorena Velázquez</actor>
+      <actor>María Duval</actor>
+      <actor>Jaime Fernández</actor>
+      <actor>Augusto Benedico</actor>
+      <actor>Ofelia Montesco</actor>
+      <actor>Xavier Loyá</actor>
+      <actor>Fernando Osés</actor>
+    </credits>
+    <date>1962</date>
+    <category>Acción</category>
+    <category>Terror</category>
+    <category>Fantasía</category>
+    <country>México</country>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santovslasmujeresvampiro.jpg" />
+  </programme>
+  <programme start="20261225133000 -0300" stop="20261225153000 -0300" channel="0858">
     <title>Prefiero a tu papá</title>
     <desc>Anita, una actriz retirada celebra las bodas de plata con su esposo Ricardo, director de cine, mujeriego empedernido, que conquista a jóvenes con falsas promesa</desc>
     <date>1952</date>
     <rating><value>NR</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261225080000 -0300" stop="20261225100000 -0300" channel="0858">
-    <title>Chucho el roto CORTA - El delincuente cap 3</title>
-    <desc>Jesús pierde su empleo por raptar a su hija, Lolita, quien vivirá con la hermana de éste. Tras ser apresado, Jesús es conocido como Chucho el Roto y después de escapar forma una banda.</desc>
-    <date>1959</date>
+  <programme start="20261225153000 -0300" stop="20261225160000 -0300" channel="0858">
+    <title>Las Aventuras De Las Hermanas X</title>
+    <desc>Dos hermanas que hábiles en el manejo del látigo y de las armas deciden vengar la muerte de sus padres.</desc>
+    <date>1963</date>
     <rating><value>NR</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261225100000 -0300" stop="20261225110000 -0300" channel="0858">
+  <programme start="20261225160000 -0300" stop="20261225163000 -0300" channel="0858">
+    <title>El Sonógrafo</title>
+    <desc>Un homenaje a los clásicos programas de radio que hicieron historia a través de un recorrido musical de las piezas de nuestro cine.</desc>
+    <date>2024</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
+  </programme>
+  <programme start="20261225163000 -0300" stop="20261225183000 -0300" channel="0858">
+    <title>Las Vengadoras Enmascaradas - Las Hermanas X 2</title>
+    <desc>Un grupo de mujeres enmascaradas se ponen en acción para proteger los envíos de una mina, ya que está siendo robados por unos bandidos.</desc>
+    <date>1963</date>
+    <rating><value>NR</value></rating>
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
+  </programme>
+  <programme start="20261225183000 -0300" stop="20261225193000 -0300" channel="0858">
     <title>Por confirmar</title>
     <desc>Programación pendiente de confirmación.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/porconfirmar.jpg" />
   </programme>
-  <programme start="20261225110000 -0300" stop="20261225150000 -0300" channel="0858">
+  <programme start="20261225193000 -0300" stop="20261225200000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261225150000 -0300" stop="20261225190000 -0300" channel="0858">
+  <programme start="20261225200000 -0300" stop="20261226000000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261225190000 -0300" stop="20261225230000 -0300" channel="0858">
+  <programme start="20261226000000 -0300" stop="20261226040000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261225230000 -0300" stop="20261226030000 -0300" channel="0858">
+  <programme start="20261226040000 -0300" stop="20261226080000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261226030000 -0300" stop="20261226070000 -0300" channel="0858">
+  <programme start="20261226080000 -0300" stop="20261226120000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261226070000 -0300" stop="20261226110000 -0300" channel="0858">
+  <programme start="20261226120000 -0300" stop="20261226160000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261226110000 -0300" stop="20261226150000 -0300" channel="0858">
+  <programme start="20261226160000 -0300" stop="20261226200000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261226150000 -0300" stop="20261226190000 -0300" channel="0858">
+  <programme start="20261226200000 -0300" stop="20261227000000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261226190000 -0300" stop="20261226230000 -0300" channel="0858">
+  <programme start="20261227000000 -0300" stop="20261227040000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261226230000 -0300" stop="20261227030000 -0300" channel="0858">
+  <programme start="20261227040000 -0300" stop="20261227080000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261227030000 -0300" stop="20261227070000 -0300" channel="0858">
+  <programme start="20261227080000 -0300" stop="20261227120000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261227070000 -0300" stop="20261227110000 -0300" channel="0858">
+  <programme start="20261227120000 -0300" stop="20261227160000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261227110000 -0300" stop="20261227150000 -0300" channel="0858">
+  <programme start="20261227160000 -0300" stop="20261227200000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261227150000 -0300" stop="20261227190000 -0300" channel="0858">
+  <programme start="20261227200000 -0300" stop="20261228000000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261227190000 -0300" stop="20261227230000 -0300" channel="0858">
+  <programme start="20261228000000 -0300" stop="20261228040000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261227230000 -0300" stop="20261228030000 -0300" channel="0858">
+  <programme start="20261228040000 -0300" stop="20261228080000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261228030000 -0300" stop="20261228070000 -0300" channel="0858">
+  <programme start="20261228080000 -0300" stop="20261228120000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261228070000 -0300" stop="20261228110000 -0300" channel="0858">
+  <programme start="20261228120000 -0300" stop="20261228160000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261228110000 -0300" stop="20261228150000 -0300" channel="0858">
+  <programme start="20261228160000 -0300" stop="20261228200000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261228150000 -0300" stop="20261228190000 -0300" channel="0858">
+  <programme start="20261228200000 -0300" stop="20261229000000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261228190000 -0300" stop="20261228230000 -0300" channel="0858">
+  <programme start="20261229000000 -0300" stop="20261229040000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261228230000 -0300" stop="20261229030000 -0300" channel="0858">
+  <programme start="20261229040000 -0300" stop="20261229080000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261229030000 -0300" stop="20261229070000 -0300" channel="0858">
+  <programme start="20261229080000 -0300" stop="20261229120000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261229070000 -0300" stop="20261229110000 -0300" channel="0858">
+  <programme start="20261229120000 -0300" stop="20261229160000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261229110000 -0300" stop="20261229150000 -0300" channel="0858">
+  <programme start="20261229160000 -0300" stop="20261229200000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261229150000 -0300" stop="20261229190000 -0300" channel="0858">
+  <programme start="20261229200000 -0300" stop="20261230000000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261229190000 -0300" stop="20261229230000 -0300" channel="0858">
+  <programme start="20261230000000 -0300" stop="20261230040000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261229230000 -0300" stop="20261230030000 -0300" channel="0858">
+  <programme start="20261230040000 -0300" stop="20261230080000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261230030000 -0300" stop="20261230070000 -0300" channel="0858">
+  <programme start="20261230080000 -0300" stop="20261230120000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261230070000 -0300" stop="20261230110000 -0300" channel="0858">
+  <programme start="20261230120000 -0300" stop="20261230160000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261230110000 -0300" stop="20261230150000 -0300" channel="0858">
+  <programme start="20261230160000 -0300" stop="20261230200000 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
   </programme>
-  <programme start="20261230150000 -0300" stop="20261230190000 -0300" channel="0858">
-    <title>Claro Cinema</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
-  </programme>
-  <programme start="20261230190000 -0300" stop="20261230230000 -0300" channel="0858">
-    <title>Claro Cinema</title>
-    <desc>La información de este programa no se encuentra disponible.</desc>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
-  </programme>
-  <programme start="20261230230000 -0300" stop="20261230235959 -0300" channel="0858">
+  <programme start="20261230200000 -0300" stop="20261230235959 -0300" channel="0858">
     <title>Claro Cinema</title>
     <desc>La información de este programa no se encuentra disponible.</desc>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0858_fallback.jpg" />
@@ -910431,7 +910410,7 @@ Serie italiana protagonizada por el inolvidable compañero de aventuras de Bud S
   </programme>
   <programme start="20261224190100 -0300" stop="20261224205600 -0300" channel="0859">
     <title>Santa Claus Conquers the Martians</title>
-    <desc>Los marcianos llegan a la Tierra a secuestrar a Santa Claus porque no existe uno en Marte que pueda darles regalos a sus hijos. Entonces los terrícolas Billy y Betty emprenden una misión para salvar a Santa y devolverlo a la Tierra.</desc>
+    <desc>Los marcianos, preocupados porque sus hijos están obsesionados con los programas de televisión de la Tierra que ensalzan a Santa Claus, deciden venir a la Tierra para llevárselo.</desc>
     <credits>
       <director>Nicholas Webster</director>
       <actor>John Call</actor>
@@ -910450,7 +910429,7 @@ Serie italiana protagonizada por el inolvidable compañero de aventuras de Bud S
     <date>1964</date>
     <category>Comedia</category>
     <country>EE. UU</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0859_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santaclausconquersthemartians.jpg" />
   </programme>
   <programme start="20261224205600 -0300" stop="20261224225300 -0300" channel="0859">
     <title>Mantícora</title>
@@ -910724,7 +910703,7 @@ Serie italiana protagonizada por el inolvidable compañero de aventuras de Bud S
   </programme>
   <programme start="20261225230000 -0300" stop="20261226010000 -0300" channel="0859">
     <title>Santa Claus Conquers the Martians</title>
-    <desc>Los marcianos llegan a la Tierra a secuestrar a Santa Claus porque no existe uno en Marte que pueda darles regalos a sus hijos. Entonces los terrícolas Billy y Betty emprenden una misión para salvar a Santa y devolverlo a la Tierra.</desc>
+    <desc>Los marcianos, preocupados porque sus hijos están obsesionados con los programas de televisión de la Tierra que ensalzan a Santa Claus, deciden venir a la Tierra para llevárselo.</desc>
     <credits>
       <director>Nicholas Webster</director>
       <actor>John Call</actor>
@@ -910743,7 +910722,7 @@ Serie italiana protagonizada por el inolvidable compañero de aventuras de Bud S
     <date>1964</date>
     <category>Comedia</category>
     <country>EE. UU</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0859_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/santaclausconquersthemartians.jpg" />
   </programme>
   <programme start="20261226010000 -0300" stop="20261226050000 -0300" channel="0859">
     <title>Christmas Evil</title>
@@ -1140457,6 +1140436,8 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <title>Vengadores: Infinity War</title>
     <desc>Thanos ha despertado con la promesa de arrasar con todo a su paso, portando el Guantelete del Infinito, que le confiere un poder supremo. Los únicos capaces de pararle los pies son los Vengadores y el resto de superhéroes de la galaxia.</desc>
     <credits>
+      <director>Joe Russo</director>
+      <director>Anthony Russo</director>
       <actor>Scarlett Johansson</actor>
       <actor>Chris Evans</actor>
       <actor>Tom Holland</actor>
@@ -1140487,7 +1140468,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <category>Acción</category>
     <country>EE. UU</country>
     <rating><value>PG-13</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vengadoresinfinitywar.jpg" />
   </programme>
   <programme start="20261225180000 -0300" stop="20261225190000 -0300" channel="ec0001">
     <title>Shrek 2</title>
@@ -1140899,6 +1140880,8 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <title>Vengadores: Infinity War</title>
     <desc>Thanos ha despertado con la promesa de arrasar con todo a su paso, portando el Guantelete del Infinito, que le confiere un poder supremo. Los únicos capaces de pararle los pies son los Vengadores y el resto de superhéroes de la galaxia.</desc>
     <credits>
+      <director>Joe Russo</director>
+      <director>Anthony Russo</director>
       <actor>Scarlett Johansson</actor>
       <actor>Chris Evans</actor>
       <actor>Tom Holland</actor>
@@ -1140929,7 +1140912,7 @@ Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analic
     <category>Acción</category>
     <country>EE. UU</country>
     <rating><value>PG-13</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/ec0001_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/vengadoresinfinitywar.jpg" />
   </programme>
   <programme start="20261226200000 -0300" stop="20261226220000 -0300" channel="ec0001">
     <title>Escarabajo azul</title>
