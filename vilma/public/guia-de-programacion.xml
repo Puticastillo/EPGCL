@@ -553308,7 +553308,7 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   </programme>
   <programme start="20270101220000 -0300" stop="20270102000000 -0300" channel="0642">
     <title>Cold Pursuit</title>
-    <desc>Enloquecido por la muerte de su hijo, Nels, un hombre humilde que trabaja limpiando nieve con su vehículo, jura vengarse de un narcotraficante poderoso y eliminar, uno tras otro, a los criminales que forman su banda.</desc>
+    <desc>Nels (Liam Neeson) es un hombre honrado que vive en un pequeño pueblo donde todos lo admiran y le agradecen su trabajo como técnico de quitanieves, hasta el punto de concederle el premio al ciudadano del año. Nels es humilde y parece llevar una vida tranquila, pero un día le comunican la noticia de que su hijo ha muerto de sobredosis. Desde ese momento, Nels se da cuenta de que no conocía a su hijo y que todo no siempre es tan apacible como parece. Pero cuando empieza a tirar del hilo descubre toda una trama criminal detrás y decide tomarse la justicia por su mano. Armado con su quitanieves y con la única experiencia adquirida de haber leído novelas policiales, Nels perseguirá a los mafiosos que acabaron con la vida de su hijo, aunque sea lo último que haga. Remake de &#x27;Uno tras otro&#x27;, la cinta noruega dirigida por Hans Peter Molland, quien también se encarga de esta versión.</desc>
     <credits>
       <director>Hans Petter Moland</director>
       <actor>Liam Neeson</actor>
@@ -553338,8 +553338,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <category>Movie</category>
     <category>Action</category>
     <category>Thriller</category>
+    <country>Francia</country>
     <rating><value>B15</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0642_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/coldpursuit.jpg" />
   </programme>
   <programme start="20270102000000 -0300" stop="20270102020000 -0300" channel="0642">
     <title>Cellular</title>
@@ -703946,9 +703947,10 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     </credits>
     <date>2013</date>
     <category>Comedia</category>
+    <country>Estados Unidos</country>
     <episode-num system="onscreen">T1 E1</episode-num>
     <rating><value>PG-13</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0812_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nathanalrescate.jpg" />
   </programme>
   <programme start="20270101091700 -0300" stop="20270101094000 -0300" channel="1812">
     <title>Nathan al rescate • Santa; Zoológico de mascotas</title>
@@ -703961,9 +703963,10 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     </credits>
     <date>2013</date>
     <category>Comedia</category>
+    <country>Estados Unidos</country>
     <episode-num system="onscreen">T1 E2</episode-num>
     <rating><value>PG-13</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0812_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/nathanalrescate.jpg" />
   </programme>
   <programme start="20270101094000 -0300" stop="20270101100000 -0300" channel="1812">
     <title>El vecindario • Bienvenidos al vecindario</title>
@@ -710682,7 +710685,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
   </programme>
   <programme start="20270101103400 -0300" stop="20270101121100 -0300" channel="2813">
     <title>Jurassic Park 3</title>
-    <desc>El paleontólogo Alan Grant acompaña a un matrimonio en una excursión aérea sobre la Isla de Sorna, que acaba con un aterrizaje forzoso y que obligará a los protagonistas a sobrevivir en un entorno de lo más hostil.</desc>
+    <desc>El doctor Alan Grant, ansioso por conseguir fondos que financien su estudio sobre la inteligencia del velociraptor, acepta la oferta de pareja de millonarios, Paul y Amanda Kirby, para sobrevolar la Isla Sorna, en Puerto Rico, poblada por dinosaurios creados genéticamente para un parque recreativo. Tras producirse un aterrizaje forzoso en la isla, Alan descubre que los Kirby estaban buscando a su hijo adolescente, perdido en la isla tras un accidente de parapente.</desc>
     <credits>
       <director>Joe Johnston</director>
       <actor>Sam Neill</actor>
@@ -710728,6 +710731,7 @@ Y por último están Brenda Uriarte, su hermano Tony, su madrastra Constanza y s
     <category>Action</category>
     <category>Science fiction</category>
     <category>Thriller</category>
+    <country>Estados Unidos</country>
     <rating><value>B</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jurassicpark3.jpg" />
   </programme>
@@ -801861,11 +801865,23 @@ El personaje de El Pantera fue creado en los años 70 por el escritor Daniel Mu�
   </programme>
   <programme start="20270101154300 -0300" stop="20270101172400 -0300" channel="0840">
     <title>Jurassic Park 3</title>
-    <desc>El Dr. Alan Grant y tres personas más se quedan atrapados en la isla Sorna, la segunda adquirida por InGen, la compañía dedicada a la clonación de dinosaurios. El grupo deberá enfrentar muchas bestias mientras buscan a un niño perdido.</desc>
+    <desc>El doctor Alan Grant, ansioso por conseguir fondos que financien su estudio sobre la inteligencia del velociraptor, acepta la oferta de pareja de millonarios, Paul y Amanda Kirby, para sobrevolar la Isla Sorna, en Puerto Rico, poblada por dinosaurios creados genéticamente para un parque recreativo. Tras producirse un aterrizaje forzoso en la isla, Alan descubre que los Kirby estaban buscando a su hijo adolescente, perdido en la isla tras un accidente de parapente.</desc>
     <credits>
       <director>J.Johnston</director>
+      <actor>Sam Neill</actor>
+      <actor>William H. Macy</actor>
+      <actor>Téa Leoni</actor>
+      <actor>Alessandro Nivola</actor>
+      <actor>Trevor Morgan</actor>
+      <actor>Michael Jeter</actor>
+      <actor>John Diehl</actor>
+      <actor>Bruce A. Young</actor>
     </credits>
     <date>2001</date>
+    <category>Aventura</category>
+    <category>Suspense</category>
+    <category>Ciencia ficción</category>
+    <category>Acción</category>
     <country>USA</country>
     <rating><value>+16</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jurassicpark3.jpg" />
@@ -805036,7 +805052,7 @@ El personaje de El Pantera fue creado en los años 70 por el escritor Daniel Mu�
   </programme>
   <programme start="20270101183000 -0300" stop="20270101200200 -0300" channel="1840">
     <title>Jurassic Park 3</title>
-    <desc>El paleontólogo Alan Grant acompaña a un matrimonio en una excursión aérea sobre la Isla de Sorna, que acaba con un aterrizaje forzoso y que obligará a los protagonistas a sobrevivir en un entorno de lo más hostil.</desc>
+    <desc>El doctor Alan Grant, ansioso por conseguir fondos que financien su estudio sobre la inteligencia del velociraptor, acepta la oferta de pareja de millonarios, Paul y Amanda Kirby, para sobrevolar la Isla Sorna, en Puerto Rico, poblada por dinosaurios creados genéticamente para un parque recreativo. Tras producirse un aterrizaje forzoso en la isla, Alan descubre que los Kirby estaban buscando a su hijo adolescente, perdido en la isla tras un accidente de parapente.</desc>
     <credits>
       <director>Joe Johnston</director>
       <actor>Sam Neill</actor>
@@ -805082,6 +805098,7 @@ El personaje de El Pantera fue creado en los años 70 por el escritor Daniel Mu�
     <category>Action</category>
     <category>Science fiction</category>
     <category>Thriller</category>
+    <country>Estados Unidos</country>
     <rating><value>B</value></rating>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/jurassicpark3.jpg" />
   </programme>
@@ -807161,7 +807178,7 @@ El personaje de El Pantera fue creado en los años 70 por el escritor Daniel Mu�
   </programme>
   <programme start="20270101175700 -0300" stop="20270101193000 -0300" channel="2840">
     <title>Jurassic Park 3</title>
-    <desc>El paleontólogo Alan Grant acompaña a un matrimonio en una excursión aérea sobre la Isla de Sorna, que acaba con un aterrizaje forzoso y que obligará a los protagonistas a sobrevivir en un entorno de lo más hostil.</desc>
+    <desc>El doctor Alan Grant, ansioso por conseguir fondos que financien su estudio sobre la inteligencia del velociraptor, acepta la oferta de pareja de millonarios, Paul y Amanda Kirby, para sobrevolar la Isla Sorna, en Puerto Rico, poblada por dinosaurios creados genéticamente para un parque recreativo. Tras producirse un aterrizaje forzoso en la isla, Alan descubre que los Kirby estaban buscando a su hijo adolescente, perdido en la isla tras un accidente de parapente.</desc>
     <credits>
       <director>Joe Johnston</director>
       <director>Artist W. Robinson</director>
@@ -807284,7 +807301,7 @@ El personaje de El Pantera fue creado en los años 70 por el escritor Daniel Mu�
   </programme>
   <programme start="20270102042400 -0300" stop="20270102055300 -0300" channel="2840">
     <title>Jurassic Park 3</title>
-    <desc>El paleontólogo Alan Grant acompaña a un matrimonio en una excursión aérea sobre la Isla de Sorna, que acaba con un aterrizaje forzoso y que obligará a los protagonistas a sobrevivir en un entorno de lo más hostil.</desc>
+    <desc>El doctor Alan Grant, ansioso por conseguir fondos que financien su estudio sobre la inteligencia del velociraptor, acepta la oferta de pareja de millonarios, Paul y Amanda Kirby, para sobrevolar la Isla Sorna, en Puerto Rico, poblada por dinosaurios creados genéticamente para un parque recreativo. Tras producirse un aterrizaje forzoso en la isla, Alan descubre que los Kirby estaban buscando a su hijo adolescente, perdido en la isla tras un accidente de parapente.</desc>
     <credits>
       <director>Joe Johnston</director>
       <director>Artist W. Robinson</director>
@@ -809276,7 +809293,7 @@ El personaje de El Pantera fue creado en los años 70 por el escritor Daniel Mu�
   </programme>
   <programme start="20270101154900 -0300" stop="20270101172600 -0300" channel="3840">
     <title>Jurassic Park 3</title>
-    <desc>El paleontólogo Alan Grant acompaña a un matrimonio en una excursión aérea sobre la Isla de Sorna, que acaba con un aterrizaje forzoso y que obligará a los protagonistas a sobrevivir en un entorno de lo más hostil.</desc>
+    <desc>El doctor Alan Grant, ansioso por conseguir fondos que financien su estudio sobre la inteligencia del velociraptor, acepta la oferta de pareja de millonarios, Paul y Amanda Kirby, para sobrevolar la Isla Sorna, en Puerto Rico, poblada por dinosaurios creados genéticamente para un parque recreativo. Tras producirse un aterrizaje forzoso en la isla, Alan descubre que los Kirby estaban buscando a su hijo adolescente, perdido en la isla tras un accidente de parapente.</desc>
     <credits>
       <director>Joe Johnston</director>
       <director>Artist W. Robinson</director>
@@ -809399,7 +809416,7 @@ El personaje de El Pantera fue creado en los años 70 por el escritor Daniel Mu�
   </programme>
   <programme start="20270102022300 -0300" stop="20270102035300 -0300" channel="3840">
     <title>Jurassic Park 3</title>
-    <desc>El paleontólogo Alan Grant acompaña a un matrimonio en una excursión aérea sobre la Isla de Sorna, que acaba con un aterrizaje forzoso y que obligará a los protagonistas a sobrevivir en un entorno de lo más hostil.</desc>
+    <desc>El doctor Alan Grant, ansioso por conseguir fondos que financien su estudio sobre la inteligencia del velociraptor, acepta la oferta de pareja de millonarios, Paul y Amanda Kirby, para sobrevolar la Isla Sorna, en Puerto Rico, poblada por dinosaurios creados genéticamente para un parque recreativo. Tras producirse un aterrizaje forzoso en la isla, Alan descubre que los Kirby estaban buscando a su hijo adolescente, perdido en la isla tras un accidente de parapente.</desc>
     <credits>
       <director>Joe Johnston</director>
       <director>Artist W. Robinson</director>
