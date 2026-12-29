@@ -136807,7 +136807,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
   </programme>
   <programme start="20270104112700 -0300" stop="20270104115200 -0300" channel="0302">
     <title>All Out</title>
-    <desc>Kenji Gion, un estudiante de secundaria, afronta su primer día en el Kanagawa High School donde se encuentra con Sumiaki Iwashimizu en un partido de rugby. Los dos comienzan una amistad, la cual hará que Kenji se una al club de rugby. En este equipo todos los integrantes son diferentes, pero crecerán juntos en el campo de juego.</desc>
+    <desc>La historia gira en torno a Kenji Gion, un estudiante de baja estatura, que comienza su primer curso en la escuela Kanagawa. En su primer día de instituto, durante un partido de rugbi, Gion conoce a Sumiaki Iwashimizu, un chico muy alto y pero algo tímido con el conecta rápidamente. A partir de este momento, Gion decidirá unirse al equipo de rugbi Kanagawa, y compartir con sus compañeros de equipo numerosas aventuras.</desc>
     <credits>
       <director>Kenichi Shimizu</director>
       <director>Shin&#x27;ichirô Ushijima</director>
@@ -136825,7 +136825,7 @@ Claudia Gurisatti - Jefferson Beltrán - Jason Calderón</desc>
     <category>Anime</category>
     <country>Japón</country>
     <rating><value>14</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/allout.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0302_fallback.jpg" />
   </programme>
   <programme start="20270104115200 -0300" stop="20270104115900 -0300" channel="0302">
     <title>Top ranking</title>
@@ -810108,6 +810108,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <title>I Am Michael</title>
     <desc>Michal Glatze, activista y director de una revista del colectivo LGTBIQ, vive con su pareja, Bennet Nycum, y Tyler. Tras sufrir una crisis relacionada con dolencias del corazón, Michael decide abandonar su actual vida y se reconvierte en pastor homófobo aceptando fielmente las sagradas escrituras. Además, contrae matrimonio con una mujer, Rebekah Fuller.</desc>
     <credits>
+      <director>Justin Kelly</director>
       <actor>Zachary Quinto</actor>
       <actor>Emma Roberts</actor>
       <actor>James Franco</actor>
@@ -810116,7 +810117,7 @@ No aparece en el programa ningún otro superhéroe de ficción, a excepción  de
     <date>2015</date>
     <category>Drama</category>
     <country>EE. UU</country>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/0838_fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/iammichael.jpg" />
   </programme>
   <programme start="20261231015500 -0300" stop="20261231042000 -0300" channel="0838">
     <title>A su lado</title>
@@ -920748,7 +920749,20 @@ Soledade guarda un secreto que solo Jesus conoce: André es su hijo ilegítimo, 
   <programme start="20270104132900 -0300" stop="20270104145000 -0300" channel="0973">
     <title>Pretty Guardian Sailor Moon Eternal: La Película - Parte 1</title>
     <desc>Tras un eclipse total de sol, la Tierra queda sumida en una densa oscuridad. Para devolverle la luz, el grupo de Sailor Guardians deberá unirse una vez más.</desc>
+    <credits>
+      <director>今千秋</director>
+      <actor>三石琴乃</actor>
+      <actor>Misato Fukuen</actor>
+      <actor>金元寿子</actor>
+      <actor>佐藤利奈</actor>
+      <actor>小清水亜美</actor>
+      <actor>Shizuka Itoh</actor>
+      <actor>皆川純子</actor>
+      <actor>大原さやか</actor>
+    </credits>
+    <date>2021</date>
     <category>MOVIES</category>
+    <country>Japón</country>
     <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/prettyguardiansailormooneternallapeliculaparte1.jpg" />
   </programme>
   <programme start="20270104145000 -0300" stop="20270104145500 -0300" channel="0973">
@@ -1205351,10 +1205365,23 @@ Serie que busca que los niños en edad preescolar se interesen por llevar una di
   </programme>
   <programme start="20261231000000 -0300" stop="20261231020000 -0300" channel="sv0003">
     <title>Mi gran boda griega 3</title>
-    <desc>De la escritora y directora Nia Vardalos, el fenómeno mundial Mi gran boda griega está de vuelta con una nueva y emocionante aventura. Únete a la familia Portokalos mientras viajan a una reunión familiar en Grecia para vivir un conmovedor y divertido viaje.</desc>
+    <desc>Acompaña a la familia Portokalos en su viaje a Grecia para asistir a una reunión familiar en un viaje conmovedor e hilarante lleno de amor, giros y sorpresas.</desc>
+    <credits>
+      <director>Nia Vardalos</director>
+      <actor>Nia Vardalos</actor>
+      <actor>John Corbett</actor>
+      <actor>Louis Mandylor</actor>
+      <actor>Elena Kampouris</actor>
+      <actor>Lainie Kazan</actor>
+      <actor>Andrea Martin</actor>
+      <actor>Maria Vacratsis</actor>
+      <actor>Gia Carides</actor>
+    </credits>
+    <date>2023</date>
     <category>Comedia</category>
+    <country>Estados Unidos</country>
     <rating><value>12</value></rating>
-    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/fallback.jpg" />
+    <icon src="https://raw.githubusercontent.com/Puticastillo/EPGCL/main/zoidberg/migranbodagriega3.jpg" />
   </programme>
   <programme start="20261231020000 -0300" stop="20261231030000 -0300" channel="sv0003">
     <title>El noticiero - Estelar</title>
